@@ -718,6 +718,55 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
 .crossflow-footer p{font-size:10px;text-align:right;color:#c7b9dc;margin:0}
 @media(max-width:760px){.crossflow-stage{grid-template-columns:1fr;gap:12px}.crossflow-device{max-width:420px;width:100%;margin:auto}.crossflow-card{min-height:0}.crossflow-connector{padding:4px}.crossflow-connector i{margin:0}.crossflow-connector span{display:inline}.crossflow-desktop{max-width:520px}.crossflow-footer{grid-template-columns:repeat(3,1fr)}.crossflow-footer p{grid-column:1/-1;text-align:left}}
 
+
+/* AI workflow editorial showcase */
+.ai-flow-section{background:#f7f5f1}
+.ai-workflow-visual{background:#211e29;color:#f4f0f7;padding:clamp(20px,3.5vw,44px);position:relative;overflow:hidden}
+.ai-flow-top{display:flex;justify-content:space-between;gap:12px;color:#b8aec7;font-size:9px;letter-spacing:.14em;padding-bottom:20px;border-bottom:1px solid #ffffff22}
+.ai-flow-track{display:grid;grid-template-columns:1fr 28px 1fr 28px 1fr 28px 1fr;align-items:center;gap:8px;padding:26px 0 30px}
+.ai-flow-node{border-bottom:1px solid #6a6175;padding:0 0 13px;min-width:0}
+.ai-flow-node small,.ai-flow-node b,.ai-flow-node span{display:block}
+.ai-flow-node small{font-size:8px;letter-spacing:.12em;color:#a99bbf;margin-bottom:12px}
+.ai-flow-node b{font-size:15px;font-weight:550;margin-bottom:6px}
+.ai-flow-node span{font-size:9px;color:#aaa2b4}
+.ai-flow-node.active{border-color:#a997db}
+.ai-flow-node.active b{color:#c9b9f1}
+.ai-flow-track>i{font-style:normal;color:#a997db;text-align:center;font-size:15px}
+.ai-workbench{display:grid;grid-template-columns:.78fr 1.65fr;gap:12px}
+.ai-workbench-side,.ai-workbench-main{background:#302b39;border:1px solid #ffffff18;padding:clamp(14px,2vw,24px)}
+.ai-workbench-side>small,.ai-workbench-head small{display:block;font-size:8px;color:#b9a9d6;letter-spacing:.12em}
+.ai-workbench-side>b{display:block;font-size:15px;font-weight:550;margin:12px 0 21px}
+.context-line{display:flex;gap:10px;align-items:flex-start;border-top:1px solid #ffffff16;padding:12px 0}
+.context-line>i{font-style:normal;color:#b7a5e3;font-size:10px}
+.context-line span{font-size:10px}.context-line small{display:block;font-size:8px;color:#aaa2b4;margin-top:4px}
+.context-foot{border-top:1px solid #ffffff16;padding-top:14px;font-size:8px;color:#aaa2b4}
+.context-foot b{float:right;color:#c6b5ee;font-weight:500}
+.ai-workbench-main{background:#f8f6fa;color:#26222d}
+.ai-workbench-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:14px}
+.ai-workbench-head small{color:#8674b4;margin-bottom:6px}
+.ai-workbench-head b{font-size:13px;font-weight:600}
+.ai-workbench-head>span{font-size:8px;color:#8d8794}
+.ai-result{display:grid;grid-template-columns:.92fr 1.08fr;gap:18px;align-items:stretch}
+.ai-result-art{min-height:180px;background:linear-gradient(135deg,#373142,#796a8f);padding:17px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.ai-result-art:after{content:"";position:absolute;width:150px;height:150px;border:1px solid #ffffff55;border-radius:50%;right:-35px;top:20px;box-shadow:0 0 0 18px #ffffff0b,0 0 0 38px #ffffff08}
+.ai-result-art>*{position:relative;z-index:1}
+.ai-result-art small,.ai-result-art span{font-size:7px;letter-spacing:.14em;color:#e0d8e9}
+.ai-result-art b{font-size:clamp(22px,3vw,34px);line-height:1.2;font-weight:550;letter-spacing:-.05em}
+.ai-result-copy{padding:10px 0}
+.ai-result-copy>small{font-size:8px;color:#8877b3;letter-spacing:.1em}
+.ai-result-copy h3{font-size:19px;margin:12px 0;font-weight:600}
+.ai-result-copy p{font-size:10px;line-height:1.8;color:#77717d;max-width:340px}
+.ai-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:15px}
+.ai-tags span{font-size:8px;color:#7867a6;background:#eeeaf5;padding:6px 8px}
+.ai-result-actions{display:flex;align-items:center;gap:8px;margin-top:12px}
+.ai-result-actions span,.ai-result-actions b{padding:9px 12px;font-size:8px;font-weight:500}
+.ai-result-actions span{border:1px solid #e1dce7;color:#716b78}
+.ai-result-actions b{margin-left:auto;background:#7867b8;color:#fff}
+.ai-flow-bottom{display:flex;justify-content:space-between;gap:16px;align-items:center;padding-top:20px;margin-top:22px;border-top:1px solid #ffffff22}
+.ai-flow-bottom b{font-size:12px;font-weight:550;color:#d4c5f0}
+.ai-flow-bottom span{font-size:9px;color:#b8afc0}
+@media(max-width:760px){.ai-flow-track{grid-template-columns:1fr 18px 1fr;row-gap:18px}.ai-flow-track>i:nth-of-type(2){display:none}.ai-flow-track>i:nth-of-type(3){display:none}.ai-flow-node{padding-bottom:9px}.ai-workbench{grid-template-columns:1fr}.ai-result{grid-template-columns:1fr}.ai-result-art{min-height:165px}.ai-workbench-head{align-items:flex-start;flex-direction:column}.ai-result-actions{flex-wrap:wrap}.ai-result-actions b{margin-left:0}.ai-flow-bottom{align-items:flex-start;flex-direction:column}}
+
 </style>
 </head>
 <body>
@@ -807,14 +856,25 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
 <article class="mobile-device-card"><div class="phone-ui"><div class="phone-status"><span>9:41</span><span>●●●　▰</span></div><div class="phone-pagebar"><span>‹</span><b>版本审核</b><span>···</span></div><div class="phone-review-title"><b>V2.3 设计方案</b><em>待审核</em><small>更新于 11月25日 14:20</small></div><div class="phone-review-art"><small>SPRING COLLECTION / 2026</small><b>让自然<br>成为灵感。</b><span>FORM FOLLOWS FEELING</span></div><div class="phone-review-desc"><b>版本说明</b><p>优化首页信息层级、卡片布局与动效体验。</p></div><div class="phone-comments-title">审核意见 <small>2 条反馈</small></div><div class="phone-comment"><i>张</i><span><b>张悦 <small>产品经理</small></b><p>导航卡片信息更清晰，已确认。</p></span></div><div class="phone-comment"><i>李</i><span><b>李明 <small>视觉负责人</small></b><p>建议加强车模光影细节，整体通过。</p></span></div><div class="phone-review-actions"><span>驳回</span><b>通过</b></div></div><div class="mobile-device-caption"><small>03 / 即时决策</small><b>版本反馈与移动审批</b></div></article>
 </div></div>
 </section>
-<div class="dark-section"><section class="section wrap" id="decisions"><div class="section-head"><div class="section-no">07 / 关键设计决策</div><div><h2>让 AI 参与流程，<br>但不替用户做决定。</h2><p class="section-intro">设计重点不是强调 AI 的存在感，而是让它在合适的环节提供帮助，并保持过程可理解、可调整、可追溯。</p></div></div>
+<section class="section ai-flow-section" id="ai-workflow"><div class="section-head"><div class="section-no">07 / AI 业务工作流</div><div><h2>让 AI 理解任务，<br>而不只是响应指令。</h2><p class="section-intro">AI 从项目目标、受众、品牌规范与已有资产中获取上下文，再参与策略梳理、内容生成和多尺寸适配。用户始终可以检查、编辑与确认每一步结果。</p></div></div>
+<div class="ai-workflow-visual">
+<div class="ai-flow-top"><span>ZHIXU INTELLIGENCE / WORKFLOW</span><span>从需求到可交付内容</span></div>
+<div class="ai-flow-track"><div class="ai-flow-node"><small>INPUT / 01</small><b>业务需求</b><span>目标 · 受众 · 渠道</span></div><i>→</i><div class="ai-flow-node active"><small>CONTEXT / 02</small><b>理解上下文</b><span>项目资料 · 品牌资产</span></div><i>→</i><div class="ai-flow-node"><small>GENERATE / 03</small><b>生成方案</b><span>策略 · 文案 · 视觉</span></div><i>→</i><div class="ai-flow-node"><small>REFINE / 04</small><b>人工完善</b><span>编辑 · 比较 · 确认</span></div></div>
+<div class="ai-workbench">
+<div class="ai-workbench-side"><small>当前任务 / 春季品牌传播</small><b>AI 已读取的项目上下文</b><div class="context-line"><i>✓</i><span>项目目标<small>提升新品认知与互动</small></span></div><div class="context-line"><i>✓</i><span>目标受众<small>年轻城市生活人群</small></span></div><div class="context-line"><i>✓</i><span>品牌规范<small>色彩、字体、视觉语气</small></span></div><div class="context-line"><i>✓</i><span>历史资产<small>品牌图片与既有模板</small></span></div><div class="context-foot">上下文完整度 <b>已就绪</b></div></div>
+<div class="ai-workbench-main"><div class="ai-workbench-head"><div><small>AI CREATION / CONTENT DIRECTION</small><b>基于项目目标生成创作方向</b></div><span>已关联 4 项资料</span></div><div class="ai-result"><div class="ai-result-art"><small>SPRING / BRAND CAMPAIGN</small><b>让自然<br>成为灵感。</b><span>VISUAL DIRECTION 01</span></div><div class="ai-result-copy"><small>推荐创作方向</small><h3>轻盈、自然、有呼吸感</h3><p>以自然光影与留白建立春季氛围，突出新品主体，并保持品牌视觉的一致性。</p><div class="ai-tags"><span>主视觉</span><span>社交传播</span><span>多尺寸延展</span></div></div></div><div class="ai-result-actions"><span>重新生成方向</span><span>调整描述</span><b>进入编辑工作区　↗</b></div></div>
+</div>
+<div class="ai-flow-bottom"><b>AI 提供可执行的起点</b><span>用户决定内容如何表达、何时提交，以及最终是否交付。</span></div>
+</div>
+</section>
+<div class="dark-section"><section class="section wrap" id="decisions"><div class="section-head"><div class="section-no">08 / 关键设计决策</div><div><h2>让 AI 参与流程，<br>但不替用户做决定。</h2><p class="section-intro">设计重点不是强调 AI 的存在感，而是让它在合适的环节提供帮助，并保持过程可理解、可调整、可追溯。</p></div></div>
 <div class="decision-grid"><article class="decision"><small>DECISION 01</small><h3>从任务上下文触发 AI</h3><p>AI 获取当前项目目标、品牌规范与历史版本，生成结果直接进入可编辑工作区，避免脱离业务背景的孤立对话。</p></article><article class="decision"><small>DECISION 02</small><h3>生成结果始终可编辑</h3><p>将生成、修改、比较和确认串成连续过程。用户可以调整内容、保留版本，并明确知道哪些内容发生了变化。</p></article><article class="decision"><small>DECISION 03</small><h3>反馈绑定内容与版本</h3><p>评论与审核围绕具体成果发生，修改后形成新版本，审核人可以快速定位差异和待确认内容。</p></article><article class="decision"><small>DECISION 04</small><h3>跨端状态保持一致</h3><p>任务状态、责任人、内容版本与审批记录共享同一数据逻辑，终端切换不意味着重新开始。</p></article></div>
 </section></div>
-<section class="section" id="system"><div class="section-head"><div class="section-no">08 / 设计系统</div><div><h2>用一致的规则，<br>支撑不同场景下的效率。</h2><p class="section-intro">建立轻量、克制的视觉语言：以中性色构建长时间工作的舒适底色，以低饱和紫色标识 AI 能力与关键操作，并通过统一的间距、圆角和状态规范保持跨端一致。</p></div></div>
+<section class="section" id="system"><div class="section-head"><div class="section-no">09 / 设计系统</div><div><h2>用一致的规则，<br>支撑不同场景下的效率。</h2><p class="section-intro">建立轻量、克制的视觉语言：以中性色构建长时间工作的舒适底色，以低饱和紫色标识 AI 能力与关键操作，并通过统一的间距、圆角和状态规范保持跨端一致。</p></div></div>
 <div class="system"><div class="tokens"><h3>色彩体系 / 核心色板</h3><div class="swatches"><div class="swatch"><i style="background:#7867b8"></i><small>主色<br>#7867B8</small></div><div class="swatch"><i style="background:#b7a8e9"></i><small>辅助色<br>#B7A8E9</small></div><div class="swatch"><i style="background:#19191d"></i><small>主文字<br>#19191D</small></div><div class="swatch"><i style="background:#f3f1ed;border:1px solid #ddd"></i><small>页面底色<br>#F3F1ED</small></div></div><div class="type-sample"><strong>清晰 · 克制 · 有秩序</strong><p>标题、正文、辅助信息建立明确层级，优先保证长时间阅读与复杂任务下的信息识别。</p></div></div>
 <div class="tokens"><h3>界面原则 / 跨端一致性</h3><div class="principles"><div class="principle"><b>信息有层级</b><p>重要任务优先呈现，辅助信息按需展开。</p></div><div class="principle"><b>组件可复用</b><p>表单、卡片、状态与反馈保持一致。</p></div><div class="principle"><b>状态可追踪</b><p>通过明确的状态和反馈减少不确定性。</p></div></div></div></div>
 </section>
-<section class="section" id="outcome"><div class="section-head"><div class="section-no">09 / 设计价值</div><div><h2>从工具集合，<br>转向围绕业务目标的工作系统。</h2><p class="section-intro">智序的核心价值不在于增加一个创作入口，而在于把原本分散的工作环节组织成连续、可协作、可追踪的体验。</p></div></div>
+<section class="section" id="outcome"><div class="section-head"><div class="section-no">10 / 设计价值</div><div><h2>从工具集合，<br>转向围绕业务目标的工作系统。</h2><p class="section-intro">智序的核心价值不在于增加一个创作入口，而在于把原本分散的工作环节组织成连续、可协作、可追踪的体验。</p></div></div>
 <div class="insight-grid"><article class="insight"><div class="num">A</div><h3>对个人</h3><p>灵感随时记录，AI 辅助启动创作，复杂内容可在桌面端持续完善。</p></article><article class="insight"><div class="num">B</div><h3>对团队</h3><p>需求、资产、评论、审批与交付围绕同一项目协同，降低信息断点。</p></article><article class="insight"><div class="num">C</div><h3>对业务</h3><p>让内容版本与任务状态形成可追溯链路，为持续协作和管理提供基础。</p></article></div>
 </section>
 </div>
