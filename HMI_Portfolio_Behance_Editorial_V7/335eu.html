@@ -656,7 +656,114 @@ header.hero.hero-combined .hero-bottom{z-index:3!important}
 }
 </style>
 
-<style id="335eu-competitor-alignment">#research .comp-grid{align-items:start!important;grid-template-columns:repeat(4,minmax(0,1fr))!important}#research .comp-grid .comp-card:nth-child(n){margin-top:0!important;grid-column:span 1!important;grid-row:auto!important;min-width:0!important}#research .comp-card .media-slot{aspect-ratio:16/10!important;border-radius:12px!important}#research .comp-card h4{font-size:15px!important;margin:16px 0 8px!important}#research .comp-card p{font-size:13px!important;line-height:1.75!important;color:#b5b0ab!important;max-width:none!important}#research .takeaway{margin:32px 0 0!important;max-width:none!important;font-size:14px!important;padding:12px 18px!important}#research .takeaway:before{content:none!important}@media(max-width:900px){#research .comp-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:480px){#research .comp-grid{grid-template-columns:1fr!important}}</style></head>
+<style id="335eu-competitor-alignment">#research .comp-grid{align-items:start!important;grid-template-columns:repeat(4,minmax(0,1fr))!important}#research .comp-grid .comp-card:nth-child(n){margin-top:0!important;grid-column:span 1!important;grid-row:auto!important;min-width:0!important}#research .comp-card .media-slot{aspect-ratio:16/10!important;border-radius:12px!important}#research .comp-card h4{font-size:15px!important;margin:16px 0 8px!important}#research .comp-card p{font-size:13px!important;line-height:1.75!important;color:#b5b0ab!important;max-width:none!important}#research .takeaway{margin:32px 0 0!important;max-width:none!important;font-size:14px!important;padding:12px 18px!important}#research .takeaway:before{content:none!important}@media(max-width:900px){#research .comp-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:480px){#research .comp-grid{grid-template-columns:1fr!important}}</style><style>
+/* V32 — video-referenced editorial rhythm, consistent gutters and responsive layout */
+:root{
+  --gutter:clamp(22px,5vw,76px);
+  --max:1440px;
+}
+html{scroll-padding-top:82px}
+.wrap{width:min(var(--max),calc(100% - var(--gutter)*2));margin-inline:auto}
+.topbar{padding-inline:var(--gutter)}
+.hero-content{width:min(var(--max),calc(100% - var(--gutter)*2))}
+.hero-bottom{left:var(--gutter);right:var(--gutter)}
+.section{padding-block:clamp(68px,7.2vw,112px)}
+.section-head{gap:clamp(24px,5vw,72px);margin-bottom:clamp(30px,3.8vw,52px)}
+.section-head h2{font-size:clamp(34px,4.7vw,64px);line-height:1.06;letter-spacing:-.055em}
+.section-intro{max-width:390px;font-size:12px;line-height:1.85}
+.overview-grid{gap:clamp(32px,6vw,88px)}
+.context-strip{margin-top:42px}
+.context-item{padding:clamp(18px,2vw,26px)}
+.competitor-tabs{margin-bottom:22px}
+.comp-intro{margin-bottom:18px}
+.comp-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:stretch}
+.comp-card{display:flex;flex-direction:column;min-width:0;height:100%;padding:10px 10px 14px}
+.comp-card .media-slot{width:100%;aspect-ratio:16/10;flex:0 0 auto}
+.comp-card h4{min-height:1.5em;margin-top:13px}
+.comp-card p{min-height:3.5em}
+.takeaway{margin-top:16px;padding:14px 18px}
+.before-grid{align-items:stretch}
+.issue-list{margin-top:26px}
+.issue{padding-block:17px}
+.solution-list{border-top:1px solid var(--line)}
+.solution{grid-template-columns:54px minmax(170px,.72fr) minmax(220px,1fr);gap:22px;align-items:center;padding:22px 0}
+.solution-main h3{font-size:clamp(16px,1.6vw,21px);font-weight:430;margin:0 0 5px}
+.solution-main .reason{margin:0;color:#99958f;font-size:11px;line-height:1.75}
+.solution .benefit{border-left:1px solid var(--line);padding:4px 0 4px 22px;font-size:11px;line-height:1.8;color:#c9c3bd}
+.solution .benefit b{display:block;color:var(--accent);font-size:8px;letter-spacing:.18em;margin-bottom:5px}
+.screen-group{margin-top:clamp(42px,5vw,68px)}
+.screen-group-head{margin-bottom:16px}
+.mode-grid{gap:12px}
+.mode-card{padding:10px}
+.screen-slot{aspect-ratio:16/9}
+.token-grid{gap:10px}
+.token-card{min-height:160px;padding:17px}
+.footer{padding-top:20px}
+@media(max-width:1080px){
+  .comp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .section-head{grid-template-columns:minmax(0,1fr) minmax(220px,.65fr)}
+  .overview-grid{grid-template-columns:1fr;gap:32px}
+  .facts{grid-template-columns:1fr 1fr}
+  .context-strip{margin-top:30px}
+  .source-board-layout{grid-template-columns:1fr;gap:16px}
+}
+@media(max-width:760px){
+  :root{--gutter:24px}
+  .topbar{height:62px;gap:16px}
+  .brand{font-size:9px;letter-spacing:.12em}
+  .navlinks{display:flex;flex:1;max-width:60%;overflow-x:auto;gap:15px;scrollbar-width:none}
+  .navlinks::-webkit-scrollbar{display:none}
+  .navlinks a{white-space:nowrap;font-size:8px}
+  .top-index{display:none}
+  .hero{min-height:720px}
+  .hero-content{padding-block:90px 120px}
+  .section-head{grid-template-columns:1fr;gap:14px}
+  .section-head h2{font-size:clamp(36px,8vw,54px)}
+  .section-intro{max-width:560px}
+  .facts{grid-template-columns:1fr 1fr}
+  .comp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .solution{grid-template-columns:42px minmax(0,1fr);gap:12px}
+  .solution .benefit{grid-column:2;border-left:0;border-top:1px solid var(--line);padding:10px 0 0}
+  .issue{grid-template-columns:34px 1fr;gap:12px}
+  .issue p{grid-column:2}
+  .motion-layout{grid-template-columns:1fr}
+  .token-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px){
+  :root{--gutter:20px}
+  .topbar{padding-inline:var(--gutter)}
+  .brand{font-size:8px}
+  .brand:before{width:14px;margin-right:7px}
+  .navlinks{max-width:54%;gap:12px}
+  .navlinks a{font-size:7px;letter-spacing:.06em}
+  .hero{min-height:680px}
+  .hero h1{font-size:clamp(48px,13vw,64px)}
+  .hero-tags{gap:6px}
+  .tag{padding:6px 9px;font-size:7px}
+  .section{padding-block:68px}
+  .section-head{margin-bottom:30px}
+  .context-strip,.comp-grid,.before-grid,.mode-grid,.outcome-grid{grid-template-columns:1fr}
+  .comp-card p{min-height:0}
+  .comp-card .media-slot{aspect-ratio:16/9}
+  .facts{grid-template-columns:1fr}
+  .fact{grid-template-columns:84px 1fr;gap:12px}
+  .issue{padding-block:14px}
+  .solution{padding-block:18px}
+  .screen-group{margin-top:44px}
+  .screen-group-head{display:block}
+  .screen-group-head p{margin-top:9px}
+  .token-grid{grid-template-columns:1fr 1fr}
+  .token-card{padding:14px;min-height:145px}
+  .footer{display:block}
+  .footer span{display:block;margin-top:7px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
 <body>
 <nav class="topbar"><a class="brand" href="https://hmi-ux-portfolio.vercel.app/" aria-label="返回作品集首页">335EU / EXPERIENCE STUDY</a><div class="navlinks"><a href="#overview">项目</a><a href="#research">竞品</a><a href="#before">原始体验</a><a href="#strategy">设计策略</a><a href="#screens">最终界面</a><a href="#system">设计系统</a></div><a class="top-index home-return" href="https://hmi-ux-portfolio.vercel.app/"><span aria-hidden="true">←</span> 返回作品集首页</a></nav>
 <header class="hero hero-combined" id="top">
@@ -696,9 +803,10 @@ header.hero.hero-combined .hero-bottom{z-index:3!important}
 <div class="issue-list reveal"><div class="issue"><span class="issue-num">01</span><h4>信息层级与焦点</h4></div><div class="issue"><span class="issue-num">02</span><h4>高频操作的触达路径</h4></div><div class="issue"><span class="issue-num">03</span><h4>跨模块组件一致性</h4></div><div class="issue"><span class="issue-num">04</span><h4>海外场景的信息适配</h4></div></div></div></section>
 <section class="section" id="strategy"><div class="wrap"><div class="section-head reveal"><div><div class="kicker">04 / 设计策略</div><h2>让操作更直接</h2></div><p class="section-intro">将研究洞察转化为可感知的界面改进。</p></div>
 <div class="solution-list reveal">
-<article class="solution"><span class="solution-no">01</span><div><h3>信息层级</h3><p class="benefit">突出导航、媒体与车辆状态。</p></div></article>
-<article class="solution"><span class="solution-no">02</span><div><h3>快捷操作</h3><p class="benefit">整合空调、座椅等高频入口。</p></div></article>
-<article class="solution"><span class="solution-no">03</span><div><h3>功能结构</h3><p class="benefit">简化媒体与车辆设置路径。</p></div></article>
+<article class="solution"><span class="solution-no">01</span><div class="solution-main"><h3>信息层级</h3><p class="reason">重新梳理桌面信息的主次关系。</p></div><div class="benefit"><b>DESIGN FOCUS</b>导航、媒体与车辆状态形成清晰分区。</div></article>
+<article class="solution"><span class="solution-no">02</span><div class="solution-main"><h3>快捷操作</h3><p class="reason">围绕高频场景整合常用控制入口。</p></div><div class="benefit"><b>DESIGN FOCUS</b>减少查找步骤，让常用功能更容易触达。</div></article>
+<article class="solution"><span class="solution-no">03</span><div class="solution-main"><h3>控制体验</h3><p class="reason">优化空调与座椅的调节表达。</p></div><div class="benefit"><b>DESIGN FOCUS</b>强化可视化状态与操作反馈。</div></article>
+<article class="solution"><span class="solution-no">04</span><div class="solution-main"><h3>视觉系统</h3><p class="reason">统一不同功能模块的界面规则。</p></div><div class="benefit"><b>DESIGN FOCUS</b>规范图标、组件、间距与状态表现。</div></article>
 </div></div></section></div></section>
 <section class="section" id="screens"><div class="wrap"><div class="section-head reveal"><div><div class="kicker">05 / 最终界面</div><h2>六个核心场景</h2></div><p class="section-intro">以首页为视觉基线，延展六个高频场景。黑夜与白天保持同一套组件规则。</p></div>
 <div class="screen-group reveal"><div class="screen-group-head"><div><div class="section-no">01 / HOME</div><h3>桌面首页</h3></div><p>首页以导航、媒体和车辆视觉建立主次关系。</p></div><div class="mode-grid"><article class="mode-card"><div class="mode-label"><span>DARK THEME</span><span>1920 × 1080</span></div><div class="screen-slot"><img src="/assets/335eu-v31-01.webp" alt="335EU 已确认优化后首页，黑夜主题" loading="lazy"></div><div class="screen-caption">桌面首页 / 黑夜</div></article><article class="mode-card"><div class="mode-label"><span>LIGHT THEME</span><span>1920 × 1080</span></div><div class="screen-slot"><div class="artwork-pending"><span class="pending-index">ARTWORK / 白天</span><strong>桌面首页 · 白天</strong><small>待补入最终高保真设计稿</small></div></div><div class="screen-caption">桌面首页 / 白天</div></article></div></div>
