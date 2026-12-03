@@ -1015,5 +1015,36 @@ header.hero.hero-combined .hero-bottom{left:var(--page-inset)!important;right:va
 .section{padding-block:var(--section-space)!important}
 .section .section-head,#screens .section-head{margin-bottom:var(--heading-space)!important}
 @media(max-width:600px){:root{--section-space:40px;--heading-space:28px;--module-space:32px}}
+</style><style id="335eu-responsive-v56">
+*,*::before,*::after{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:clip}
+img,video,canvas,svg,iframe{max-width:100%}
+img,video{height:auto}
+.wrap>*,.hero-content>*,.comp-grid>*,.mode-grid>*,.token-grid>*,.outcome-grid>*{min-width:0}
+.hero-facts dd,.section-intro,.comp-grid p{overflow-wrap:anywhere}
+@media(max-width:1100px){
+.topbar .navlinks{gap:12px}
+.comp-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:900px){
+header.hero.hero-combined .hero-content{grid-template-columns:minmax(0,1fr)!important;min-height:0!important;padding-block:72px 100px!important;gap:32px!important}
+header.hero.hero-combined .hero-facts{width:100%!important;max-width:none!important}
+.section-head,.source-board-layout,.motion-layout,.mode-grid,.screen-group:nth-of-type(even) .mode-grid,.outcome-grid,.before-grid{grid-template-columns:minmax(0,1fr)!important}
+.topbar{height:auto!important;min-height:62px;flex-wrap:wrap;padding-block:12px!important;gap:10px!important}
+.topbar .navlinks{display:flex!important;order:3;width:100%;overflow-x:auto;white-space:nowrap;justify-content:flex-start;gap:20px;padding-block:6px}
+}
+@media(max-width:767px){
+:root{--page-gutter:20px;--section-space:40px;--heading-space:28px}
+.comp-grid,.token-grid{grid-template-columns:minmax(0,1fr)!important}
+header.hero.hero-combined .hero-content{padding-block:48px 88px!important}
+header.hero.hero-combined h1{font-size:clamp(48px,12vw,80px)!important;line-height:1.05!important}
+header.hero.hero-combined h1 em{font-size:clamp(30px,8vw,48px)!important}
+header.hero.hero-combined .hero-facts{grid-template-columns:minmax(0,1fr)!important;padding:16px!important}
+.section-head h2{font-size:clamp(30px,7vw,44px)!important}
+.section-head{gap:12px!important}
+.section-head:after{display:none}
+.competitor-tabs{display:flex;overflow-x:auto;white-space:nowrap;max-width:100%}
+.topbar .home-return{font-size:11px!important;gap:6px!important}
+}
 </style></body>
 </html>
