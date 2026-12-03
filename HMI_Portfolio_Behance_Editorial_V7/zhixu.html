@@ -163,6 +163,110 @@
  .device-activity{display:none}
 }
 
+
+/* Premium product-workspace hero visual */
+.hero-art{height:500px;display:block;position:relative;padding-top:25px;overflow:visible}
+.workspace-showcase{height:425px;width:100%;display:grid;grid-template-columns:94px 1fr;background:#fff;border:1px solid #dedbe3;border-radius:9px;overflow:hidden;box-shadow:0 30px 75px #28233118,0 4px 14px #28233108;color:#272431}
+.workspace-rail{background:#211e2a;color:#f8f6fb;padding:17px 9px 12px;display:flex;flex-direction:column}
+.workspace-brand{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:650;letter-spacing:.06em;padding:2px 4px 27px}
+.brand-mark{width:21px;height:21px;border-radius:6px;background:#8774bf;color:white;display:grid;place-items:center;font-size:11px}
+.rail-label{font-size:7px;color:#888293;letter-spacing:.12em;padding:0 7px 9px}
+.rail-item{display:flex;align-items:center;gap:7px;padding:9px 7px;margin:2px 0;border-radius:4px;color:#b9b3c4;font-size:8px;white-space:nowrap}
+.rail-item i{font-style:normal;font-size:11px;width:12px;text-align:center;color:#aaa1bc}
+.rail-item.active{background:#51436f;color:#fff}
+.rail-item.active i{color:#d6c9f2}
+.rail-bottom{margin-top:auto;border-top:1px solid #ffffff1a;padding:12px 2px 0;display:flex;align-items:center;gap:6px;font-size:7px;color:#e9e5ef;white-space:nowrap}
+.rail-bottom small{display:block;color:#938da0;font-size:6px;margin-top:3px}
+.rail-bottom b{margin-left:auto;color:#aaa4b4;font-size:12px}
+.rail-avatar,.top-avatar{width:21px;height:21px;border-radius:50%;background:#e8e2f2;color:#68578f;display:grid;place-items:center;font-size:8px;flex:none}
+.workspace-main{min-width:0;padding:0 19px 15px;background:#fcfbfd}
+.workspace-top{height:35px;border-bottom:1px solid #eeebf1;display:flex;align-items:center;justify-content:space-between;font-size:7px;color:#938d9b}
+.workspace-top>div{display:flex;align-items:center;gap:10px}
+.top-date{font-size:7px;color:#a29ca9}
+.top-avatar{width:19px;height:19px}
+.workspace-heading{display:flex;justify-content:space-between;align-items:center;padding:16px 0 11px}
+.workspace-heading small{font-size:7px;color:#8d7ab9;letter-spacing:.12em}
+.workspace-heading h3{font-size:17px;letter-spacing:-.045em;margin:5px 0 3px;font-weight:650}
+.workspace-heading p{font-size:8px;color:#9993a0;margin:0}
+.new-project{font-size:8px;background:#7866b2;color:white;padding:8px 11px;border-radius:4px;white-space:nowrap}
+.workspace-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.workspace-kpis>div{border:1px solid #ece9f0;border-radius:5px;padding:9px 10px;background:#fff;position:relative}
+.workspace-kpis small{display:block;font-size:7px;color:#8f8998}
+.workspace-kpis strong{font-size:20px;line-height:1.3;display:block;margin:4px 0;color:#282431;font-weight:650;letter-spacing:-.04em}
+.workspace-kpis span{font-size:6px;color:#a39daa}
+.workspace-kpis span b{color:#5d9b83;font-weight:650}
+.workspace-lower{display:grid;grid-template-columns:1.35fr .85fr;gap:9px;margin-top:9px;min-height:220px}
+.campaign-panel{border:1px solid #ece8f0;border-radius:5px;overflow:hidden;background:#fff;min-width:0}
+.campaign-visual{height:165px;position:relative;overflow:hidden;background:linear-gradient(120deg,#282431 0%,#453a58 53%,#8172a5 100%);color:#fff;padding:11px 13px}
+.campaign-overline{position:relative;z-index:2;font-size:6px;letter-spacing:.16em;color:#d8d0e6}
+.campaign-graphic{position:absolute;right:5px;top:12px;width:52%;height:145px;overflow:hidden}
+.campaign-graphic:before{content:"";position:absolute;inset:8px 15px 0 15px;border:1px solid #ffffff52;transform:skewY(-24deg) rotate(-15deg);border-radius:48% 8% 42% 12%}
+.campaign-graphic:after{content:"";position:absolute;right:7px;top:18px;width:105px;height:105px;background:linear-gradient(135deg,#d9cbed 0%,#9c88c2 46%,#66547f 100%);clip-path:polygon(50% 0,100% 24%,82% 100%,13% 86%,0 28%);filter:drop-shadow(0 14px 18px #16121f66)}
+.campaign-graphic span{position:absolute;z-index:2;right:18px;bottom:7px;font:italic 12px Georgia,serif;line-height:1.05;letter-spacing:.08em;color:#f2edf8;text-align:right}
+.campaign-graphic i{position:absolute;left:0;top:26px;width:110px;height:1px;background:#ffffff66;transform:rotate(-32deg)}
+.campaign-graphic b{position:absolute;left:20px;bottom:4px;width:1px;height:90px;background:#ffffff45;transform:rotate(28deg)}
+.campaign-copy{position:absolute;left:14px;bottom:14px;z-index:3}
+.campaign-copy small{font-size:7px;color:#d9d1e6;display:block;margin-bottom:6px}
+.campaign-copy strong{display:block;font-size:19px;line-height:1.25;letter-spacing:-.05em;font-weight:600}
+.campaign-copy span{display:block;font-size:6px;color:#d0c8dd;margin-top:8px}
+.campaign-index{position:absolute;right:12px;top:12px;font-size:6px;color:#d4cbe1;letter-spacing:.12em}
+.campaign-footer{padding:9px 11px;display:grid;grid-template-columns:1fr auto;gap:3px 8px;align-items:center}
+.campaign-footer b{font-size:8px;display:block}
+.campaign-footer small{font-size:6px;color:#a19ba8;display:block;margin-top:3px}
+.progress-label{font-size:6px;color:#938d9a}.progress-label b{display:inline;font-size:8px;color:#7564aa}
+.progress-track{grid-column:1/-1;height:3px;background:#eeeaf3;border-radius:4px;overflow:hidden;margin-top:3px}
+.progress-track i{display:block;width:72%;height:100%;background:#8977bd;border-radius:4px}
+.workspace-activity{border:1px solid #ece8f0;border-radius:5px;background:#fff;padding:11px 10px;min-width:0}
+.activity-head{font-size:8px;font-weight:650;display:flex;justify-content:space-between;align-items:center;margin-bottom:7px}
+.activity-head span{font-size:6px;color:#8c7ab8;font-weight:500}
+.activity-row{display:flex;gap:7px;align-items:flex-start;padding:9px 0;border-top:1px solid #f1eef4}
+.activity-icon{width:17px;height:17px;border-radius:5px;display:grid;place-items:center;font-size:8px;font-style:normal;flex:none}
+.activity-icon.violet{background:#f0ecf7;color:#7866ad}.activity-icon.peach{background:#f8eee9;color:#c58a6d}.activity-icon.grey{background:#f0eff2;color:#8f8998}
+.activity-row b{display:block;font-size:7px;font-weight:600;color:#494452}
+.activity-row small{display:block;font-size:6px;color:#a39daa;margin-top:3px}
+.assistant-tip{display:flex;gap:7px;align-items:center;background:#f6f3fa;border-radius:4px;padding:8px;margin-top:6px}
+.assistant-tip>span{font-size:11px;color:#806db5}
+.assistant-tip b{font-size:7px;display:block}
+.assistant-tip small{font-size:6px;color:#8f8998;display:block;margin-top:3px}
+.art-index{top:0;right:0;font-size:9px;color:#8e8797;letter-spacing:.12em}
+.art-label{bottom:0;left:0;font-size:9px;color:#898391;letter-spacing:.1em}
+@media(max-width:850px){
+ .hero-art{height:auto;padding:20px 0 32px}
+ .workspace-showcase{height:auto;min-height:400px;grid-template-columns:76px 1fr}
+ .workspace-rail{padding:14px 7px}
+ .workspace-main{padding:0 12px 12px}
+ .workspace-heading h3{font-size:14px}
+ .workspace-lower{grid-template-columns:1fr;min-height:0}
+ .campaign-visual{height:145px}
+ .workspace-activity{display:none}
+}
+@media(max-width:520px){
+ .workspace-showcase{grid-template-columns:58px 1fr}
+ .workspace-brand{font-size:9px;gap:4px;padding:2px 0 20px}
+ .brand-mark{width:17px;height:17px;font-size:9px}
+ .rail-label{font-size:6px;padding-left:3px}
+ .rail-item{font-size:6px;gap:3px;padding:8px 3px}
+ .rail-item i{font-size:9px;width:10px}
+ .rail-bottom{font-size:6px}
+ .workspace-main{padding:0 8px 9px}
+ .workspace-top{font-size:6px}
+ .top-date{display:none}
+ .workspace-heading{padding:13px 0 9px}
+ .workspace-heading h3{font-size:12px}
+ .workspace-heading p{font-size:7px}
+ .new-project{font-size:6px;padding:7px}
+ .workspace-kpis{gap:4px}
+ .workspace-kpis>div{padding:7px 5px}
+ .workspace-kpis small{font-size:6px}
+ .workspace-kpis strong{font-size:16px}
+ .workspace-kpis span{font-size:5px}
+ .campaign-visual{height:140px;padding:9px}
+ .campaign-copy{left:10px;bottom:10px}
+ .campaign-copy strong{font-size:15px}
+ .campaign-graphic{right:-12px;width:55%}
+ .campaign-graphic:after{width:78px;height:78px}
+}
+
 </style>
 </head>
 <body>
@@ -170,7 +274,38 @@
 <header class="topbar"><div class="topright"><span>智序 · AI 智能业务工作台</span><span>产品设计案例 / 03</span></div><a class="back" href="index.html">返回作品集首页 <span aria-hidden="true">↗</span></a></header>
 <section class="hero">
 <div class="hero-grid"><div><div class="eyebrow">智序 / AI 智能业务工作台 · 产品设计案例</div><h1>让业务与创作<br><em>自然协同。</em></h1><p class="hero-lead">智序是一套连接个人创作与企业协作的跨端智能业务工作台。以同一条业务流为核心，让灵感、需求、创作、审核与交付在手机和桌面之间持续流转。</p><div class="meta"><div><span>项目类型</span><b>AI 智能业务平台</b></div><div><span>设计范围</span><b>产品策略 / UX / UI</b></div><div><span>产品形态</span><b>桌面端 + 移动端</b></div><div><span>项目属性</span><b>概念产品设计</b></div></div></div>
-<div class="hero-art"><div class="art-index">CASE 03 / 2026</div><div class="device-composition"><div class="device-desktop"><div class="device-top"><i></i><i></i><i></i></div><div class="device-body"><div class="device-side"><b>ZHIXU</b><span>总览</span><span>我的项目</span><span>创作空间</span><span>品牌资产</span><span>团队审核</span><div class="side-foot">工作空间<br>个人与团队</div></div><div class="device-main"><div class="device-main-head"><div><div class="device-heading">早上好，今天继续向前。</div><div class="device-sub">项目动态与协作进度一览</div></div><div class="device-avatar">林</div></div><div class="device-stats"><span>进行中项目<b>08</b></span><span>待我审核<b>03</b></span><span>本月已交付<b>12</b></span></div><div class="device-project"><div class="device-feature"><div class="feature-meta">FEATURED PROJECT　/　2026</div><div class="feature-title">春季品牌企划<br>让灵感形成影响力</div><div class="feature-foot">品牌传播 · 视觉内容 · 多渠道发布</div></div><div class="device-activity"><div class="activity-title">最近协作动态</div><div class="activity-item"><i class="activity-dot"></i><div><b>视觉方案已更新</b><small>品牌春季企划 · 12 分钟前</small></div></div><div class="activity-item"><i class="activity-dot"></i><div><b>有一项内容待确认</b><small>新品发布 · 1 小时前</small></div></div><div class="activity-item"><i class="activity-dot"></i><div><b>新评论已加入</b><small>社交媒体模板 · 今天</small></div></div></div></div></div></div></div></div><div class="art-label">一套业务体系　/　桌面端深度创作　·　移动端即时协作</div></div></div><div class="hero-foot"><span>ZHIXU / AI BUSINESS WORKSPACE</span><span>SCROLL TO EXPLORE ↓</span></div>
+<div class="hero-art">
+<div class="art-index">产品工作台　/　概念界面</div>
+<div class="workspace-showcase">
+  <div class="workspace-rail">
+    <div class="workspace-brand"><span class="brand-mark">知</span><span>智序</span></div>
+    <div class="rail-label">工作空间</div>
+    <div class="rail-item active"><i>▦</i>项目总览</div>
+    <div class="rail-item"><i>◇</i>我的项目</div>
+    <div class="rail-item"><i>✳</i>创作空间</div>
+    <div class="rail-item"><i>▧</i>品牌资产</div>
+    <div class="rail-item"><i>◷</i>团队审核</div>
+    <div class="rail-bottom"><span class="rail-avatar">林</span><span>林设计师<small>个人工作区</small></span><b>···</b></div>
+  </div>
+  <div class="workspace-main">
+    <div class="workspace-top"><span>工作空间　/　项目总览</span><div><span class="top-date">周三 · 04月16日</span><span class="top-avatar">林</span></div></div>
+    <div class="workspace-heading"><div><small>工作概览</small><h3>让每个好想法，顺利抵达。</h3><p>从灵感到交付，所有进展一目了然。</p></div><span class="new-project">＋ 新建项目</span></div>
+    <div class="workspace-kpis">
+      <div><small>进行中的项目</small><strong>08</strong><span>较上周 <b>+2</b></span></div>
+      <div><small>待处理事项</small><strong>03</strong><span>需要你的关注</span></div>
+      <div><small>本月已交付</small><strong>12</strong><span>保持稳定推进</span></div>
+    </div>
+    <div class="workspace-lower">
+      <div class="campaign-panel">
+        <div class="campaign-visual"><div class="campaign-overline">品牌企划　/　2026 春季</div><div class="campaign-graphic"><span>FORM<br>OF<br>SPRING</span><i></i><b></b></div><div class="campaign-copy"><small>春季品牌传播企划</small><strong>让灵感<br>形成影响力。</strong><span>视觉内容 · 品牌传播 · 多渠道发布</span></div><div class="campaign-index">项目精选　01</div></div>
+        <div class="campaign-footer"><div><b>春季品牌企划</b><small>最近更新 · 12 分钟前</small></div><span class="progress-label">进度  <b>72%</b></span><div class="progress-track"><i></i></div></div>
+      </div>
+      <div class="workspace-activity"><div class="activity-head">协作动态 <span>查看全部 ↗</span></div><div class="activity-row"><i class="activity-icon violet">✓</i><div><b>视觉方案已通过审核</b><small>春季品牌企划 · 12 分钟前</small></div></div><div class="activity-row"><i class="activity-icon peach">↗</i><div><b>收到新的创作需求</b><small>新品发布内容 · 1 小时前</small></div></div><div class="activity-row"><i class="activity-icon grey">＋</i><div><b>团队成员添加了评论</b><small>社交媒体模板 · 今天</small></div></div><div class="assistant-tip"><span>✳</span><div><b>智序建议</b><small>有 3 项待确认内容，可以集中处理。</small></div></div></div>
+    </div>
+  </div>
+</div>
+<div class="art-label">同一业务体系　/　统一数据与任务　/　跨端连续协作</div>
+</div>/div><div class="hero-foot"><span>ZHIXU / AI BUSINESS WORKSPACE</span><span>SCROLL TO EXPLORE ↓</span></div>
 </section>
 <section class="section" id="challenge"><div class="section-head"><div class="section-no">01 / 背景与机会</div><div><h2>工具越来越多，<br>业务却仍然断在工具之间。</h2><p class="section-intro">从需求提出到内容交付，团队需要在沟通、创作、资产管理和审批工具之间反复切换。信息散落在不同终端，任务上下文难以延续，创作与协作也因此被拆成彼此独立的环节。</p></div></div>
 <div class="insight-grid"><article class="insight"><div class="num">01</div><h3>上下文不断丢失</h3><p>需求在消息中提出，文件在桌面编辑，意见又回到聊天里。每次切换都需要重新解释背景。</p></article><article class="insight"><div class="num">02</div><h3>创作与协作脱节</h3><p>个人创作者关注效率与表达，团队关注规范、审核和交付，两类任务缺少连续的工作界面。</p></article><article class="insight"><div class="num">03</div><h3>资产与版本难追踪</h3><p>品牌素材、模板和内容版本分散管理，修改依据与审批状态难以形成可追溯链路。</p></article></div>
