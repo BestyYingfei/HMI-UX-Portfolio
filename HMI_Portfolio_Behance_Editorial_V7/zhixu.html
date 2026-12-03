@@ -677,6 +677,47 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
 @media(max-width:1000px){.mobile-showcase{grid-template-columns:1fr}.mobile-intro{max-width:520px}.mobile-device-grid{max-width:820px;margin:auto;width:100%}}
 @media(max-width:620px){.mobile-showcase{padding:18px 12px;gap:20px}.mobile-device-grid{grid-template-columns:1fr;max-width:300px;gap:22px}.phone-ui{height:540px;padding:15px}.phone-greeting h4{font-size:22px}.phone-create{padding:14px 10px}.phone-shortcuts{margin:16px 0 20px}.phone-section-title{font-size:12px}.phone-project{padding:10px 0}.phone-project b{font-size:9px}.phone-project small{font-size:7px}.phone-timeline>div{min-height:58px}.phone-review-art{height:145px}.mobile-device-caption b{font-size:12px}}
 
+
+/* Cross-device business continuity */
+.crossflow{background:#211e29;border:1px solid #3b3546;border-radius:8px;padding:clamp(18px,3vw,38px);color:#f5f1f8;overflow:hidden}
+.crossflow-rail{display:flex;align-items:center;gap:12px;font-size:9px;letter-spacing:.08em;color:#b9aecb;margin-bottom:24px}
+.crossflow-rail i{height:1px;background:linear-gradient(90deg,#7968a7,#51495f);flex:1}
+.crossflow-stage{display:grid;grid-template-columns:1fr 66px 1.25fr 66px 1fr;align-items:center;gap:8px}
+.crossflow-device>small{display:block;font-size:8px;letter-spacing:.1em;color:#b9a9d6;margin-bottom:10px}
+.crossflow-card{background:#faf9fb;color:#292631;border-radius:7px;padding:13px;min-height:250px;box-shadow:0 12px 25px #100e1725}
+.crossflow-icon{width:27px;height:27px;border-radius:7px;background:#eee9f7;color:#7866b1;display:grid;place-items:center;font-size:19px;margin-bottom:10px}
+.crossflow-card>b{font-size:12px}
+.crossflow-card>p{font-size:8px;line-height:1.7;color:#89838f;margin:6px 0 12px}
+.crossflow-field{border:1px solid #ebe7ef;border-radius:4px;padding:8px;margin-top:7px}
+.crossflow-field small,.crossflow-field strong{display:block;font-size:7px}
+.crossflow-field small{color:#99939f;margin-bottom:4px}.crossflow-field strong{font-weight:500}
+.crossflow-status{margin-top:12px;background:#f0edf6;color:#7866af;padding:8px;border-radius:4px;font-size:7px;text-align:center}
+.crossflow-connector{text-align:center;color:#c2b7d1;font-size:7px;line-height:1.6}
+.crossflow-connector i{font-style:normal;display:block;color:#b6a1df;font-size:10px;margin-bottom:7px}
+.crossflow-desktop .crossflow-card{padding:10px}
+.crossflow-desktop-top{display:flex;justify-content:space-between;align-items:center;font-size:8px;margin-bottom:9px}
+.crossflow-desktop-top span{font-size:6px;color:#8c8593}
+.crossflow-workspace{display:grid;grid-template-columns:24px 1fr;gap:7px;height:145px}
+.crossflow-work-nav{background:#292631;border-radius:3px;display:flex;flex-direction:column;align-items:center;padding-top:10px;gap:12px}
+.crossflow-work-nav i{width:8px;height:8px;border-radius:2px;background:#8e7bbb}
+.crossflow-work-main{min-width:0;background:#f0edf2;padding:8px;display:flex;flex-direction:column;gap:7px}
+.crossflow-art{flex:1;min-height:0;background:linear-gradient(130deg,#383241,#756b83);padding:9px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.crossflow-art:after{content:"";position:absolute;right:5px;top:12px;width:75px;height:75px;border:1px solid #ffffff60;border-radius:50%;box-shadow:0 0 0 10px #ffffff0b}
+.crossflow-art span,.crossflow-art b{position:relative;z-index:1}.crossflow-art span{font-size:6px;letter-spacing:.12em}.crossflow-art b{font-size:18px;line-height:1.15}
+.crossflow-work-meta b,.crossflow-work-meta small{display:block;font-size:7px}.crossflow-work-meta small{font-size:6px;color:#89838f;margin-top:3px}
+.crossflow-review-top{display:flex;justify-content:space-between;align-items:center;font-size:10px}
+.crossflow-review-top em{font-style:normal;font-size:6px;color:#806db8;background:#f0ecf7;padding:4px 5px}
+.crossflow-review-art{height:105px;margin-top:12px;background:linear-gradient(130deg,#383241,#756b83);padding:9px;color:white;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.crossflow-review-art span{font-size:6px;letter-spacing:.1em}.crossflow-review-art b{font-size:17px;line-height:1.2}
+.crossflow-review-note{padding:10px 0;border-bottom:1px solid #eeeaf1}.crossflow-review-note b{font-size:8px}.crossflow-review-note p{font-size:7px;line-height:1.6;color:#77717d;margin:5px 0 0}
+.crossflow-review-actions{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:10px}
+.crossflow-review-actions span,.crossflow-review-actions strong{font-size:7px;text-align:center;padding:8px 2px;border-radius:4px;font-weight:500}
+.crossflow-review-actions span{background:#f2f0f3;color:#77717d}.crossflow-review-actions strong{background:#806db8;color:#fff}
+.crossflow-footer{display:grid;grid-template-columns:repeat(3,1fr) 1.5fr;gap:10px;border-top:1px solid #484151;margin-top:25px;padding-top:17px;align-items:center}
+.crossflow-footer div b,.crossflow-footer div span{display:block}.crossflow-footer div b{font-size:10px}.crossflow-footer div span{font-size:7px;color:#b3a9c0;margin-top:4px}
+.crossflow-footer p{font-size:10px;text-align:right;color:#c7b9dc;margin:0}
+@media(max-width:760px){.crossflow-stage{grid-template-columns:1fr;gap:12px}.crossflow-device{max-width:420px;width:100%;margin:auto}.crossflow-card{min-height:0}.crossflow-connector{padding:4px}.crossflow-connector i{margin:0}.crossflow-connector span{display:inline}.crossflow-desktop{max-width:520px}.crossflow-footer{grid-template-columns:repeat(3,1fr)}.crossflow-footer p{grid-column:1/-1;text-align:left}}
+
 </style>
 </head>
 <body>
@@ -727,8 +768,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
 <div class="device-stage"><div class="desktop"><div class="windowbar"><i></i><i></i><i></i></div><div class="deskbody"><aside class="sidebar"><div class="brand">ZHIXU / 智序</div><div class="navitem active">工作台概览</div><div class="navitem">我的创作</div><div class="navitem">项目空间</div><div class="navitem">品牌资产</div><div class="navitem">团队审核</div><div class="navitem">数据中心</div></aside><div class="deskcontent"><div class="welcome">早上好，开始今天的创作。</div><div class="sub">你的项目进度与待处理事项都在这里</div><div class="metrics"><div class="metric"><small>进行中项目</small><b>08</b></div><div class="metric"><small>待我审核</small><b>03</b></div><div class="metric"><small>本周已交付</small><b>12</b></div></div><div class="workrow"><div class="workcard"><b>品牌春季传播方案</b><p>视觉内容 · 正在编辑</p><div class="purplebar"><span></span></div></div><div class="workcard"><b>新品发布内容包</b><p>团队项目 · 等待审核</p><div class="purplebar"><span style="width:42%"></span></div></div><div class="workcard"><b>社交媒体模板</b><p>品牌资产 · 最近更新</p></div><div class="workcard"><b>活动主视觉延展</b><p>协作任务 · 2 条新评论</p></div></div></div></div></div>
 <div class="device-note"><h3>桌面端<br>承载复杂创作与管理</h3><p>为高频编辑、项目管理和团队协作提供完整工作空间，让复杂任务有清晰的结构与连续的上下文。</p><ul><li>专业内容编辑与多格式输出</li><li>品牌资产、模板与项目管理</li><li>版本比较、评论与审核处理</li></ul><div class="phone"><div class="phone-screen"><div class="phone-top"><span>9:41</span><span>•••</span></div><div class="phone-title">把灵感，<br>变成下一步。</div><div class="phone-caption">记录想法，发起需求，随时跟进</div><div class="quick"><div><b>＋ 灵感记录</b>快速保存想法</div><div><b>↗ 发起需求</b>创建协作任务</div></div><div class="task"><strong>待我处理 · 3</strong><span>新品发布视觉方案 · 等待确认</span></div><div class="task"><strong>项目动态</strong><span>春季传播方案有新的反馈</span></div></div></div></div><div class="device-caption"><span>DESKTOP / 深度生产与管理</span><span>MOBILE / 灵感捕捉与即时协同</span></div></div>
 </section>
-<div class="dark-section"><section class="section wrap" id="workflow"><div class="section-head"><div class="section-no">04 / 核心业务流程</div><div><h2>从一个想法开始，<br>直到成果被真正交付。</h2><p class="section-intro">以跨端任务为主线，保证每一步都有明确的输入、责任人与状态反馈。用户可以在手机端发起，在桌面端深化创作，再回到移动端完成确认。</p></div></div>
-<div class="flow"><div class="flow-step"><small>01</small><h4>需求发起</h4><p>记录目标、背景、交付要求与期望时间。</p></div><div class="flow-step"><small>02</small><h4>智能规划</h4><p>AI 梳理需求，建议任务结构与创作方向。</p></div><div class="flow-step"><small>03</small><h4>内容创作</h4><p>调用模板与品牌资产，生成并编辑内容。</p></div><div class="flow-step"><small>04</small><h4>团队审核</h4><p>围绕版本评论、修改、复核与确认。</p></div><div class="flow-step"><small>05</small><h4>发布交付</h4><p>输出多格式成果，归档版本与任务记录。</p></div></div>
+<div class="dark-section"><section class="section wrap" id="workflow"><div class="section-head"><div class="section-no">04 / 跨端业务闭环</div><div><h2>同一条业务，<br>在不同终端自然接力。</h2><p class="section-intro">手机端发起需求，桌面端完成深度创作与团队协作，移动端接收审核结果。角色与设备各司其职，项目、内容、版本和状态始终保持连续。</p></div></div>
+<div class="crossflow">
+<div class="crossflow-rail"><span>业务发起</span><i></i><span>内容生产</span><i></i><span>审核交付</span></div>
+<div class="crossflow-stage"><div class="crossflow-device"><small>01 / 移动端 · 发起者</small><div class="crossflow-card"><div class="crossflow-icon">＋</div><b>提交创作需求</b><p>填写目标、受众、内容方向与期望时间。</p><div class="crossflow-field"><small>项目名称</small><strong>春季品牌传播</strong></div><div class="crossflow-field"><small>需求描述</small><strong>围绕春季新品，生成一组传播视觉</strong></div><div class="crossflow-status">需求已提交　✓</div></div></div>
+<div class="crossflow-connector"><i>01 → 02</i><span>需求与附件<br>同步至项目</span></div>
+<div class="crossflow-device crossflow-desktop"><small>02 / 桌面端 · 创作者与团队</small><div class="crossflow-card"><div class="crossflow-desktop-top"><b>创作工作区</b><span>项目上下文已载入</span></div><div class="crossflow-workspace"><div class="crossflow-work-nav"><i></i><i></i><i></i><i></i></div><div class="crossflow-work-main"><div class="crossflow-art"><span>SPRING / 2026</span><b>让自然<br>成为灵感。</b></div><div class="crossflow-work-meta"><b>AI 辅助创作</b><small>品牌规范 · 素材 · 历史版本</small></div></div></div><div class="crossflow-status">版本 V03　已提交审核　↗</div></div></div>
+<div class="crossflow-connector"><i>02 → 03</i><span>版本、评论与<br>审核状态同步</span></div>
+<div class="crossflow-device"><small>03 / 移动端 · 审核者</small><div class="crossflow-card"><div class="crossflow-review-top"><b>待我审核</b><em>待处理</em></div><div class="crossflow-review-art"><span>SPRING COLLECTION</span><b>让自然<br>成为灵感。</b></div><div class="crossflow-review-note"><b>审核意见</b><p>主视觉方向已确认，请同步检查移动端裁切。</p></div><div class="crossflow-review-actions"><span>退回修改</span><strong>确认通过</strong></div></div></div></div>
+<div class="crossflow-footer"><div><b>一份需求</b><span>跨端共享</span></div><div><b>一个项目</b><span>版本连续</span></div><div><b>一套状态</b><span>角色协同</span></div><p>切换的是终端，不是工作上下文。</p></div>
+</div>
 </section></div>
 <section class="section" id="screens"><div class="section-head"><div class="section-no">05 / 关键页面设计</div><div><h2>让产品能力，<br>落在真正可用的工作界面里。</h2><p class="section-intro">围绕一条完整业务流展开关键页面：从项目总览进入创作，在品牌规范下完成内容生产，再通过版本审核推动交付。界面强调信息秩序、任务上下文与操作连续性。</p></div></div>
 <div class="product-screens">
