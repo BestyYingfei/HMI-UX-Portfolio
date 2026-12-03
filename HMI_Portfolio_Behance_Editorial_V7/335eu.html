@@ -265,6 +265,27 @@ body{font-family:"Source Han Sans SC","思源黑体","Noto Sans CJK SC","PingFan
  .hero-facts dd{font-size:10px}
 }
 
+
+/* V35 — restore the hero image, rebalance vertical space and keep the next chapter in flow */
+.hero-combined{position:relative;isolation:isolate;min-height:780px;height:auto;overflow:hidden;background:#0b0d14}
+.hero-combined .hero-media{inset:0;z-index:0;opacity:1}
+.hero-combined .hero-media img{display:block;width:100%;height:100%;min-height:780px;object-fit:cover;object-position:center 52%}
+.hero-combined:before{inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,9,16,.78) 0%,rgba(7,9,16,.58) 42%,rgba(7,9,16,.20) 100%),linear-gradient(0deg,rgba(7,9,16,.38) 0%,transparent 55%)}
+.hero-combined .hero-content{position:relative;z-index:2;min-height:780px;align-content:center;align-items:center;padding-top:110px;padding-bottom:125px}
+.hero-combined .hero-copy{align-self:center}
+.hero-combined .hero-facts{align-self:center;background:rgba(8,9,12,.30);border-color:rgba(255,255,255,.24)}
+.hero-combined .hero-bottom{z-index:3}
+@media(max-width:900px){
+ .hero-combined{min-height:900px}
+ .hero-combined .hero-media img{min-height:900px;object-position:58% center}
+ .hero-combined .hero-content{min-height:900px;align-content:center;padding-top:100px;padding-bottom:120px}
+}
+@media(max-width:600px){
+ .hero-combined{min-height:980px}
+ .hero-combined .hero-media img{min-height:980px;object-position:60% center}
+ .hero-combined .hero-content{min-height:980px;padding-top:88px;padding-bottom:120px}
+}
+
 </style>
 <style>
 /* V20 — editorial art direction: image-led, quiet typography, generous negative space */
