@@ -219,6 +219,19 @@ body{font-family:"Source Han Sans SC","思源黑体","Noto Sans CJK SC","PingFan
 @media(max-width:800px){.overview-top{grid-template-columns:1fr;gap:34px}.overview-facts{max-width:none}.overview-lead h2{font-size:clamp(36px,8vw,58px)}}
 @media(max-width:560px){.overview-section{padding:72px 0}.overview-facts{grid-template-columns:1fr 1fr;column-gap:16px}.overview-visual{margin-top:34px;border-radius:12px}.overview-visual figcaption{font-size:8px;padding:11px 12px}}
 
+
+/* V33 — reduce oversized overview typography; avoid repeating the hero image */
+.overview-section{padding:clamp(64px,6vw,88px) 0 clamp(72px,7vw,100px)}
+.overview-top{grid-template-columns:minmax(0,1.12fr) minmax(320px,.88fr);gap:clamp(36px,6vw,88px);align-items:center}
+.overview-lead .kicker{margin-bottom:20px}
+.overview-lead h2{font-size:clamp(30px,3.5vw,48px);line-height:1.25;letter-spacing:-.045em;max-width:700px}
+.overview-lead p{font-size:12px;line-height:1.9;max-width:590px;margin-top:18px}
+.overview-facts{column-gap:22px}
+.overview-fact{padding:14px 0 15px}
+.overview-fact dt{font-size:8px}
+.overview-fact dd{font-size:11px;line-height:1.7;margin-top:7px}
+@media(max-width:800px){.overview-top{grid-template-columns:1fr;gap:28px}.overview-lead h2{font-size:clamp(29px,6vw,42px)}}
+
 </style>
 <style>
 /* V20 — editorial art direction: image-led, quiet typography, generous negative space */
@@ -584,10 +597,7 @@ body{color:var(--type-primary);letter-spacing:.008em}
     <div class="overview-fact"><dt>项目性质</dt><dd>概念优化方案 · 未量产</dd></div>
   </dl>
 </div>
-<figure class="overview-visual reveal">
-  <img src="/assets/335eu-v31-01.webp" alt="335EU 海外座舱优化后的首页界面" loading="eager"/>
-  <figcaption><span>335EU / GLOBAL COCKPIT EXPERIENCE</span><span>优化后 · 桌面首页</span></figcaption>
-</figure>
+
 </div></section>
 <section class="section" id="research"><span class="chapter-index" aria-hidden="true">02</span><div class="wrap"><div class="section-head reveal"><div><div class="kicker">02 / 竞品研究</div><h2>观察成熟方案</h2></div><p class="section-intro">聚焦桌面、快捷控制、空调与设置。</p></div>
 <div aria-label="竞品分析模块" class="competitor-tabs reveal" role="tablist"><button aria-selected="true" class="tab" data-tab="home" role="tab">桌面</button><button aria-selected="false" class="tab" data-tab="quick" role="tab">负一屏</button><button aria-selected="false" class="tab" data-tab="climate" role="tab">空调</button><button aria-selected="false" class="tab" data-tab="settings" role="tab">设置</button></div>
