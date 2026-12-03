@@ -129,14 +129,75 @@ footer{background:var(--bg)}
 }
 @media(max-width:480px){.component-strip,.token-groups{grid-template-columns:1fr}.hero{padding:50px 0 66px}.hero-meta{gap:14px;flex-wrap:wrap}}
 
+
+/* Editorial redesign for overview + design system: fewer containers, stronger hierarchy */
+.overview{padding-top:clamp(78px,8vw,118px)!important;padding-bottom:clamp(92px,9vw,132px)!important}
+.overview .section-head{margin-bottom:54px!important}
+.overview-editorial{display:grid;grid-template-columns:.9fr 1.1fr;gap:8%;align-items:end;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px 0 30px}
+.overview-primary{display:flex;flex-direction:column;align-items:flex-start}
+.overview-label{font-size:9px;letter-spacing:.18em;color:var(--red);margin-bottom:18px}
+.overview-primary strong{font-size:clamp(30px,3.6vw,48px);line-height:1.08;letter-spacing:-.06em;font-weight:450}
+.overview-primary p{font-size:11px;letter-spacing:.04em;color:var(--muted);margin:12px 0 0}
+.overview-secondary{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding-bottom:3px}
+.overview-detail{display:flex;flex-direction:column;gap:13px}
+.overview-detail span{font-size:9px;letter-spacing:.16em;color:var(--red)}
+.overview-detail strong{font-size:12px;line-height:1.9;font-weight:450;letter-spacing:.015em}
+#system{background:var(--dark)!important;color:#f2f0ea!important;padding:clamp(84px,9vw,132px) 0!important}
+#system .section-head{margin-bottom:64px!important}
+#system .section-head .num{color:#c17b82!important}
+#system .section-head h2{color:#f2f0ea!important}
+#system .section-note{color:#aeb7b3!important}
+#system .token-editorial{display:grid;grid-template-columns:.72fr 1.28fr;gap:9%;align-items:stretch;border-top:1px solid #ffffff2b;padding-top:34px}
+#system .token-color-story{display:flex;flex-direction:column;align-items:flex-start}
+#system .token-color-title{display:flex;flex-direction:column;gap:9px}
+#system .token-color-title span{font-size:9px;letter-spacing:.17em;color:#c17b82}
+#system .token-color-title strong{font-size:18px;font-weight:450;color:#f2f0ea}
+#system .token-color{width:100%;height:clamp(116px,15vw,190px);max-width:none;margin:22px 0 12px;background:#1dcad3}
+#system .token-caption{width:100%;max-width:none;display:flex;justify-content:space-between;font-size:10px;color:#aeb7b3}
+#system .token-caption strong{color:#f2f0ea;font-weight:450}
+#system .token-short-note{max-width:29em;margin:18px 0 0;color:#aeb7b3;font-size:10px;line-height:1.85}
+#system .token-index{display:grid;grid-template-columns:1fr 1fr;align-content:start;column-gap:38px;border-top:1px solid #ffffff2b}
+#system .token-index-item{display:grid;grid-template-columns:32px 1fr;column-gap:12px;align-items:baseline;padding:24px 0 22px;border-bottom:1px solid #ffffff24}
+#system .token-index-item>span{font-size:9px;letter-spacing:.12em;color:#c17b82}
+#system .token-index-item strong{font-size:14px;font-weight:450;color:#f2f0ea}
+#system .token-index-item small{grid-column:2;margin-top:7px;font-size:10px;line-height:1.7;color:#aeb7b3}
+@media(max-width:850px){
+ .overview-editorial{grid-template-columns:1fr;gap:30px;padding:24px 0}
+ .overview-secondary{gap:18px}
+ #system .token-editorial{grid-template-columns:1fr;gap:38px}
+ #system .token-color{height:112px}
+ #system .token-index{column-gap:20px}
+}
+@media(max-width:480px){
+ .overview-secondary{grid-template-columns:1fr;gap:22px}
+ #system .token-index{grid-template-columns:1fr}
+}
+
 </style>
 </head>
 <body>
 <header class="top"><nav class="nav"><a class="brand" href="index.html">作品集 <i></i> 红旗 E009</a><div class="navlinks"><a href="#overview">项目概述</a><a href="#system">设计体系</a><a href="#components">组件应用</a><a href="#modules">核心界面</a><a href="#delivery">交付验证</a></div><a class="back" href="index.html">← 返回项目列表</a></nav></header>
 <main>
 <section class="hero"><div class="wrap hero-grid"><div><div class="kicker">项目二 / 智能座舱设计</div><h1>红旗<span>E009</span></h1><h2>设计体系与界面应用</h2><p class="lead">以统一的设计变量与组件规范，支撑核心座舱界面的一致性，并覆盖从设计对齐到交付跟进的完整过程。</p><div class="hero-meta"><span>设计规范</span><span>质量统筹</span><span>核心模块</span></div></div><figure class="hero-visual"><img src="%E7%BA%A2%E6%97%97%E5%A4%A9%E5%B7%A5E009%20HMI%E4%BD%9C%E5%93%81%E9%9B%86%E5%B0%81%E9%9D%A2%20(1).png" alt="红旗 E009 智能座舱界面封面"></figure></div></section>
-<section class="overview" id="overview"><div class="wrap"><div class="section-head"><div><div class="num">01 / 项目概述</div><h2>从规范建立，到界面落地</h2></div><p class="section-note">以设计规范统一界面表现，通过组件应用保持页面一致性，并在交付过程中持续跟进设计质量。</p></div><div class="overview-grid"><div class="overview-item"><span>负责</span><strong>设计规范与质量统筹</strong></div><div class="overview-item"><span>覆盖</span><strong>首页 / 车辆控制 / 空调 / 座椅</strong></div><div class="overview-item"><span>协作</span><strong>设计对齐与交付跟进</strong></div></div></div></section>
-<section class="dark" id="system"><div class="wrap"><div class="section-head"><div><div class="num">02 / 设计体系</div><h2>一套变量，建立统一秩序</h2></div><p class="section-note">将品牌色、语义色、字体、间距与交互状态纳入统一规则，作为组件与页面的共同基础。</p></div><div class="token-layout"><div><p class="token-intro">品牌色与功能语义色分层管理；日夜主题通过语义映射保持一致的识别逻辑。已整理的变量沿用原始规范，未确认项不自行补值。</p><div class="token-color"></div><div class="token-caption"><span>品牌色 / 主色变量</span><strong>#1DCAD3</strong></div></div><div class="token-groups"><div class="token-row"><i></i><div><b>色彩变量</b><p>品牌色、辅助色、语义色与日夜主题映射</p></div></div><div class="token-row"><i></i><div><b>字体规范</b><p>字体家族、字号层级、字重与行高</p></div></div><div class="token-row"><i></i><div><b>布局变量</b><p>间距梯度、内边距与栅格规则</p></div></div><div class="token-row"><i></i><div><b>形态变量</b><p>圆角、阴影、描边与图标粗细</p></div></div><div class="token-row"><i></i><div><b>交互状态</b><p>默认、选中、按压与禁用状态</p></div></div><div class="token-row"><i></i><div><b>主题适配</b><p>白天与黑夜模式下的语义一致性</p></div></div></div></div></div></section>
+<section class="overview" id="overview"><div class="wrap"><div class="section-head"><div><div class="num">01 / 项目概述</div><h2>从规范建立，到界面落地</h2></div><p class="section-note">以设计规范统一界面表现，通过组件应用保持页面一致性，并在交付过程中持续跟进设计质量。</p></div><div class="overview-editorial">
+<div class="overview-primary"><span class="overview-label">ROLE / 项目职责</span><strong>设计统筹</strong><p>设计规范 · 质量把控 · 交付跟进</p></div>
+<div class="overview-secondary">
+<div class="overview-detail"><span>覆盖模块</span><strong>首页　车辆控制　空调　座椅</strong></div>
+<div class="overview-detail"><span>协作方式</span><strong>方案对齐　质量跟进</strong></div>
+</div></div></div></section>
+<section class="dark" id="system"><div class="wrap"><div class="section-head"><div><div class="num">02 / 设计体系</div><h2>一套变量，建立统一秩序</h2></div><p class="section-note">将品牌色、语义色、字体、间距与交互状态纳入统一规则，作为组件与页面的共同基础。</p></div><div class="token-editorial">
+<div class="token-color-story">
+<div class="token-color-title"><span>01 / BRAND COLOR</span><strong>品牌主色</strong></div>
+<div class="token-color"></div>
+<div class="token-caption"><span>品牌色 / 主色变量</span><strong>#1DCAD3</strong></div>
+<p class="token-short-note">以品牌色建立识别，语义色与主题色独立管理。</p>
+</div>
+<div class="token-index">
+<div class="token-index-item"><span>01</span><strong>色彩系统</strong><small>品牌色 · 语义色 · 日夜映射</small></div>
+<div class="token-index-item"><span>02</span><strong>字体规范</strong><small>字体家族 · 字号 · 字重</small></div>
+<div class="token-index-item"><span>03</span><strong>布局规则</strong><small>间距梯度 · 内边距 · 栅格</small></div>
+<div class="token-index-item"><span>04</span><strong>形态与状态</strong><small>圆角 · 阴影 · 描边 · 交互状态</small></div>
+</div></div></div></section>
 <section id="components"><div class="wrap"><div class="section-head"><div><div class="num">03 / 组件应用</div><h2>规范进入真实组件</h2></div><p class="section-note">从组件状态、信息容器到操作反馈，保持视觉规则与交互反馈的一致。</p></div><p class="component-intro">组件展示用于说明设计规范如何被复用；下列为结构示意，最终以对应量产设计稿与组件库原稿为准。</p><div class="component-strip"><article class="component"><div class="sample"><span class="sample-button">确认</span></div><small>COMPONENT / 01</small><h3>按钮</h3><p>明确操作层级与主要行为。</p></article><article class="component"><div class="sample"><span class="sample-toggle"></span></div><small>COMPONENT / 02</small><h3>开关</h3><p>区分启用状态与当前反馈。</p></article><article class="component"><div class="sample"><span class="sample-card"><i></i>功能入口</span></div><small>COMPONENT / 03</small><h3>信息卡片</h3><p>组织状态信息与功能入口。</p></article><article class="component"><div class="sample"><span class="sample-modal"><b>模式选择</b><span>选项 · 状态 · 确认</span></span></div><small>COMPONENT / 04</small><h3>弹窗</h3><p>承载次级操作与即时反馈。</p></article></div></div></section>
 <section class="modules" id="modules"><div class="wrap"><div class="section-head"><div><div class="num">04 / 核心界面</div><h2>设计语言，进入真实场景</h2></div><p class="section-note">以实际页面验证信息层级、功能组织与日夜主题的一致性。界面原稿将作为本章节的主要视觉内容。</p></div>
 <article class="module"><div class="module-head"><span class="module-no">01</span><h3>首页</h3><p class="module-copy">以整车场景建立视觉焦点，梳理顶部状态、内容卡片与底部快捷操作的阅读顺序。</p></div><div class="module-image">首页白天 / 黑夜设计稿待接入</div><div class="module-caption"><span>HOME INTERFACE</span><span>白天主题 / 黑夜主题</span></div></article>
