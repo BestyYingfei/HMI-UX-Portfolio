@@ -173,30 +173,77 @@ footer{background:var(--bg)}
  #system .token-index{grid-template-columns:1fr}
 }
 
+
+/* Visual-first layout: graphic evidence over text blocks */
+.overview-editorial,.token-editorial{display:none!important}
+.overview-visual{display:grid;grid-template-columns:.92fr 1.08fr;gap:8%;align-items:center;padding:24px 0 10px}
+.overview-lead{display:flex;align-items:center;gap:28px}
+.overview-orbit{width:140px;flex:0 0 140px}.overview-orbit svg{width:100%;display:block}
+.overview-label{font-size:9px;letter-spacing:.17em;color:var(--red);margin-bottom:14px}
+.overview-lead strong{font-size:clamp(28px,3.2vw,42px);font-weight:450;letter-spacing:-.06em}
+.overview-lead p,.overview-visual-item p{font-size:10px;color:var(--muted);line-height:1.8;margin:9px 0 0}
+.overview-visual-side{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.overview-visual-item{display:flex;gap:12px;align-items:flex-start}
+.overview-icon{width:42px;height:42px;flex:0 0 42px;border-radius:50%;background:#e4e3dc;display:grid;place-items:center}
+.overview-icon svg{width:24px;fill:none;stroke:#963c49;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.overview-visual-item span{display:block;font-size:8px;letter-spacing:.13em;color:#963c49;margin:1px 0 8px}
+.overview-visual-item strong{font-size:13px;font-weight:500}
+#system .token-showcase{display:grid;gap:16px}
+#system .token-showcase-top{display:grid;grid-template-columns:1.05fr .95fr;gap:16px}
+#system .token-palette,#system .token-type,#system .token-metric,#system .token-theme{background:#293532;padding:24px 26px;min-width:0}
+#system .token-showcase-label{font-size:8px;letter-spacing:.16em;color:#c17b82}
+#system .token-showcase h3{font-size:16px;font-weight:450;margin:9px 0 20px;color:#f2f0ea}
+#system .palette-main{display:flex;align-items:center;gap:14px}
+#system .palette-main>i{width:68px;height:68px;background:#1dcad3;display:block}
+#system .palette-main b,#system .palette-main small{display:block}
+#system .palette-main b{font-size:12px;font-weight:450;color:#f2f0ea}
+#system .palette-main small{font-size:9px;color:#aeb7b3;margin-top:5px}
+#system .palette-row{display:flex;gap:7px;margin-top:18px}
+#system .palette-row i{height:24px;flex:1;display:block}
+#system .token-footnote,#system .token-metric>small,#system .token-theme>small{font-size:9px;color:#aeb7b3;display:block;margin-top:10px}
+#system .type-sample{display:flex;align-items:center;gap:15px;padding:8px 0 13px;border-bottom:1px solid #ffffff20}
+#system .type-sample.secondary{padding:13px 0 0;border:0}
+#system .type-sample>strong{font-size:36px;font-weight:450;line-height:1;color:#f2f0ea;min-width:46px}
+#system .type-sample.secondary>strong{font-size:29px;color:#1dcad3}
+#system .type-sample b,#system .type-sample small{display:block}
+#system .type-sample b{font-size:12px;font-weight:450;color:#f2f0ea}
+#system .type-sample small{font-size:9px;color:#aeb7b3;margin-top:5px}
+#system .token-showcase-bottom{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+#system .spacing-bars{height:66px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start}
+#system .spacing-bars i{height:5px;background:#1dcad3;display:block}
+#system .shape-samples{height:66px;display:flex;align-items:center;gap:12px}
+#system .shape-samples i{width:32px;height:32px;border:1px solid #9ba9a2;display:block}
+#system .shape-square{border-radius:2px}#system .shape-round{border-radius:9px}#system .shape-pill{border-radius:50%}
+#system .shape-shadow{border:0!important;background:#35443f;box-shadow:0 7px 15px #0005;border-radius:5px}
+#system .theme-previews{display:flex;gap:9px;height:66px}
+#system .theme-previews>div{flex:1;padding:8px;display:flex;flex-direction:column;gap:6px}
+#system .theme-day{background:#e8e8e1}#system .theme-night{background:#111c1a}
+#system .theme-previews span{width:24px;height:5px;background:#1dcad3}
+#system .theme-previews i{width:80%;height:5px;background:#b9bdb5}
+#system .theme-night i{background:#60716b}
+@media(max-width:850px){.overview-visual{grid-template-columns:1fr;gap:28px}.overview-visual-side{gap:16px}#system .token-showcase-top{grid-template-columns:1fr}#system .token-showcase-bottom{grid-template-columns:1fr 1fr}#system .token-theme{grid-column:1/-1}}
+@media(max-width:480px){.overview-lead{gap:14px}.overview-orbit{width:100px;flex-basis:100px}.overview-visual-side{grid-template-columns:1fr}#system .token-showcase-bottom{grid-template-columns:1fr}#system .token-theme{grid-column:auto}}
 </style>
 </head>
 <body>
 <header class="top"><nav class="nav"><a class="brand" href="index.html">作品集 <i></i> 红旗 E009</a><div class="navlinks"><a href="#overview">项目概述</a><a href="#system">设计体系</a><a href="#components">组件应用</a><a href="#modules">核心界面</a><a href="#delivery">交付验证</a></div><a class="back" href="index.html">← 返回项目列表</a></nav></header>
 <main>
 <section class="hero"><div class="wrap hero-grid"><div><div class="kicker">项目二 / 智能座舱设计</div><h1>红旗<span>E009</span></h1><h2>设计体系与界面应用</h2><p class="lead">以统一的设计变量与组件规范，支撑核心座舱界面的一致性，并覆盖从设计对齐到交付跟进的完整过程。</p><div class="hero-meta"><span>设计规范</span><span>质量统筹</span><span>核心模块</span></div></div><figure class="hero-visual"><img src="%E7%BA%A2%E6%97%97%E5%A4%A9%E5%B7%A5E009%20HMI%E4%BD%9C%E5%93%81%E9%9B%86%E5%B0%81%E9%9D%A2%20(1).png" alt="红旗 E009 智能座舱界面封面"></figure></div></section>
-<section class="overview" id="overview"><div class="wrap"><div class="section-head"><div><div class="num">01 / 项目概述</div><h2>从规范建立，到界面落地</h2></div><p class="section-note">以设计规范统一界面表现，通过组件应用保持页面一致性，并在交付过程中持续跟进设计质量。</p></div><div class="overview-editorial">
-<div class="overview-primary"><span class="overview-label">ROLE / 项目职责</span><strong>设计统筹</strong><p>设计规范 · 质量把控 · 交付跟进</p></div>
-<div class="overview-secondary">
-<div class="overview-detail"><span>覆盖模块</span><strong>首页　车辆控制　空调　座椅</strong></div>
-<div class="overview-detail"><span>协作方式</span><strong>方案对齐　质量跟进</strong></div>
+<section class="overview" id="overview"><div class="wrap"><div class="section-head"><div><div class="num">01 / 项目概述</div><h2>从规范建立，到界面落地</h2></div><p class="section-note">以设计规范统一界面表现，通过组件应用保持页面一致性，并在交付过程中持续跟进设计质量。</p></div><div class="overview-visual">
+<div class="overview-lead"><div class="overview-orbit"><svg viewBox="0 0 160 160"><circle cx="80" cy="80" r="65" fill="none" stroke="#c9c8c0"/><circle cx="80" cy="80" r="48" fill="none" stroke="#b8b7af" stroke-dasharray="2 5"/><path d="M80 15 A65 65 0 0 1 145 80" fill="none" stroke="#963c49" stroke-width="4"/><circle cx="80" cy="80" r="26" fill="#963c49"/><path d="M68 80h24M80 68v24" stroke="#fff" stroke-width="2"/></svg></div><div><span class="overview-label">MY ROLE / 项目职责</span><strong>设计统筹</strong><p>设计规范 · 质量把控 · 交付跟进</p></div></div>
+<div class="overview-visual-side">
+<div class="overview-visual-item"><div class="overview-icon"><svg viewBox="0 0 48 48"><rect x="7" y="8" width="34" height="25" rx="3"/><path d="M14 39h20M24 33v6M13 16h22M13 22h14"/></svg></div><div><span>DESIGN SCOPE</span><strong>核心界面</strong><p>首页 / 车辆控制 / 空调 / 座椅</p></div></div>
+<div class="overview-visual-item"><div class="overview-icon"><svg viewBox="0 0 48 48"><circle cx="17" cy="17" r="7"/><circle cx="32" cy="17" r="7"/><path d="M5 39c1-8 5-12 12-12s11 4 12 12M21 39c1-8 5-12 11-12s10 4 11 12"/></svg></div><div><span>COLLABORATION</span><strong>协同交付</strong><p>方案对齐 / 质量跟进</p></div></div>
 </div></div></div></section>
-<section class="dark" id="system"><div class="wrap"><div class="section-head"><div><div class="num">02 / 设计体系</div><h2>一套变量，建立统一秩序</h2></div><p class="section-note">将品牌色、语义色、字体、间距与交互状态纳入统一规则，作为组件与页面的共同基础。</p></div><div class="token-editorial">
-<div class="token-color-story">
-<div class="token-color-title"><span>01 / BRAND COLOR</span><strong>品牌主色</strong></div>
-<div class="token-color"></div>
-<div class="token-caption"><span>品牌色 / 主色变量</span><strong>#1DCAD3</strong></div>
-<p class="token-short-note">以品牌色建立识别，语义色与主题色独立管理。</p>
+<section class="dark" id="system"><div class="wrap"><div class="section-head"><div><div class="num">02 / 设计体系</div><h2>一套变量，建立统一秩序</h2></div><p class="section-note">将品牌色、语义色、字体、间距与交互状态纳入统一规则，作为组件与页面的共同基础。</p></div><div class="token-showcase">
+<div class="token-showcase-top">
+<div class="token-palette"><div class="token-showcase-label">01 / COLOR LANGUAGE</div><h3>色彩语义</h3><div class="palette-main"><i></i><div><b>品牌主色</b><small>#1DCAD3</small></div></div><div class="palette-row"><i style="background:#963C49"></i><i style="background:#1DCAD3"></i><i style="background:#F3F2ED"></i><i style="background:#202A28"></i><i style="background:#AEB7B3"></i></div><small class="token-footnote">品牌识别 / 日夜主题 / 中性色阶</small></div>
+<div class="token-type"><div class="token-showcase-label">02 / TYPOGRAPHY</div><h3>字体层级</h3><div class="type-sample"><strong>Aa</strong><div><b>标题层级</b><small>字族 · 字号 · 字重</small></div></div><div class="type-sample secondary"><strong>文</strong><div><b>正文层级</b><small>阅读节奏 · 行高 · 信息密度</small></div></div></div>
 </div>
-<div class="token-index">
-<div class="token-index-item"><span>01</span><strong>色彩系统</strong><small>品牌色 · 语义色 · 日夜映射</small></div>
-<div class="token-index-item"><span>02</span><strong>字体规范</strong><small>字体家族 · 字号 · 字重</small></div>
-<div class="token-index-item"><span>03</span><strong>布局规则</strong><small>间距梯度 · 内边距 · 栅格</small></div>
-<div class="token-index-item"><span>04</span><strong>形态与状态</strong><small>圆角 · 阴影 · 描边 · 交互状态</small></div>
+<div class="token-showcase-bottom">
+<div class="token-metric"><div class="token-showcase-label">03 / SPACING</div><h3>间距节奏</h3><div class="spacing-bars"><i style="width:18%"></i><i style="width:34%"></i><i style="width:52%"></i><i style="width:72%"></i><i style="width:100%"></i></div><small>间距梯度 / 内边距 / 栅格</small></div>
+<div class="token-metric"><div class="token-showcase-label">04 / SHAPE</div><h3>形态语言</h3><div class="shape-samples"><i class="shape-square"></i><i class="shape-round"></i><i class="shape-pill"></i><i class="shape-shadow"></i></div><small>圆角 / 描边 / 阴影 / 图标粗细</small></div>
+<div class="token-theme"><div class="token-showcase-label">05 / THEME</div><h3>日夜主题</h3><div class="theme-previews"><div class="theme-day"><span></span><i></i><i></i></div><div class="theme-night"><span></span><i></i><i></i></div></div><small>语义映射保持一致的识别逻辑</small></div>
 </div></div></div></section>
 <section id="components"><div class="wrap"><div class="section-head"><div><div class="num">03 / 组件应用</div><h2>规范进入真实组件</h2></div><p class="section-note">从组件状态、信息容器到操作反馈，保持视觉规则与交互反馈的一致。</p></div><p class="component-intro">组件展示用于说明设计规范如何被复用；下列为结构示意，最终以对应量产设计稿与组件库原稿为准。</p><div class="component-strip"><article class="component"><div class="sample"><span class="sample-button">确认</span></div><small>COMPONENT / 01</small><h3>按钮</h3><p>明确操作层级与主要行为。</p></article><article class="component"><div class="sample"><span class="sample-toggle"></span></div><small>COMPONENT / 02</small><h3>开关</h3><p>区分启用状态与当前反馈。</p></article><article class="component"><div class="sample"><span class="sample-card"><i></i>功能入口</span></div><small>COMPONENT / 03</small><h3>信息卡片</h3><p>组织状态信息与功能入口。</p></article><article class="component"><div class="sample"><span class="sample-modal"><b>模式选择</b><span>选项 · 状态 · 确认</span></span></div><small>COMPONENT / 04</small><h3>弹窗</h3><p>承载次级操作与即时反馈。</p></article></div></div></section>
 <section class="modules" id="modules"><div class="wrap"><div class="section-head"><div><div class="num">04 / 核心界面</div><h2>设计语言，进入真实场景</h2></div><p class="section-note">以实际页面验证信息层级、功能组织与日夜主题的一致性。界面原稿将作为本章节的主要视觉内容。</p></div>
