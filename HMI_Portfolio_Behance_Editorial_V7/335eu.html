@@ -660,7 +660,7 @@ header.hero.hero-combined .hero-bottom{z-index:3!important}
 <body>
 <nav class="topbar"><a class="brand" href="https://hmi-ux-portfolio.vercel.app/" aria-label="返回作品集首页">335EU / EXPERIENCE STUDY</a><div class="navlinks"><a href="#overview">项目</a><a href="#research">竞品</a><a href="#before">原始体验</a><a href="#strategy">设计策略</a><a href="#screens">最终界面</a><a href="#system">设计系统</a></div><a class="top-index home-return" href="https://hmi-ux-portfolio.vercel.app/"><span aria-hidden="true">←</span> 返回作品集首页</a></nav>
 <header class="hero hero-combined" id="top">
-<div class="hero-media"><img alt="335EU 海外座舱体验优化后的首页主视觉" onerror="this.style.display='none'" src="/assets/335eu-v31-01.webp"/></div>
+<div class="hero-media"><img alt="335EU 海外座舱体验优化后的首页主视觉" src="hero-approved.png" fetchpriority="high"/></div>
 <div class="hero-content">
   <div class="hero-copy">
     <div class="eyebrow">全球座舱体验 / 设计概念</div>
@@ -676,8 +676,8 @@ header.hero.hero-combined .hero-bottom{z-index:3!important}
     <div class="overview-fact"><dt>项目性质</dt><dd>概念优化方案 · 未量产</dd></div>
   </dl>
 </div>
-
-</div></section>
+<div class="hero-bottom"><span>PORTFOLIO / PROJECT 01</span><a class="scroll-cue" href="#research">向下探索 ↓</a></div>
+</header>
 <section class="section" id="research"><span class="chapter-index" aria-hidden="true">02</span><div class="wrap"><div class="section-head reveal"><div><div class="kicker">02 / 竞品研究</div><h2>观察成熟方案</h2></div><p class="section-intro">聚焦桌面、快捷控制、空调与设置。</p></div>
 <div aria-label="竞品分析模块" class="competitor-tabs reveal" role="tablist"><button aria-selected="true" class="tab" data-tab="home" role="tab">桌面</button><button aria-selected="false" class="tab" data-tab="quick" role="tab">负一屏</button><button aria-selected="false" class="tab" data-tab="climate" role="tab">空调</button><button aria-selected="false" class="tab" data-tab="settings" role="tab">设置</button></div>
 <div class="competitor-panel active" data-panel="home"><div class="comp-intro"><h3>桌面 / 首页</h3></div><div class="comp-grid"><article class="comp-card"><div class="media-slot"><img src="https://images.carexpert.com.au/resize/3000/-/cms/v1/media/2023-03-bmw-idrive-9.jpg" alt="宝马 iDrive 9 BMW iDrive 9 · QuickSelect / 导航与媒体" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:contain;display:block;background:#080a0d"/></div><h4>宝马 iDrive</h4><p>观察首屏信息优先级、卡片组织与快捷入口。</p></article><article class="comp-card"><div class="media-slot"><img src="https://pub-a7f1e1d0be6b4e40b6729395ba0774ff.r2.dev/tesla_tech_6b0e0a8f5b.jpg" alt="特斯拉 Model 3 Model 3 Highland · 媒体与应用界面" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:contain;display:block;background:#080a0d"/></div><h4>特斯拉</h4><p>观察首屏信息优先级、卡片组织与快捷入口。</p></article><article class="comp-card"><div class="media-slot"><img src="https://n.sinaimg.cn/spider20250110/88/w1080h608/20250110/228d-88547b7272c61ffdc201d8928337d22e.png" alt="蔚来 Banyan Banyan 3.1.0 · 地图与应用卡片" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:contain;display:block;background:#080a0d"/></div><h4>蔚来</h4><p>观察首屏信息优先级、卡片组织与快捷入口。</p></article><article class="comp-card"><div class="media-slot"><img src="https://img1.mydrivers.com/img/20240124/f910f64be9d2488cbeee545efefd8d11.jpg" alt="小米 SU7 SU7 · 应用中心与快捷 Dock" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:contain;display:block;background:#080a0d"/></div><h4>小米</h4><p>观察首屏信息优先级、卡片组织与快捷入口。</p></article></div><div class="takeaway">优先呈现关键能量状态，弱化低频信息。</div></div>
@@ -893,6 +893,74 @@ header.hero.hero-combined .hero-bottom{z-index:3!important}
  #before .source-board-layout{grid-template-columns:1fr}
  #before .source-board-launcher figure,#before .source-board-modules figure,#before .source-board-settings figure{height:auto;min-height:220px;max-height:360px!important}
  #before .source-board img{height:100%;max-height:320px}
+}
+</style>
+
+
+<style id="335eu-final-hero-and-section-backgrounds">
+/* Hero: restore the approved cockpit artwork as the real background layer */
+header.hero.hero-combined{
+  position:relative!important;display:block!important;isolation:isolate!important;
+  min-height:min(900px,100svh)!important;height:auto!important;overflow:hidden!important;
+  background:#10131a!important;
+}
+header.hero.hero-combined .hero-media{
+  position:absolute!important;inset:0!important;z-index:0!important;
+  display:block!important;opacity:1!important;visibility:visible!important;overflow:hidden!important;
+}
+header.hero.hero-combined .hero-media img{
+  position:absolute!important;inset:0!important;display:block!important;
+  width:100%!important;height:100%!important;min-height:100%!important;
+  object-fit:cover!important;object-position:center 54%!important;
+  opacity:1!important;visibility:visible!important;filter:none!important;
+}
+header.hero.hero-combined:before{
+  content:""!important;position:absolute!important;inset:0!important;z-index:1!important;
+  background:
+    linear-gradient(90deg,rgba(7,9,16,.72) 0%,rgba(7,9,16,.48) 43%,rgba(7,9,16,.16) 100%),
+    linear-gradient(0deg,rgba(7,9,16,.38) 0%,rgba(7,9,16,.04) 60%)!important;
+  pointer-events:none!important;
+}
+header.hero.hero-combined .hero-content{
+  position:relative!important;z-index:2!important;
+  min-height:min(900px,100svh)!important;display:grid!important;
+  grid-template-columns:minmax(0,1.12fr) minmax(320px,.78fr)!important;
+  gap:clamp(34px,6vw,92px)!important;align-items:center!important;align-content:center!important;
+  padding:clamp(120px,13vh,160px) clamp(28px,4vw,72px) 130px!important;
+}
+header.hero.hero-combined .hero-copy{max-width:720px!important}
+header.hero.hero-combined .hero-facts{
+  position:relative!important;z-index:2!important;
+  background:rgba(10,12,16,.36)!important;
+  border-color:rgba(255,255,255,.24)!important;
+  backdrop-filter:blur(10px)!important;
+}
+header.hero.hero-combined .hero-bottom{
+  position:absolute!important;z-index:3!important;left:clamp(28px,4vw,72px)!important;
+  right:clamp(28px,4vw,72px)!important;bottom:24px!important;
+}
+#before .source-board{
+  background:
+    radial-gradient(ellipse at 88% 8%,rgba(169,120,85,.13),transparent 38%),
+    linear-gradient(145deg,#171a20 0%,#11141a 58%,#15171b 100%)!important;
+}
+#before .source-board figure{
+  background:
+    radial-gradient(ellipse at 50% 45%,rgba(130,145,160,.14),transparent 68%),
+    linear-gradient(135deg,#202630,#171c24)!important;
+}
+@media(max-width:900px){
+ header.hero.hero-combined{min-height:980px!important}
+ header.hero.hero-combined .hero-content{
+   min-height:980px!important;grid-template-columns:1fr!important;
+   gap:28px!important;padding:112px 28px 120px!important;
+ }
+ header.hero.hero-combined .hero-media img{object-position:60% center!important}
+}
+@media(max-width:600px){
+ header.hero.hero-combined,header.hero.hero-combined .hero-content{min-height:1020px!important}
+ header.hero.hero-combined .hero-content{padding:96px 20px 118px!important}
+ header.hero.hero-combined .hero-facts{grid-template-columns:1fr 1fr!important}
 }
 </style>
 
