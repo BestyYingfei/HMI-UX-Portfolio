@@ -200,6 +200,25 @@ body{font-family:"Source Han Sans SC","思源黑体","Noto Sans CJK SC","PingFan
 .source-board-modules img{width:100%;height:100%;object-fit:contain}
 @media(max-width:820px){.source-board-layout{grid-template-columns:1fr}.source-board-launcher figure,.source-board-settings figure,.source-board-modules figure{max-height:none}}
 
+
+/* V32 — overview rebuilt as one editorial project introduction */
+.overview-section{padding:clamp(76px,8vw,112px) 0 clamp(76px,9vw,128px);overflow:hidden}
+.overview-section>.wrap{position:relative}
+.overview-top{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(300px,.82fr);gap:clamp(44px,8vw,120px);align-items:end}
+.overview-lead .kicker{margin-bottom:25px}
+.overview-lead h2{font-size:clamp(38px,5.3vw,72px);line-height:1.16;letter-spacing:-.055em;font-weight:350;margin:0;max-width:850px}
+.overview-lead h2 em{font-style:normal;color:#B9825B}
+.overview-lead p{max-width:650px;margin:24px 0 0;color:#aaa49e;font-size:13px;line-height:2;letter-spacing:.025em}
+.overview-facts{margin:0;display:grid;grid-template-columns:1fr 1fr;column-gap:26px;border-top:1px solid var(--line)}
+.overview-fact{padding:17px 0 18px;border-bottom:1px solid var(--line)}
+.overview-fact dt{font-size:9px;letter-spacing:.12em;color:#8c8178}
+.overview-fact dd{margin:8px 0 0;color:#e0dbd5;font-size:12px;line-height:1.8}
+.overview-visual{margin:clamp(42px,5vw,68px) 0 0;position:relative;background:#141619;border:1px solid rgba(255,255,255,.09);border-radius:18px;overflow:hidden;box-shadow:0 28px 80px rgba(0,0,0,.3)}
+.overview-visual img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#101215}
+.overview-visual figcaption{display:flex;justify-content:space-between;gap:20px;padding:13px 18px;color:#928b84;font-size:9px;letter-spacing:.12em}
+@media(max-width:800px){.overview-top{grid-template-columns:1fr;gap:34px}.overview-facts{max-width:none}.overview-lead h2{font-size:clamp(36px,8vw,58px)}}
+@media(max-width:560px){.overview-section{padding:72px 0}.overview-facts{grid-template-columns:1fr 1fr;column-gap:16px}.overview-visual{margin-top:34px;border-radius:12px}.overview-visual figcaption{font-size:8px;padding:11px 12px}}
+
 </style>
 <style>
 /* V20 — editorial art direction: image-led, quiet typography, generous negative space */
@@ -551,8 +570,24 @@ body{color:var(--type-primary);letter-spacing:.008em}
 <div class="hero-bottom"><span>PORTFOLIO / PROJECT 01</span><span class="scroll-cue">向下探索 ↓</span></div>
 </header>
 <main>
-<section class="section" id="overview"><span class="chapter-index" aria-hidden="true">01</span><div class="wrap"><div class="section-head reveal"><div><div class="kicker">01 / 项目概览</div><h2>从真实需求出发</h2></div><p class="section-intro">围绕海外使用场景，重新梳理座舱体验。</p></div>
-<div class="overview-grid reveal"><div class="overview-statement">让信息更清晰，<span>让操作更直接。</span></div><dl class="facts"><div class="fact"><dt>PROJECT</dt><dd>335EU / 海外座舱</dd></div><div class="fact"><dt>ROLE</dt><dd>竞品研究 · 体验分析 · 方案设计</dd></div><div class="fact"><dt>SCOPE</dt><dd>桌面 · 负一屏 · 空调 · 座椅 · 媒体 · 设置</dd></div><div class="fact"><dt>STATUS</dt><dd>概念方案 · 未量产</dd></div></dl></div>
+<section class="section overview-section" id="overview"><span class="chapter-index" aria-hidden="true">01</span><div class="wrap">
+<div class="overview-top reveal">
+  <div class="overview-lead">
+    <div class="kicker">01 / 项目概览 · 335EU</div>
+    <h2>面向海外使用场景，<br><em>重构座舱信息与操作体验。</em></h2>
+    <p>针对原有界面在信息层级、高频功能触达及跨模块一致性上的体验问题，重新梳理核心场景与操作路径，形成一套更清晰、易理解的座舱体验方案。</p>
+  </div>
+  <dl class="overview-facts">
+    <div class="overview-fact"><dt>项目目标</dt><dd>提升海外用户的理解效率与操作直觉</dd></div>
+    <div class="overview-fact"><dt>我的职责</dt><dd>竞品研究 · 体验分析 · 优化方案主导</dd></div>
+    <div class="overview-fact"><dt>优化范围</dt><dd>桌面、负一屏、空调、座椅、媒体、车辆设置</dd></div>
+    <div class="overview-fact"><dt>项目性质</dt><dd>概念优化方案 · 未量产</dd></div>
+  </dl>
+</div>
+<figure class="overview-visual reveal">
+  <img src="/assets/335eu-v31-01.webp" alt="335EU 海外座舱优化后的首页界面" loading="eager"/>
+  <figcaption><span>335EU / GLOBAL COCKPIT EXPERIENCE</span><span>优化后 · 桌面首页</span></figcaption>
+</figure>
 </div></section>
 <section class="section" id="research"><span class="chapter-index" aria-hidden="true">02</span><div class="wrap"><div class="section-head reveal"><div><div class="kicker">02 / 竞品研究</div><h2>观察成熟方案</h2></div><p class="section-intro">聚焦桌面、快捷控制、空调与设置。</p></div>
 <div aria-label="竞品分析模块" class="competitor-tabs reveal" role="tablist"><button aria-selected="true" class="tab" data-tab="home" role="tab">桌面</button><button aria-selected="false" class="tab" data-tab="quick" role="tab">负一屏</button><button aria-selected="false" class="tab" data-tab="climate" role="tab">空调</button><button aria-selected="false" class="tab" data-tab="settings" role="tab">设置</button></div>
