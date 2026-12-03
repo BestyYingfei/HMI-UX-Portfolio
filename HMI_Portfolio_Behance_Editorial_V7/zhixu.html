@@ -767,6 +767,56 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
 .ai-flow-bottom span{font-size:9px;color:#b8afc0}
 @media(max-width:760px){.ai-flow-track{grid-template-columns:1fr 18px 1fr;row-gap:18px}.ai-flow-track>i:nth-of-type(2){display:none}.ai-flow-track>i:nth-of-type(3){display:none}.ai-flow-node{padding-bottom:9px}.ai-workbench{grid-template-columns:1fr}.ai-result{grid-template-columns:1fr}.ai-result-art{min-height:165px}.ai-workbench-head{align-items:flex-start;flex-direction:column}.ai-result-actions{flex-wrap:wrap}.ai-result-actions b{margin-left:0}.ai-flow-bottom{align-items:flex-start;flex-direction:column}}
 
+
+/* Design system case-study showcase */
+.system-section{background:#f7f5f1}
+.system-lead{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;padding:34px 0 42px;border-top:1px solid var(--line)}
+.system-lead small,.panel-heading small,.system-footnote>span{display:block;font-size:9px;letter-spacing:.16em;color:var(--violet)}
+.system-lead b{display:block;font-size:clamp(30px,4vw,48px);line-height:1.18;letter-spacing:-.055em;font-weight:560;margin-top:16px}
+.system-lead p{max-width:420px;color:var(--muted);font-size:13px;line-height:1.9;margin:0 0 4px}
+.system-showcase{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.system-panel{background:#fbfaf7;border:1px solid #dedbd5;padding:clamp(18px,2.6vw,30px);min-width:0}
+.panel-heading{display:flex;justify-content:space-between;gap:10px;align-items:center;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.panel-heading span{font-size:12px;font-weight:600}.panel-heading small{font-size:8px;color:#9a95a0}
+.palette-main{display:grid;grid-template-columns:1.2fr 1fr;gap:9px;margin-top:20px}
+.palette-primary,.palette-secondary{display:flex;align-items:center;gap:12px;background:#f2eff7;padding:12px}
+.palette-primary>i,.palette-secondary>i{display:block;width:56px;height:64px;background:#7867b8;flex:none}
+.palette-secondary>i{background:#b7a8e9}
+.palette-main b,.palette-main small{display:block}.palette-main b{font-size:12px}.palette-main small{font-size:9px;color:#89838f;margin-top:5px}
+.palette-neutrals{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}
+.palette-neutrals>div{min-width:0}.palette-neutrals i{display:block;height:25px;border:1px solid #dedbd5;margin-bottom:7px}
+.palette-neutrals>div:nth-child(1) i{background:#19191d}.palette-neutrals>div:nth-child(2) i{background:#f3f1ed}.palette-neutrals>div:nth-child(3) i{background:#d9d6d0}.palette-neutrals>div:nth-child(4) i{background:#77757c}
+.palette-neutrals span,.palette-neutrals small{display:block;font-size:9px}.palette-neutrals small{color:#96919a;margin-top:3px}
+.type-hero{padding:22px 0 18px;border-bottom:1px solid var(--line)}
+.type-hero small,.type-hero span{display:block;color:#89838f;font-size:9px}
+.type-hero b{display:block;font-size:clamp(23px,3vw,34px);font-weight:600;letter-spacing:-.05em;margin:13px 0}
+.type-rows>div{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;align-items:center;padding:12px 0;border-bottom:1px solid #eae7e1}
+.type-rows b,.type-rows span{font-size:9px}.type-rows span{color:#96919a}.type-rows strong{font-size:11px;font-weight:550;text-align:right}
+.component-demo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.demo-block>small{display:block;font-size:8px;letter-spacing:.12em;color:#99939e;margin-bottom:11px}
+.demo-actions{display:flex;align-items:center;gap:7px}.demo-actions b{background:#7867b8;color:#fff;padding:10px 12px;border-radius:6px;font-size:9px;font-weight:550}.demo-actions span,.demo-actions i{border:1px solid #dedbd5;border-radius:6px;padding:9px 11px;font-size:9px;color:#625d68;font-style:normal}
+.demo-input{height:37px;border:1px solid #d9d5df;border-radius:6px;background:#fff;display:flex;align-items:center;gap:8px;padding:0 10px}.demo-input span{font-size:8px;color:#99939e}.demo-input b{font-size:9px;font-weight:500}.demo-input i{margin-left:auto;color:#6e9a80;font-size:10px;font-style:normal}
+.demo-status{display:flex;align-items:center;gap:6px;font-size:9px;color:#625d68}.status-dot{width:6px;height:6px;border-radius:50%;background:#9b83cf}.demo-status em,.demo-status strong{font-style:normal;font-weight:500;padding:5px 7px;border-radius:3px;background:#f0ebf7;color:#7662a9}.demo-status strong{background:#e9f1e9;color:#63866c}
+.component-note{border-top:1px solid var(--line);padding-top:13px;margin-top:20px;font-size:10px;line-height:1.8;color:#89838f}
+.spacing-scale{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding:24px 0 18px;border-bottom:1px solid var(--line)}
+.spacing-scale>div{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:9px;color:#8a8490}
+.spacing-scale i{height:7px;max-width:48px;background:#9b88c9;display:block}
+.surface-demo{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;align-items:center;padding-top:18px}
+.surface-card{padding:16px;background:#fff;border:1px solid #e4e0e8;border-radius:12px;box-shadow:0 8px 22px #2720330b}
+.surface-card small,.surface-card b,.surface-card span{display:block}.surface-card small{font-size:7px;letter-spacing:.12em;color:#8b7ab4}.surface-card>b{font-size:12px;margin:12px 0 5px}.surface-card span{font-size:8px;color:#99939e}.surface-card>i{display:block;height:4px;background:#eeeaf3;border-radius:5px;margin-top:18px}.surface-card>i>b{width:68%;height:4px;background:#8875ba;border-radius:5px}
+.surface-spec span{display:flex;justify-content:space-between;gap:6px;border-bottom:1px solid #e8e4de;padding:9px 0;font-size:8px;color:#8d8791}.surface-spec b{font-weight:550;color:#4b4650}
+.system-cross{display:grid;grid-template-columns:.72fr 1.28fr;gap:40px;align-items:center;margin-top:54px;padding:38px;background:#eae6ef}
+.cross-copy small{font-size:9px;letter-spacing:.15em;color:#7968ae}.cross-copy h3{font-size:clamp(25px,3vw,38px);line-height:1.25;letter-spacing:-.05em;margin:16px 0;font-weight:560}.cross-copy p{font-size:11px;line-height:1.9;color:#77717f;max-width:330px}
+.cross-visual{position:relative;min-height:260px;display:flex;align-items:center}
+.cross-desktop{width:82%;height:220px;background:#fff;border:1px solid #d8d3df;border-radius:9px;box-shadow:0 18px 38px #211b2a18;overflow:hidden}
+.cross-bar{height:22px;background:#f7f5f8;border-bottom:1px solid #e9e5ec;display:flex;align-items:center;gap:4px;padding:0 9px}.cross-bar i{width:5px;height:5px;border-radius:50%;background:#c8c3cc}.cross-bar span{font-size:7px;color:#99939e;margin-left:8px}
+.cross-desktop-body{display:grid;grid-template-columns:22% 1fr;height:calc(100% - 22px)}.cross-desktop-body aside{background:#24212d;padding:13px 9px}.cross-desktop-body aside b{display:block;color:#fff;font-size:9px;margin-bottom:20px}.cross-desktop-body aside i{display:block;height:13px;margin:9px 0;background:#ffffff1a;border-radius:3px}.cross-desktop-body>div{padding:14px}.cross-desktop-body>div>small{font-size:7px;color:#948d9b}.cross-desktop-body>div>strong{display:block;font-size:13px;margin:8px 0 12px}.cross-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.cross-cards i{height:35px;background:#f2eff6;border:1px solid #e9e4ef;border-radius:4px}.cross-content{display:grid;grid-template-columns:1.2fr .8fr;gap:6px;margin-top:7px}.cross-content i{height:48px;background:#f5f3f0;border-radius:4px}
+.cross-mobile{position:absolute;right:0;top:24px;width:104px;height:210px;border:5px solid #292531;border-radius:19px;background:#fff;padding:10px 8px;box-shadow:0 12px 28px #211b2a22}
+.cross-mobile-top{display:flex;justify-content:space-between;font-size:6px;color:#8c8792;margin-bottom:20px}.cross-mobile>small{font-size:7px;color:#8d7ab7}.cross-mobile>b{display:block;font-size:11px;margin:7px 0 12px}.cross-progress{display:block;height:4px;background:#eeeaf3;border-radius:4px}.cross-progress i{display:block;width:72%;height:4px;background:#8875ba;border-radius:4px}.cross-mobile-row{height:25px;background:#f3f0f6;border-radius:4px;margin-top:10px}.cross-mobile-row.short{width:70%;margin-top:6px}
+.system-footnote{display:flex;justify-content:space-between;gap:24px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
+.system-footnote b{font-size:clamp(13px,1.6vw,18px);font-weight:550;letter-spacing:-.02em}
+@media(max-width:760px){.system-lead{display:block}.system-lead p{margin-top:18px}.system-showcase{grid-template-columns:1fr}.system-cross{grid-template-columns:1fr;padding:24px;gap:16px}.cross-visual{min-height:230px}.cross-desktop{width:88%;height:190px}.cross-mobile{width:94px;height:190px}.surface-demo{grid-template-columns:1fr}.system-footnote{display:block}.system-footnote b{display:block;margin-top:10px}.component-demo{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -870,9 +920,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
 <div class="dark-section"><section class="section wrap" id="decisions"><div class="section-head"><div class="section-no">08 / 关键设计决策</div><div><h2>让 AI 参与流程，<br>但不替用户做决定。</h2><p class="section-intro">设计重点不是强调 AI 的存在感，而是让它在合适的环节提供帮助，并保持过程可理解、可调整、可追溯。</p></div></div>
 <div class="decision-grid"><article class="decision"><small>DECISION 01</small><h3>从任务上下文触发 AI</h3><p>AI 获取当前项目目标、品牌规范与历史版本，生成结果直接进入可编辑工作区，避免脱离业务背景的孤立对话。</p></article><article class="decision"><small>DECISION 02</small><h3>生成结果始终可编辑</h3><p>将生成、修改、比较和确认串成连续过程。用户可以调整内容、保留版本，并明确知道哪些内容发生了变化。</p></article><article class="decision"><small>DECISION 03</small><h3>反馈绑定内容与版本</h3><p>评论与审核围绕具体成果发生，修改后形成新版本，审核人可以快速定位差异和待确认内容。</p></article><article class="decision"><small>DECISION 04</small><h3>跨端状态保持一致</h3><p>任务状态、责任人、内容版本与审批记录共享同一数据逻辑，终端切换不意味着重新开始。</p></article></div>
 </section></div>
-<section class="section" id="system"><div class="section-head"><div class="section-no">09 / 设计系统</div><div><h2>用一致的规则，<br>支撑不同场景下的效率。</h2><p class="section-intro">建立轻量、克制的视觉语言：以中性色构建长时间工作的舒适底色，以低饱和紫色标识 AI 能力与关键操作，并通过统一的间距、圆角和状态规范保持跨端一致。</p></div></div>
-<div class="system"><div class="tokens"><h3>色彩体系 / 核心色板</h3><div class="swatches"><div class="swatch"><i style="background:#7867b8"></i><small>主色<br>#7867B8</small></div><div class="swatch"><i style="background:#b7a8e9"></i><small>辅助色<br>#B7A8E9</small></div><div class="swatch"><i style="background:#19191d"></i><small>主文字<br>#19191D</small></div><div class="swatch"><i style="background:#f3f1ed;border:1px solid #ddd"></i><small>页面底色<br>#F3F1ED</small></div></div><div class="type-sample"><strong>清晰 · 克制 · 有秩序</strong><p>标题、正文、辅助信息建立明确层级，优先保证长时间阅读与复杂任务下的信息识别。</p></div></div>
-<div class="tokens"><h3>界面原则 / 跨端一致性</h3><div class="principles"><div class="principle"><b>信息有层级</b><p>重要任务优先呈现，辅助信息按需展开。</p></div><div class="principle"><b>组件可复用</b><p>表单、卡片、状态与反馈保持一致。</p></div><div class="principle"><b>状态可追踪</b><p>通过明确的状态和反馈减少不确定性。</p></div></div></div></div>
+<section class="section system-section" id="system"><div class="section-head"><div class="section-no">09 / 设计系统</div><div><h2>让每一次创作，<br>都建立在一致的体验之上。</h2><p class="section-intro">以统一的视觉语言和组件规则连接桌面端与移动端。规范不只是样式集合，而是让内容生产、团队协作与审核反馈保持连贯的基础。</p></div></div>
+<div class="system-lead"><div><small>ZHIXU DESIGN LANGUAGE / 01</small><b>克制的视觉，<br>清晰的秩序。</b></div><p>中性色承载长时间工作，低饱和紫色聚焦智能能力与关键操作。通过明确的层级、稳定的间距和一致的组件反馈，让复杂业务保持轻盈。</p></div>
+<div class="system-showcase">
+<div class="system-panel palette-panel"><div class="panel-heading"><span>01 / 色彩体系</span><small>COLOR FOUNDATION</small></div><div class="palette-main"><div class="palette-primary"><i></i><div><b>智能紫</b><small>#7867B8 · 品牌主色</small></div></div><div class="palette-secondary"><i></i><div><b>雾紫</b><small>#B7A8E9 · 辅助强调</small></div></div></div><div class="palette-neutrals"><div><i></i><span>墨色<small>#19191D</small></span></div><div><i></i><span>暖白<small>#F3F1ED</small></span></div><div><i></i><span>浅灰<small>#D9D6D0</small></span></div><div><i></i><span>中灰<small>#77757C</small></span></div></div></div>
+<div class="system-panel type-panel"><div class="panel-heading"><span>02 / 字体与层级</span><small>TYPOGRAPHY</small></div><div class="type-hero"><small>思源黑体 / 标题示例</small><b>让创作自然发生。</b><span>主标题　40 / 1.2　Medium</span></div><div class="type-rows"><div><b>页面标题</b><span>24 / 1.4 · Medium</span><strong>项目概览</strong></div><div><b>正文内容</b><span>14 / 1.8 · Regular</span><strong>围绕同一项目持续协作</strong></div><div><b>辅助信息</b><span>12 / 1.5 · Regular</span><strong>更新于今天 10:24</strong></div></div></div>
+<div class="system-panel component-panel"><div class="panel-heading"><span>03 / 核心组件</span><small>COMPONENT LIBRARY</small></div><div class="component-demo"><div class="demo-block"><small>BUTTON / ACTION</small><div class="demo-actions"><b>创建项目　＋</b><span>取消</span><i>•••</i></div></div><div class="demo-block"><small>INPUT / FORM</small><div class="demo-input"><span>项目名称</span><b>春季品牌传播</b><i>✓</i></div></div><div class="demo-block"><small>STATUS / TASK</small><div class="demo-status"><span class="status-dot"></span>进行中 <em>待审核</em><strong>已完成</strong></div></div></div><div class="component-note">按钮、输入、状态与反馈采用统一的圆角、描边和交互反馈，减少跨模块的学习成本。</div></div>
+<div class="system-panel layout-panel"><div class="panel-heading"><span>04 / 布局与间距</span><small>SPACING & SURFACE</small></div><div class="spacing-scale"><div><i style="width:8px"></i><span>08</span></div><div><i style="width:16px"></i><span>16</span></div><div><i style="width:24px"></i><span>24</span></div><div><i style="width:32px"></i><span>32</span></div><div><i style="width:48px"></i><span>48</span></div></div><div class="surface-demo"><div class="surface-card"><small>PROJECT CARD</small><b>春季品牌传播</b><span>内容创作 · 进行中</span><i><b></b></i></div><div class="surface-spec"><span>圆角层级 <b>06 / 12 / 20</b></span><span>边框 <b>1px · 中性灰</b></span><span>阴影 <b>低对比 · 柔和</b></span></div></div></div>
+</div>
+<div class="system-cross"><div class="cross-copy"><small>05 / 跨端一致性</small><h3>同一套规则，<br>适配不同工作场景。</h3><p>桌面端扩展信息密度与复杂操作，移动端聚焦快速记录和即时决策。组件根据屏幕空间调整布局，不改变核心语义与状态逻辑。</p></div><div class="cross-visual"><div class="cross-desktop"><div class="cross-bar"><i></i><i></i><i></i><span>智序 / 项目工作区</span></div><div class="cross-desktop-body"><aside><b>智序</b><i></i><i></i><i></i><i></i></aside><div><small>项目工作区</small><strong>春季品牌传播</strong><div class="cross-cards"><i></i><i></i><i></i></div><div class="cross-content"><i></i><i></i></div></div></div></div><div class="cross-mobile"><div class="cross-mobile-top"><span>9:41</span><span>•••</span></div><small>项目详情</small><b>春季品牌传播</b><span class="cross-progress"><i></i></span><div class="cross-mobile-row"></div><div class="cross-mobile-row short"></div></div></div></div>
+<div class="system-footnote"><span>DESIGN PRINCIPLE</span><b>一致性不是让所有页面长得一样，而是让用户在不同场景中始终理解同一套规则。</b></div>
 </section>
 <section class="section" id="outcome"><div class="section-head"><div class="section-no">10 / 设计价值</div><div><h2>从工具集合，<br>转向围绕业务目标的工作系统。</h2><p class="section-intro">智序的核心价值不在于增加一个创作入口，而在于把原本分散的工作环节组织成连续、可协作、可追踪的体验。</p></div></div>
 <div class="insight-grid"><article class="insight"><div class="num">A</div><h3>对个人</h3><p>灵感随时记录，AI 辅助启动创作，复杂内容可在桌面端持续完善。</p></article><article class="insight"><div class="num">B</div><h3>对团队</h3><p>需求、资产、评论、审批与交付围绕同一项目协同，降低信息断点。</p></article><article class="insight"><div class="num">C</div><h3>对业务</h3><p>让内容版本与任务状态形成可追溯链路，为持续协作和管理提供基础。</p></article></div>
