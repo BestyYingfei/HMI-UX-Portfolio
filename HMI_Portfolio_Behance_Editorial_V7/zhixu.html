@@ -620,6 +620,63 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
  .review-actions span,.review-actions b{font-size:5px;padding:6px 2px}
 }
 
+
+/* Mobile workflow showcase */
+.mobile-showcase{display:grid;grid-template-columns:minmax(190px,.72fr) minmax(0,2.28fr);gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(28px,4vw,54px);background:#f0edf3;border-radius:9px}
+.mobile-intro>small{font-size:9px;letter-spacing:.14em;color:#8573b2}
+.mobile-intro>h3{font-size:clamp(28px,3vw,42px);line-height:1.25;letter-spacing:-.045em;margin:22px 0 12px}
+.mobile-intro>p{font-size:12px;line-height:1.9;color:#77717d;margin-bottom:34px}
+.mobile-benefit{display:flex;align-items:center;gap:12px;margin:20px 0}
+.mobile-benefit>i{font-style:normal;width:34px;height:34px;display:grid;place-items:center;background:#fff;border:1px solid #e7e2ed;border-radius:8px;color:#7967b2;font-size:16px}
+.mobile-benefit b,.mobile-benefit small{display:block}
+.mobile-benefit b{font-size:12px;font-weight:600}
+.mobile-benefit small{font-size:10px;color:#8c8692;margin-top:4px}
+.mobile-device-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.5vw,22px);align-items:start}
+.mobile-device-card{min-width:0}
+.phone-ui{height:520px;background:#fff;border:1px solid #e6e2e9;border-radius:23px;padding:13px 12px 12px;box-shadow:0 14px 34px rgba(42,34,53,.09);position:relative;overflow:hidden;color:#282530}
+.phone-status{height:18px;display:flex;justify-content:space-between;font-size:8px;font-weight:600}
+.phone-appbar,.phone-pagebar{height:35px;display:flex;align-items:center;justify-content:space-between;font-size:10px}
+.phone-appbar>b{display:flex;align-items:center;gap:5px;font-size:14px}
+.phone-appbar i{font-style:normal;width:20px;height:20px;display:grid;place-items:center;border-radius:6px;background:#8875bd;color:#fff}
+.phone-greeting{padding:13px 0 10px}
+.phone-greeting small{font-size:8px;color:#8875b7}
+.phone-greeting h4{font-size:20px;margin:6px 0 3px;letter-spacing:-.04em}
+.phone-greeting p{font-size:8px;color:#96909b;margin:0}
+.phone-create{display:flex;align-items:center;gap:9px;padding:12px 9px;background:#f3eff8;border-radius:8px}
+.phone-create>i{font-style:normal;width:29px;height:29px;border-radius:50%;display:grid;place-items:center;background:#806db8;color:#fff;font-size:19px}
+.phone-create b,.phone-create small{display:block}.phone-create b{font-size:9px}.phone-create small{font-size:7px;color:#8f8996;margin-top:3px}.phone-create em{font-style:normal;margin-left:auto;color:#806db8}
+.phone-shortcuts{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:13px 0 17px}
+.phone-shortcuts>div{text-align:center}.phone-shortcuts i{font-style:normal;width:31px;height:31px;border-radius:7px;background:#f8f7f9;display:grid;place-items:center;margin:auto auto 5px;font-size:14px}.phone-shortcuts small{font-size:6px;white-space:nowrap}
+.phone-section-title{font-size:10px;font-weight:650;display:flex;justify-content:space-between;margin:10px 0}
+.phone-section-title small{font-size:7px;color:#938c99;font-weight:400}
+.phone-project{display:flex;align-items:center;gap:7px;padding:8px 0;border-bottom:1px solid #f0edf2}
+.thumb{display:block;width:38px;height:38px;flex:none;border-radius:6px;background:linear-gradient(140deg,#d7d2ca,#a4a9a2 55%,#6d746e);position:relative;overflow:hidden}
+.thumb:after{content:"";position:absolute;width:30px;height:16px;background:linear-gradient(140deg,#f1eee8,#8d9991);clip-path:polygon(0 60%,45% 0,100% 70%,80% 100%);left:5px;top:12px}
+.thumb-b{background:linear-gradient(140deg,#e8d9d3,#b4a2a4 55%,#797184)}
+.phone-project>span{flex:1;min-width:0}.phone-project b,.phone-project small{display:block}.phone-project b{font-size:7px}.phone-project small{font-size:6px;color:#96909b;margin-top:3px}
+.phone-project em{height:3px;background:#eeeaf2;display:block;border-radius:4px;margin-top:6px}.phone-project em i{display:block;width:72%;height:3px;background:#8a78bd;border-radius:4px}
+.phone-project>strong{font-size:7px;font-weight:500}
+.phone-tabbar{position:absolute;bottom:0;left:0;right:0;height:48px;border-top:1px solid #eeeaf1;background:#fff;display:flex;align-items:center;justify-content:space-around;color:#89838f;font-size:13px}
+.phone-tabbar>b,.phone-tabbar>span{font-weight:400;text-align:center}.phone-tabbar small{display:block;font-size:6px;margin-top:2px}.phone-tabbar>b{color:#806db8}.phone-tabbar>i{font-style:normal;background:#806db8;color:white;border-radius:50%;width:28px;height:28px;display:grid;place-items:center;font-size:17px}
+.phone-pagebar{font-size:10px}.phone-pagebar span{font-size:17px;color:#6d6873}.phone-pagebar b{font-size:10px}
+.phone-project-head{display:flex;align-items:center;gap:9px;margin:15px 0 7px}.phone-project-head .thumb{width:48px;height:48px}.phone-project-head b,.phone-project-head small{display:block}.phone-project-head b{font-size:9px}.phone-project-head small{font-size:7px;color:#96909b;margin-top:5px}
+.phone-progress{display:flex;align-items:center;gap:7px;margin:8px 0 16px}.phone-progress:before{content:"";height:4px;flex:1;background:linear-gradient(90deg,#8a78bd 78%,#eeeaf2 78%);border-radius:4px}.phone-progress b{font-size:8px}
+.phone-tabs{display:flex;justify-content:space-between;border-bottom:1px solid #eeeaf1;padding-bottom:9px;font-size:7px;color:#89838f}.phone-tabs b{color:#806db8;border-bottom:2px solid #806db8;padding-bottom:9px;margin-bottom:-10px}
+.phone-timeline{padding:12px 0 0 4px}.phone-timeline>div{display:flex;gap:10px;min-height:54px;position:relative}.phone-timeline>div:not(:last-child):after{content:"";position:absolute;left:8px;top:17px;bottom:0;width:1px;background:#e5dfed}.phone-timeline>div>i{width:17px;height:17px;border-radius:50%;background:#f0eef2;z-index:1;flex:none}.phone-timeline>div.done>i{background:#8875bd;color:#fff;font-style:normal;text-align:center;font-size:10px}.phone-timeline>div.current>i{border:2px solid #8875bd;background:white}.phone-timeline b,.phone-timeline small{display:block}.phone-timeline b{font-size:8px}.phone-timeline small{font-size:7px;color:#99939e;margin-top:4px}
+.phone-bottom-action{position:absolute;bottom:12px;left:12px;right:12px;padding:9px;text-align:center;background:#f1edf7;border-radius:6px;color:#7765af;font-size:8px}
+.phone-review-title{padding:12px 0 10px}.phone-review-title>b{font-size:9px}.phone-review-title em{font-style:normal;font-size:6px;background:#f1edf7;color:#806db8;padding:3px 5px;border-radius:3px;margin-left:5px}.phone-review-title>small{display:block;font-size:7px;color:#9a94a0;margin-top:5px}
+.phone-review-art{height:125px;border-radius:6px;background:linear-gradient(130deg,#35313e,#7a7085);padding:10px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.phone-review-art:after{content:"";position:absolute;right:8px;top:20px;width:85px;height:85px;border:1px solid #ffffff70;border-radius:50%;box-shadow:0 0 0 12px #ffffff0b}
+.phone-review-art>*{position:relative;z-index:1}.phone-review-art small,.phone-review-art span{font-size:5px;letter-spacing:.1em}.phone-review-art b{font-size:18px;line-height:1.2}
+.phone-review-desc{padding:12px 0 8px;border-bottom:1px solid #f0edf2}.phone-review-desc b,.phone-comments-title{font-size:8px}.phone-review-desc p{font-size:7px;color:#89838f;line-height:1.6;margin:5px 0 0}
+.phone-comments-title{display:flex;justify-content:space-between;margin:10px 0}.phone-comments-title small{font-size:6px;color:#99939e;font-weight:400}
+.phone-comment{display:flex;gap:6px;margin:9px 0}.phone-comment>i{font-style:normal;width:20px;height:20px;border-radius:50%;background:#eee9f6;color:#7765af;display:grid;place-items:center;font-size:7px;flex:none}
+.phone-comment b{font-size:7px}.phone-comment b small{font-size:6px;color:#99939e;font-weight:400;margin-left:3px}.phone-comment p{font-size:6px;color:#77717d;line-height:1.5;margin:4px 0}
+.phone-review-actions{position:absolute;bottom:12px;left:12px;right:12px;display:grid;grid-template-columns:1fr 1fr;gap:6px}.phone-review-actions span,.phone-review-actions b{text-align:center;padding:9px;border-radius:5px;font-size:8px;font-weight:500}.phone-review-actions span{background:#f5f3f6;color:#77717d}.phone-review-actions b{background:#806db8;color:#fff}
+.mobile-device-caption{padding:12px 2px}.mobile-device-caption small,.mobile-device-caption b{display:block}.mobile-device-caption small{font-size:8px;color:#8977b7;letter-spacing:.1em}.mobile-device-caption b{font-size:11px;margin-top:5px}
+@media(max-width:1000px){.mobile-showcase{grid-template-columns:1fr}.mobile-intro{max-width:520px}.mobile-device-grid{max-width:820px;margin:auto;width:100%}}
+@media(max-width:620px){.mobile-showcase{padding:18px 12px;gap:20px}.mobile-device-grid{grid-template-columns:1fr;max-width:300px;gap:22px}.phone-ui{height:540px;padding:15px}.phone-greeting h4{font-size:22px}.phone-create{padding:14px 10px}.phone-shortcuts{margin:16px 0 20px}.phone-section-title{font-size:12px}.phone-project{padding:10px 0}.phone-project b{font-size:9px}.phone-project small{font-size:7px}.phone-timeline>div{min-height:58px}.phone-review-art{height:145px}.mobile-device-caption b{font-size:12px}}
+
 </style>
 </head>
 <body>
@@ -692,11 +749,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
 <div class="product-content"><div class="product-topline"><span>团队协作　/　审核中心</span><span>全部项目　⌄　　待我处理　⌄</span></div><div class="review-head"><div><small>REVIEW CENTER</small><h3>让每一次反馈，都有明确的去处。</h3><p>围绕内容版本进行评论、修改与确认。</p></div><span class="review-count">待处理 <b>03</b></span></div><div class="review-layout"><div class="review-preview"><div class="review-filebar"><b>春季品牌主视觉 · V03</b><span>预览　　下载</span></div><div class="review-poster"><small>SPRING COLLECTION / 2026</small><strong>让自然<br>成为灵感。</strong><span>FORM FOLLOWS FEELING</span></div><div class="review-version"><span>V02　11月28日</span><span class="version-active">V03　12月02日</span><span>查看版本差异 ↗</span></div></div><div class="review-comments"><b>审核意见 <small>2 条反馈</small></b><div class="comment"><i>周</i><span><strong>周敏 · 品牌负责人</strong><small>标题层级可以再突出一些，确保首屏识别。</small><em>已回复 · 10:18</em></span></div><div class="comment"><i>陈</i><span><strong>陈立 · 设计主管</strong><small>请同步检查移动端的裁切与留白。</small><em>待处理 · 10:32</em></span></div><div class="review-actions"><span>退回修改</span><b>确认通过　✓</b></div></div></div></div></div><div class="product-screen-caption"><div><small>04 / 团队审核中心</small><h3>反馈跟着版本走</h3></div><p>评论、责任人与版本状态集中呈现，让修改依据清晰可查，审核结果能够推动下一步交付。</p></div></article>
 </div>
 </section>
-<section class="section" id="mobile"><div class="section-head"><div class="section-no">06 / 移动端体验</div><div><h2>不是缩小版桌面端，<br>而是另一种工作节奏。</h2><p class="section-intro">移动端优先处理即时性任务：灵感捕捉、需求发起、进度追踪与快速审批。复杂编辑保留在桌面端，避免小屏承载过多操作。</p></div></div>
-<div class="screens">
-<article class="screen-card"><div class="screen-visual" style="display:grid;place-items:center"><div class="mobile-mock"><div class="phone-top"><span>工作台</span><span>9:41</span></div><h4>今天，<br>有什么新想法？</h4><p>随时记录灵感，稍后继续完善。</p><div class="mock-action">＋ 记录灵感</div><div class="mock-line"></div><div class="mock-line short"></div></div></div><h3><span class="screen-num">05</span> 灵感记录</h3><p>降低记录门槛，先保存内容与上下文，再进入后续整理和创作。</p></article>
-<article class="screen-card"><div class="screen-visual" style="display:grid;place-items:center"><div class="mobile-mock"><div class="phone-top"><span>审批中心</span><span>···</span></div><h4>待你确认</h4><p>新品发布视觉方案 · 第三版</p><div class="mock-chip">项目审核</div><div class="mock-line"></div><div class="mock-line"></div><div class="mock-action">确认通过</div><p style="text-align:center">查看修改意见</p></div></div><h3><span class="screen-num">06</span> 即时审批</h3><p>把关键决策放在移动端完成，减少等待与沟通往返。</p></article>
-</div>
+<section class="section" id="mobile"><div class="section-head"><div class="section-no">06 / 移动端体验</div><div><h2>让协作发生在<br>每一个需要的时刻。</h2><p class="section-intro">移动端承接灵感记录、进度跟踪与即时审批；桌面端负责深度创作与复杂管理。同一业务数据在不同终端之间连续流转。</p></div></div>
+<div class="mobile-showcase">
+<div class="mobile-intro"><small>ZHIXU / MOBILE WORKSPACE</small><h3>随时捕捉，<br>持续推进。</h3><p>把即时任务留在移动端，把深度工作交给桌面端。</p><div class="mobile-benefit"><i>✳</i><span><b>灵感捕捉</b><small>记录想法，一键发起创作</small></span></div><div class="mobile-benefit"><i>⌁</i><span><b>进度跟踪</b><small>实时掌握项目状态与任务</small></span></div><div class="mobile-benefit"><i>✓</i><span><b>移动审核</b><small>随时查看、批注与确认</small></span></div></div>
+<div class="mobile-device-grid">
+<article class="mobile-device-card"><div class="phone-ui"><div class="phone-status"><span>9:41</span><span>●●●　▰</span></div><div class="phone-appbar"><b><i>知</i> 智序</b><span>⌕　♧</span></div><div class="phone-greeting"><small>工作台</small><h4>早上好，林</h4><p>用智能创意更快落地。</p></div><div class="phone-create"><i>＋</i><span><b>发起创作</b><small>输入想法，快速生成方案</small></span><em>›</em></div><div class="phone-shortcuts"><div><i>✳</i><small>智能生成</small></div><div><i>▱</i><small>模板中心</small></div><div><i>▦</i><small>素材库</small></div><div><i>♧</i><small>团队协作</small></div></div><div class="phone-section-title">我的项目 <small>查看全部 ›</small></div><div class="phone-project"><i class="thumb thumb-a"></i><span><b>335EU 体验优化</b><small>设计方案 · 进行中</small><em><i></i></em></span><strong>72%</strong></div><div class="phone-project"><i class="thumb thumb-b"></i><span><b>品牌视觉升级</b><small>视觉设计 · 评审中</small><em><i></i></em></span><strong>56%</strong></div><div class="phone-tabbar"><b>⌂<small>首页</small></b><span>▱<small>项目</small></span><i>＋</i><span>◷<small>消息</small></span><span>♙<small>我的</small></span></div></div><div class="mobile-device-caption"><small>01 / 即时入口</small><b>灵感记录与需求发起</b></div></article>
+<article class="mobile-device-card"><div class="phone-ui"><div class="phone-status"><span>9:41</span><span>●●●　▰</span></div><div class="phone-pagebar"><span>‹</span><b>项目详情</b><span>···</span></div><div class="phone-project-head"><i class="thumb thumb-a"></i><span><b>335EU 体验优化</b><small>产品设计 · 进行中</small></span></div><div class="phone-progress"><i></i><b>78%</b></div><div class="phone-tabs"><b>项目进度</b><span>任务列表</span><span>项目资料</span></div><div class="phone-timeline"><div class="done"><i>✓</i><span><b>需求确认</b><small>11月20日 · 已完成</small></span></div><div class="done"><i>✓</i><span><b>方案设计</b><small>11月22日 · 已完成</small></span></div><div class="current"><i></i><span><b>评审优化</b><small>11月25日 · 进行中</small></span></div><div><i></i><span><b>方案定稿</b><small>预计11月28日</small></span></div><div><i></i><span><b>开发跟进</b><small>预计12月02日</small></span></div><div><i></i><span><b>上线验收</b><small>预计12月10日</small></span></div></div><div class="phone-bottom-action">查看项目任务</div></div><div class="mobile-device-caption"><small>02 / 过程跟踪</small><b>项目进度与任务状态</b></div></article>
+<article class="mobile-device-card"><div class="phone-ui"><div class="phone-status"><span>9:41</span><span>●●●　▰</span></div><div class="phone-pagebar"><span>‹</span><b>版本审核</b><span>···</span></div><div class="phone-review-title"><b>V2.3 设计方案</b><em>待审核</em><small>更新于 11月25日 14:20</small></div><div class="phone-review-art"><small>SPRING COLLECTION / 2026</small><b>让自然<br>成为灵感。</b><span>FORM FOLLOWS FEELING</span></div><div class="phone-review-desc"><b>版本说明</b><p>优化首页信息层级、卡片布局与动效体验。</p></div><div class="phone-comments-title">审核意见 <small>2 条反馈</small></div><div class="phone-comment"><i>张</i><span><b>张悦 <small>产品经理</small></b><p>导航卡片信息更清晰，已确认。</p></span></div><div class="phone-comment"><i>李</i><span><b>李明 <small>视觉负责人</small></b><p>建议加强车模光影细节，整体通过。</p></span></div><div class="phone-review-actions"><span>驳回</span><b>通过</b></div></div><div class="mobile-device-caption"><small>03 / 即时决策</small><b>版本反馈与移动审批</b></div></article>
+</div></div>
 </section>
 <div class="dark-section"><section class="section wrap" id="decisions"><div class="section-head"><div class="section-no">07 / 关键设计决策</div><div><h2>让 AI 参与流程，<br>但不替用户做决定。</h2><p class="section-intro">设计重点不是强调 AI 的存在感，而是让它在合适的环节提供帮助，并保持过程可理解、可调整、可追溯。</p></div></div>
 <div class="decision-grid"><article class="decision"><small>DECISION 01</small><h3>从任务上下文触发 AI</h3><p>AI 获取当前项目目标、品牌规范与历史版本，生成结果直接进入可编辑工作区，避免脱离业务背景的孤立对话。</p></article><article class="decision"><small>DECISION 02</small><h3>生成结果始终可编辑</h3><p>将生成、修改、比较和确认串成连续过程。用户可以调整内容、保留版本，并明确知道哪些内容发生了变化。</p></article><article class="decision"><small>DECISION 03</small><h3>反馈绑定内容与版本</h3><p>评论与审核围绕具体成果发生，修改后形成新版本，审核人可以快速定位差异和待确认内容。</p></article><article class="decision"><small>DECISION 04</small><h3>跨端状态保持一致</h3><p>任务状态、责任人、内容版本与审批记录共享同一数据逻辑，终端切换不意味着重新开始。</p></article></div>
