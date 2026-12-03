@@ -292,6 +292,62 @@ footer{background:var(--bg)}
 .component-note strong{font-size:11px;font-weight:450;color:#5f6862}
 @media(max-width:1000px){.component-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 16px}.component-stage{height:210px}}
 @media(max-width:560px){.component-gallery{grid-template-columns:1fr 1fr;gap:22px 12px}.component-stage{height:175px;padding:13px}.action-label{left:13px;top:13px}.action-state{left:13px;bottom:12px}.action-main,.action-ghost{padding:11px 14px}.switch-row{padding:10px 8px}.switch-row b{font-size:9px}.switch-row small{font-size:7px}.info-demo{padding:12px}.dialog-demo{padding:12px}.dialog-options{gap:3px}.dialog-options i{padding:6px 7px}.component-caption h3{font-size:15px}.component-caption p{font-size:9px}.component-note{align-items:flex-start;flex-direction:column;gap:7px}}
+
+/* Expanded component library catalog based on the recovered Hongqi E009 component inventory */
+.component-catalog{display:grid;grid-template-columns:.66fr 1.34fr;gap:6%;align-items:start}
+.catalog-lead{position:sticky;top:110px;padding-top:10px}
+.catalog-lead>span{font-size:9px;letter-spacing:.16em;color:var(--red)}
+.catalog-lead>strong{display:block;font-size:clamp(28px,3vw,42px);font-weight:450;line-height:1.25;letter-spacing:-.055em;margin:22px 0 14px;max-width:360px}
+.catalog-lead>p{font-size:11px;line-height:1.9;color:var(--muted);max-width:330px}
+.catalog-groups{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.catalog-group{background:#ebeae5;border-radius:8px;overflow:hidden;box-shadow:0 5px 18px rgba(32,37,35,.055);min-width:0}
+.catalog-visual{height:176px;padding:22px;display:flex;flex-direction:column;justify-content:center;gap:14px;background:linear-gradient(145deg,#f1f0eb,#e4e3dd)}
+.catalog-copy{padding:18px 20px 21px}
+.catalog-copy small{font-size:8px;letter-spacing:.14em;color:var(--red)}
+.catalog-copy h3{font-size:19px;font-weight:500;margin:9px 0 6px}
+.catalog-copy p{font-size:11px;color:#333b38;margin:0 0 7px}
+.catalog-copy>span{font-size:10px;line-height:1.7;color:var(--muted)}
+.catalog-global{grid-column:1/-1}
+.global-visual{height:198px;background:#202a28;gap:20px;padding:24px 28px}
+.statusbar-demo{height:52px;display:flex;align-items:center;gap:10px;color:#f1f3ef;border-bottom:1px solid #ffffff24;padding-bottom:12px}
+.statusbar-demo b{font-size:28px;font-weight:450}.statusbar-demo small{font-size:9px;color:#aeb7b3}.statusbar-demo i{flex:1}.statusbar-demo span{font-size:9px;color:#aeb7b3;letter-spacing:.04em}
+.smartbar-demo{display:flex;align-items:center;justify-content:space-between;background:#2b3734;border-radius:7px;padding:12px 16px;color:#dce5df}
+.smartbar-demo span{font-size:10px;color:#b9c4bd;padding:8px 11px;border-radius:5px}
+.smartbar-demo span.active{background:#1dcad3;color:#172321}
+.segmented-demo{display:flex;gap:4px;background:#d9ded9;border-radius:6px;padding:4px;width:max-content}
+.segmented-demo b{font-size:10px;font-weight:450;padding:8px 14px;color:#66716c}
+.segmented-demo b.on{background:#fff;color:#202a28;border-radius:4px;box-shadow:0 2px 7px #00000012}
+.tabs-demo{display:flex;gap:13px;align-items:center}.tabs-demo i{width:35px;height:4px;background:#c1c8c1;border-radius:3px}.tabs-demo i.on{background:#1dcad3;width:48px}
+.nav-mini{display:flex;align-items:center;justify-content:space-between;font-size:11px;color:#505a55}
+.control-button-demo{display:flex;gap:9px;align-items:center}
+.control-button-demo b,.control-button-demo span{font-size:10px;padding:9px 17px;border-radius:5px}
+.control-button-demo b{background:#202a28;color:#fff;font-weight:450}
+.control-button-demo span{background:#fff;color:#505a55}
+.slider-demo{height:5px;background:#c5ccc5;border-radius:9px;position:relative;width:85%}
+.slider-demo i{display:block;width:58%;height:100%;background:#1dcad3;border-radius:9px}
+.slider-demo b{position:absolute;left:56%;top:-5px;width:15px;height:15px;border-radius:50%;background:#1dcad3;box-shadow:0 2px 6px #0002}
+.switch-pair{display:flex;align-items:center;justify-content:space-between;font-size:10px;color:#4f5954}
+.switch-pair i{width:34px;height:19px;background:#1dcad3;border-radius:20px;position:relative}
+.switch-pair i:after{content:"";position:absolute;right:2px;top:2px;width:15px;height:15px;background:white;border-radius:50%}
+.content-visual{background:#e4e9e5}
+.list-demo{background:#fff;border-radius:7px;padding:7px 14px;box-shadow:0 4px 12px #202a2810}
+.list-demo div{display:flex;align-items:center;gap:9px;padding:9px 0;border-bottom:1px solid #edf0ec}
+.list-demo div:last-child{border:0}
+.list-demo i{width:17px;height:17px;background:#d8efeb;border-radius:4px}
+.list-demo b{font-size:10px;font-weight:450;color:#35413b;flex:1}
+.list-demo span{font-size:14px;color:#9ba39d}
+.feedback-visual{background:#202a28;gap:8px}
+.toast-demo{height:30px;border-radius:5px;background:#303c38;display:flex;align-items:center;gap:9px;padding:0 10px;color:#e7eee9;font-size:9px}
+.toast-demo i{width:16px;height:16px;border-radius:50%;display:grid;place-items:center;font-size:9px;font-style:normal;background:#64b98c;color:#17231d}
+.toast-demo.loading i{border:2px solid #6c8e8a;border-top-color:#1dcad3;background:transparent}
+.toast-demo.warning i{background:#d9a65d;color:#252a24}
+.dialog-mini{margin-top:2px;background:#f5f5f0;border-radius:5px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;color:#333b37}
+.dialog-mini b{font-size:9px;font-weight:500}.dialog-mini span{font-size:8px;color:#758079}
+.component-note{margin-top:32px;padding:20px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;align-items:center}
+.component-note span{font-size:8px;letter-spacing:.15em;color:var(--red)}
+.component-note strong{font-size:13px;font-weight:450}
+@media(max-width:850px){.component-catalog{grid-template-columns:1fr;gap:24px}.catalog-lead{position:static}.catalog-lead>strong{max-width:600px}.catalog-groups{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.catalog-groups{grid-template-columns:1fr}.catalog-global{grid-column:auto}.component-note{display:block}.component-note strong{display:block;margin-top:8px}.global-visual{padding:18px}.smartbar-demo span{padding:7px 5px;font-size:9px}.statusbar-demo span{font-size:8px}}
 </style>
 </head>
 <body>
@@ -314,26 +370,19 @@ footer{background:var(--bg)}
 <div class="token-metric"><div class="token-showcase-label">04 / SHAPE</div><h3>形态语言</h3><div class="shape-samples"><i class="shape-square"></i><i class="shape-round"></i><i class="shape-pill"></i><i class="shape-shadow"></i></div><small>圆角 / 描边 / 阴影 / 图标粗细</small></div>
 <div class="token-theme"><div class="token-showcase-label">05 / THEME</div><h3>日夜主题</h3><div class="theme-previews"><div class="theme-day"><span></span><i></i><i></i></div><div class="theme-night"><span></span><i></i><i></i></div></div><small>语义映射保持一致的识别逻辑</small></div>
 </div></div></div></section>
-<section id="components"><div class="wrap"><div class="section-head"><div><div class="num">03 / 组件应用</div><h2>规范进入真实组件</h2></div><p class="section-note">从组件状态、信息容器到操作反馈，保持视觉规则与交互反馈的一致。</p></div><p class="component-intro">以四类高频组件为例，观察操作层级、状态反馈与信息组织如何形成统一语言。</p>
-<div class="component-gallery">
-<article class="component-feature component-action">
-<div class="component-stage"><div class="action-label">PRIMARY ACTION</div><div class="action-buttons"><span class="action-main">确认</span><span class="action-ghost">取消</span></div><div class="action-state"><i></i>默认状态　/　按压反馈</div></div>
-<div class="component-caption"><span>01 / ACTION</span><div><h3>按钮</h3><p>区分主次操作，强化行为优先级。</p></div></div>
-</article>
-<article class="component-feature component-switch">
-<div class="component-stage"><div class="switch-row"><div><b>自动空调</b><small>温度与风量自动调节</small></div><span class="switch-demo"><i></i></span></div><div class="switch-row muted"><div><b>空气净化</b><small>当前未启用</small></div><span class="switch-demo off"><i></i></span></div></div>
-<div class="component-caption"><span>02 / STATE</span><div><h3>开关</h3><p>通过状态变化提供即时反馈。</p></div></div>
-</article>
-<article class="component-feature component-card">
-<div class="component-stage"><div class="info-demo"><div class="info-symbol"><svg viewBox="0 0 40 40"><path d="M8 25c4-8 9-12 15-12 5 0 8 3 9 8-3 8-9 12-16 10-4-1-7-3-8-6Z"/><path d="M12 29 28 13" /></svg></div><div class="info-content"><small>VEHICLE STATUS</small><b>车内空气质量</b><span>优 · 空气清新</span></div><div class="info-arrow">↗</div></div><div class="info-footer"><span>实时状态</span><strong>良好</strong></div></div>
-<div class="component-caption"><span>03 / INFORMATION</span><div><h3>信息卡片</h3><p>整合状态、说明与功能入口。</p></div></div>
-</article>
-<article class="component-feature component-dialog">
-<div class="component-stage"><div class="dialog-demo"><div class="dialog-head"><b>按摩模式</b><span>×</span></div><div class="dialog-options"><i class="selected">舒缓</i><i>深度</i><i>活力</i></div><div class="dialog-actions"><span>取消</span><b>应用</b></div></div></div>
-<div class="component-caption"><span>04 / FEEDBACK</span><div><h3>弹窗</h3><p>聚焦当前任务，收敛次级操作。</p></div></div>
-</article>
-</div>
-<div class="component-note"><span>COMPONENT LANGUAGE</span><strong>统一状态逻辑 · 清晰操作层级 · 一致视觉反馈</strong></div></div></section>
+<section id="components"><div class="wrap">
+<div class="section-head"><div><div class="num">03 / 组件应用</div><h2>从全局框架，到高频控件</h2></div><p class="section-note">依据红旗 E009 组件库整理记录，按系统级、导航、操作、内容与反馈组件组织展示。重点呈现组件在座舱场景中的角色与状态，而非只列举四种基础样本。</p></div>
+<div class="component-catalog">
+<div class="catalog-lead"><span>COMPONENT SYSTEM / 组件体系</span><strong>组件不是孤立控件，而是完整的操作环境。</strong><p>从顶部状态信息到底部快捷入口，再到页面导航、车辆控制与系统反馈，形成连续的交互体验。</p></div>
+<div class="catalog-groups">
+<article class="catalog-group catalog-global"><div class="catalog-visual global-visual"><div class="statusbar-demo"><b>86</b><small>公里/小时</small><i></i><span>蓝牙　网络　电量　06:30</span></div><div class="smartbar-demo"><span class="active">⌂</span><span>音乐</span><span>空调</span><span>车辆</span><span>电话</span><span>应用</span></div></div><div class="catalog-copy"><small>01 / SYSTEM</small><h3>系统级组件</h3><p>系统状态栏 · 底部快捷栏</p><span>承载全局状态、常用入口与跨页面操作。</span></div></article>
+<article class="catalog-group"><div class="catalog-visual nav-visual"><div class="segmented-demo"><b class="on">车辆</b><b>空调</b><b>座椅</b></div><div class="tabs-demo"><i class="on"></i><i></i><i></i><i></i></div><div class="nav-mini"><span>‹</span><b>页面导航</b><span>⌕</span></div></div><div class="catalog-copy"><small>02 / NAVIGATION</small><h3>导航组件</h3><p>页面导航 · 分段控件</p><span>组织页面层级、功能切换与当前选中状态。</span></div></article>
+<article class="catalog-group"><div class="catalog-visual control-visual"><div class="control-button-demo"><b>确认</b><span>取消</span></div><div class="slider-demo"><i></i><b></b></div><div class="switch-pair"><span>功能开关</span><i></i></div></div><div class="catalog-copy"><small>03 / CONTROLS</small><h3>操作控件</h3><p>按钮 · 滑杆 · 开关</p><span>覆盖触发操作、连续调节与二态切换。</span></div></article>
+<article class="catalog-group"><div class="catalog-visual content-visual"><div class="list-demo"><div><i></i><b>车辆状态</b><span>›</span></div><div><i></i><b>驾驶辅助</b><span>›</span></div><div><i></i><b>灯光设置</b><span>›</span></div></div></div><div class="catalog-copy"><small>04 / CONTENT</small><h3>内容组件</h3><p>列表 · 信息容器</p><span>聚合状态信息、设置入口与分组内容。</span></div></article>
+<article class="catalog-group catalog-feedback"><div class="catalog-visual feedback-visual"><div class="toast-demo success"><i>✓</i><b>操作成功</b></div><div class="toast-demo loading"><i></i><b>正在加载</b></div><div class="toast-demo warning"><i>!</i><b>请检查当前设置</b></div><div class="dialog-mini"><b>确认操作？</b><span>取消　　　　确认</span></div></div><div class="catalog-copy"><small>05 / FEEDBACK</small><h3>反馈组件</h3><p>提示 · 加载 · 弹窗</p><span>反馈操作结果、过程状态与重要确认。</span></div></article>
+</div></div>
+<div class="component-note"><span>COMPONENT PRINCIPLES</span><strong>全局一致 · 状态明确 · 操作可预期 · 日夜适配</strong></div>
+</div></section>
 <section class="modules" id="modules"><div class="wrap"><div class="section-head"><div><div class="num">04 / 核心界面</div><h2>设计语言，进入真实场景</h2></div><p class="section-note">以实际页面验证信息层级、功能组织与日夜主题的一致性。界面原稿将作为本章节的主要视觉内容。</p></div>
 <article class="module"><div class="module-head"><span class="module-no">01</span><h3>首页</h3><p class="module-copy">以整车场景建立视觉焦点，梳理顶部状态、内容卡片与底部快捷操作的阅读顺序。</p></div><div class="module-image">首页白天 / 黑夜设计稿待接入</div><div class="module-caption"><span>HOME INTERFACE</span><span>白天主题 / 黑夜主题</span></div></article>
 <article class="module"><div class="module-head"><span class="module-no">02</span><h3>车辆控制</h3><p class="module-copy">围绕车辆功能与状态信息建立清晰分组，优先呈现高频控制与状态识别。</p></div><div class="module-image">车辆控制设计稿待接入</div><div class="module-caption"><span>VEHICLE CONTROL</span><span>功能分组 / 状态识别</span></div></article>
