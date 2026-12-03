@@ -232,6 +232,39 @@ body{font-family:"Source Han Sans SC","思源黑体","Noto Sans CJK SC","PingFan
 .overview-fact dd{font-size:11px;line-height:1.7;margin-top:7px}
 @media(max-width:800px){.overview-top{grid-template-columns:1fr;gap:28px}.overview-lead h2{font-size:clamp(29px,6vw,42px)}}
 
+
+/* V34 — merge project overview into the hero visual; remove the detached text-only section */
+.hero-combined{min-height:min(900px,100svh);height:auto}
+.hero-combined .hero:before{pointer-events:none}
+.hero-combined .hero-content{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(300px,.72fr);gap:clamp(38px,7vw,110px);align-items:center;padding-top:clamp(90px,10vw,140px);padding-bottom:clamp(100px,11vw,150px)}
+.hero-combined .hero-copy{max-width:690px}
+.hero-combined .hero h1{font-size:clamp(58px,7.4vw,108px);margin:20px 0 24px}
+.hero-combined .hero-cn{max-width:620px;font-size:clamp(17px,1.8vw,23px);line-height:1.55;letter-spacing:.045em;margin:0 0 16px;color:#eee8e2}
+.hero-combined .hero-desc{max-width:600px;font-size:12px;line-height:1.95;color:#c0bbb6}
+.hero-combined .hero-tags{margin-top:22px}
+.hero-facts{margin:0;padding:20px 22px;display:grid;grid-template-columns:1fr 1fr;gap:0 24px;align-self:center;border-top:1px solid rgba(255,255,255,.22);border-bottom:1px solid rgba(255,255,255,.22);background:rgba(8,9,12,.34);backdrop-filter:blur(12px)}
+.hero-facts>div{padding:17px 0 16px;border-bottom:1px solid rgba(255,255,255,.13)}
+.hero-facts>div:nth-last-child(-n+2){border-bottom:0}
+.hero-facts dt{font-size:9px;letter-spacing:.12em;color:#c2a18a}
+.hero-facts dd{margin:8px 0 0;font-size:11px;line-height:1.8;color:#eee9e4}
+.hero-combined .hero-bottom{bottom:24px}
+@media(max-width:900px){
+ .hero-combined{min-height:900px}
+ .hero-combined .hero-content{grid-template-columns:1fr;gap:30px;padding-top:110px;padding-bottom:130px}
+ .hero-combined .hero-copy{max-width:680px}
+ .hero-facts{max-width:680px;width:100%}
+}
+@media(max-width:600px){
+ .hero-combined{min-height:900px}
+ .hero-combined .hero-content{padding-top:90px;padding-bottom:125px}
+ .hero-combined .hero h1{font-size:58px}
+ .hero-combined .hero-cn{font-size:17px}
+ .hero-facts{grid-template-columns:1fr 1fr;padding:12px 14px;gap:0 14px}
+ .hero-facts>div{padding:12px 0}
+ .hero-facts dt{font-size:8px}
+ .hero-facts dd{font-size:10px}
+}
+
 </style>
 <style>
 /* V20 — editorial art direction: image-led, quiet typography, generous negative space */
@@ -577,20 +610,18 @@ body{color:var(--type-primary);letter-spacing:.008em}
 </head>
 <body>
 <nav class="topbar"><a class="brand" href="#top">335EU / EXPERIENCE STUDY</a><div class="navlinks"><a href="#overview">项目</a><a href="#research">竞品</a><a href="#before">原始体验</a><a href="#strategy">设计策略</a><a href="#screens">最终界面</a><a href="#system">设计系统</a></div><span class="top-index">335EU / CASE STUDY</span></nav>
-<header class="hero" id="top">
-<div class="hero-media"><img alt="335EU 优化后首页全屏视觉，请替换为已确认的首页主视觉" onerror="this.style.display='none'" src="/assets/335eu-v31-01.webp"/></div>
-<div class="hero-content"><div class="hero-copy"><div class="eyebrow">全球座舱体验 / 设计概念</div><h1 class="hero-title">335EU<em>体验优化</em></h1><p class="hero-cn">海外座舱体验设计</p><p class="hero-desc">以用户反馈为起点，重构信息层级、交互路径与视觉秩序。</p><div class="hero-tags"><span class="tag">体验研究</span><span class="tag">交互优化</span><span class="tag">视觉系统</span><span class="tag">概念方案</span></div></div></div>
-<div class="hero-bottom"><span>PORTFOLIO / PROJECT 01</span><span class="scroll-cue">向下探索 ↓</span></div>
-</header>
-<main>
-<section class="section overview-section" id="overview"><span class="chapter-index" aria-hidden="true">01</span><div class="wrap">
-<div class="overview-top reveal">
-  <div class="overview-lead">
-    <div class="kicker">01 / 项目概览 · 335EU</div>
-    <h2>面向海外使用场景，<br><em>重构座舱信息与操作体验。</em></h2>
-    <p>针对原有界面在信息层级、高频功能触达及跨模块一致性上的体验问题，重新梳理核心场景与操作路径，形成一套更清晰、易理解的座舱体验方案。</p>
+<header class="hero hero-combined" id="top">
+<div class="hero-media"><img alt="335EU 海外座舱体验优化后的首页主视觉" onerror="this.style.display='none'" src="/assets/335eu-v31-01.webp"/></div>
+<div class="hero-content">
+  <div class="hero-copy">
+    <div class="eyebrow">全球座舱体验 / 设计概念</div>
+    <h1 class="hero-title">335EU<em>体验优化</em></h1>
+    <p class="hero-cn">面向海外使用场景，重构座舱信息与操作体验</p>
+    <p class="hero-desc">针对原有界面在信息层级、高频功能触达及跨模块一致性上的体验问题，重新梳理核心场景与操作路径，形成更清晰、易理解的座舱体验方案。</p>
+    <div class="hero-tags"><span class="tag">体验研究</span><span class="tag">交互优化</span><span class="tag">视觉系统</span><span class="tag">概念方案</span></div>
   </div>
-  <dl class="overview-facts">
+  <dl class="hero-facts" id="overview">
+  erview-facts">
     <div class="overview-fact"><dt>项目目标</dt><dd>提升海外用户的理解效率与操作直觉</dd></div>
     <div class="overview-fact"><dt>我的职责</dt><dd>竞品研究 · 体验分析 · 优化方案主导</dd></div>
     <div class="overview-fact"><dt>优化范围</dt><dd>桌面、负一屏、空调、座椅、媒体、车辆设置</dd></div>
