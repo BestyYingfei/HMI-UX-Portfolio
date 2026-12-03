@@ -817,6 +817,31 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
 .system-footnote b{font-size:clamp(13px,1.6vw,18px);font-weight:550;letter-spacing:-.02em}
 @media(max-width:760px){.system-lead{display:block}.system-lead p{margin-top:18px}.system-showcase{grid-template-columns:1fr}.system-cross{grid-template-columns:1fr;padding:24px;gap:16px}.cross-visual{min-height:230px}.cross-desktop{width:88%;height:190px}.cross-mobile{width:94px;height:190px}.surface-demo{grid-template-columns:1fr}.system-footnote{display:block}.system-footnote b{display:block;margin-top:10px}.component-demo{grid-template-columns:1fr}}
 
+
+.ai-production-section{background:#f7f5f1}
+.production-lead{padding:30px 0 34px;border-top:1px solid var(--line)}
+.production-lead small{font-size:9px;letter-spacing:.15em;color:#8573b4}
+.production-lead strong{display:block;font-size:clamp(27px,4vw,44px);line-height:1.25;letter-spacing:-.05em;font-weight:560;margin:16px 0}
+.production-lead span{font-size:10px;color:#817b86}
+.production-flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.production-flow article{background:#fff;border:1px solid #e4e0e8;padding:18px 15px;min-height:220px;position:relative}
+.production-flow article:not(:last-child):after{content:"";position:absolute;right:-10px;top:43px;width:10px;height:1px;background:#a89ac8;z-index:1}
+.production-flow article>small{font-size:8px;letter-spacing:.12em;color:#8b79b8}
+.production-icon{width:34px;height:34px;display:grid;place-items:center;background:#f0edf6;border-radius:8px;color:#7968b0;font-size:18px;margin:18px 0 14px}
+.production-flow h3{font-size:14px;font-weight:600;margin:0 0 8px}
+.production-flow p{font-size:10px;line-height:1.8;color:#77717d;margin:0}
+.production-output{font-size:8px;color:#7968ad;border-top:1px solid #eeeaf1;padding-top:11px;margin-top:15px}
+.production-method{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#ddd8e3;margin-top:18px;border:1px solid #ddd8e3}
+.production-method>div{background:#eeeaf3;padding:19px}
+.production-method small{font-size:8px;letter-spacing:.12em;color:#8876b6}
+.production-method b{display:block;font-size:12px;margin:10px 0 7px;font-weight:600}
+.production-method p{font-size:9px;line-height:1.8;color:#77717d;margin:0}
+.production-note{display:flex;justify-content:space-between;gap:18px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.production-note b{font-size:13px;font-weight:600}
+.production-note span{font-size:9px;color:#817b86}
+@media(max-width:900px){.production-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.production-flow article:not(:last-child):after{display:none}.production-flow article:last-child{grid-column:1/-1}}
+@media(max-width:620px){.production-flow{grid-template-columns:1fr}.production-flow article:last-child{grid-column:auto}.production-method{grid-template-columns:1fr}.production-note{align-items:flex-start;flex-direction:column}}
+
 </style>
 </head>
 <body>
@@ -931,7 +956,19 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
 <div class="system-cross"><div class="cross-copy"><small>05 / 跨端一致性</small><h3>同一套规则，<br>适配不同工作场景。</h3><p>桌面端扩展信息密度与复杂操作，移动端聚焦快速记录和即时决策。组件根据屏幕空间调整布局，不改变核心语义与状态逻辑。</p></div><div class="cross-visual"><div class="cross-desktop"><div class="cross-bar"><i></i><i></i><i></i><span>智序 / 项目工作区</span></div><div class="cross-desktop-body"><aside><b>智序</b><i></i><i></i><i></i><i></i></aside><div><small>项目工作区</small><strong>春季品牌传播</strong><div class="cross-cards"><i></i><i></i><i></i></div><div class="cross-content"><i></i><i></i></div></div></div></div><div class="cross-mobile"><div class="cross-mobile-top"><span>9:41</span><span>•••</span></div><small>项目详情</small><b>春季品牌传播</b><span class="cross-progress"><i></i></span><div class="cross-mobile-row"></div><div class="cross-mobile-row short"></div></div></div></div>
 <div class="system-footnote"><span>DESIGN PRINCIPLE</span><b>一致性不是让所有页面长得一样，而是让用户在不同场景中始终理解同一套规则。</b></div>
 </section>
-<section class="section" id="outcome"><div class="section-head"><div class="section-no">10 / 设计价值</div><div><h2>从工具集合，<br>转向围绕业务目标的工作系统。</h2><p class="section-intro">智序的核心价值不在于增加一个创作入口，而在于把原本分散的工作环节组织成连续、可协作、可追踪的体验。</p></div></div>
+<section class="section ai-production-section" id="ai-production"><div class="section-head"><div class="section-no">10 / AI 辅助设计生产体系</div><div><h2>从设计意图，到可运行的产品。<br>让 AI 成为完整流程的协作者。</h2><p class="section-intro">将提示词、可复用技能与人工判断结合，覆盖规范建立、组件构建、交互实现、响应式适配和最终页面交付。AI 负责加速执行，设计师负责方向、质量与体验决策。</p></div></div>
+<div class="production-lead"><small>AI-ASSISTED DESIGN PIPELINE</small><strong>不是一次生成一张页面，<br>而是建立可持续迭代的生产方法。</strong><span>提示词定义目标与约束　/　技能封装重复任务　/　人工评审保证设计质量</span></div>
+<div class="production-flow">
+<article><small>01 / DEFINE</small><div class="production-icon">⌘</div><h3>需求拆解</h3><p>明确业务目标、角色、任务路径与页面范围，整理提示词与设计约束。</p><div class="production-output">输入：需求与产品规则</div></article>
+<article><small>02 / SYSTEM</small><div class="production-icon">▦</div><h3>规范与组件</h3><p>辅助整理设计变量、组件结构、状态规则与跨端复用关系。</p><div class="production-output">产出：设计规范与组件库</div></article>
+<article><small>03 / INTERACTION</small><div class="production-icon">↗</div><h3>交互与动效</h3><p>将关键任务转为可操作原型，补齐反馈、异常状态与操作细节。</p><div class="production-output">产出：交互原型与状态</div></article>
+<article><small>04 / RESPONSIVE</small><div class="production-icon">▣</div><h3>多端适配</h3><p>基于断点、栅格和内容优先级，调整桌面、平板与手机布局。</p><div class="production-output">产出：响应式页面结构</div></article>
+<article><small>05 / DELIVERY</small><div class="production-icon">✳</div><h3>成品搭建</h3><p>整合页面、资源与交互，完成视觉走查、问题修正和发布验证。</p><div class="production-output">交付：可访问的产品体验</div></article>
+</div>
+<div class="production-method"><div><small>提示词 / PROMPT</small><b>定义目标、约束与验收标准</b><p>把模糊意图转化为可执行任务，控制输出方向与质量边界。</p></div><div><small>技能 / SKILL</small><b>封装流程、复用专业方法</b><p>将重复的规范检查、组件生成和页面适配沉淀为可复用步骤。</p></div><div><small>设计师 / DESIGNER</small><b>把握体验、判断与取舍</b><p>持续评审信息层级、视觉一致性、交互合理性和最终完成度。</p></div></div>
+<div class="production-note"><b>AI 提升的是设计生产效率，不替代设计判断。</b><span>所有生成结果均需经过设计师校验、调整与验收。</span></div>
+</section>
+<section class="section" id="outcome"><div class="section-head"><div class="section-no">11 / 设计价值</div><div><h2>从工具集合，<br>转向围绕业务目标的工作系统。</h2><p class="section-intro">智序的核心价值不在于增加一个创作入口，而在于把原本分散的工作环节组织成连续、可协作、可追踪的体验。</p></div></div>
 <div class="insight-grid"><article class="insight"><div class="num">A</div><h3>对个人</h3><p>灵感随时记录，AI 辅助启动创作，复杂内容可在桌面端持续完善。</p></article><article class="insight"><div class="num">B</div><h3>对团队</h3><p>需求、资产、评论、审批与交付围绕同一项目协同，降低信息断点。</p></article><article class="insight"><div class="num">C</div><h3>对业务</h3><p>让内容版本与任务状态形成可追溯链路，为持续协作和管理提供基础。</p></article></div>
 </section>
 </div>
