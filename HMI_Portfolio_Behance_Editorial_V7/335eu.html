@@ -696,13 +696,10 @@ header.hero.hero-combined .hero-bottom{z-index:3!important}
 <div class="issue-list reveal"><div class="issue"><span class="issue-num">01</span><h4>信息层级与焦点</h4></div><div class="issue"><span class="issue-num">02</span><h4>高频操作的触达路径</h4></div><div class="issue"><span class="issue-num">03</span><h4>跨模块组件一致性</h4></div><div class="issue"><span class="issue-num">04</span><h4>海外场景的信息适配</h4></div></div></div></section>
 <section class="section" id="strategy"><div class="wrap"><div class="section-head reveal"><div><div class="kicker">04 / 设计策略</div><h2>让操作更直接</h2></div><p class="section-intro">将研究洞察转化为可感知的界面改进。</p></div>
 <div class="solution-list reveal">
-<article class="solution"><span class="solution-no">01 / HOME</span><div><h3>重构桌面信息层级</h3></div><div class="benefit">以导航、媒体和车辆视觉建立主次关系；统一 Dock 图标状态与常用入口。</div></article>
-<article class="solution"><span class="solution-no">02 / QUICK</span><div><h3>整合高频快捷操作</h3></div><div class="benefit">按使用场景分组，控制入口密度，让常用车辆功能更容易触达。</div></article>
-<article class="solution"><span class="solution-no">03 / CLIMATE</span><div><h3>简化空调调节表达</h3></div><div class="benefit">突出温度与风量；风向保留中间两条风线，以柔和虚化表达气流。</div></article>
-<article class="solution"><span class="solution-no">04 / SEAT</span><div><h3>聚合座椅舒适功能</h3></div><div class="benefit">围绕主副驾分区组织加热、通风与按摩，强化当前档位和操作反馈。</div></article>
-<article class="solution"><span class="solution-no">05 / MEDIA</span><div><h3>强化媒体播放体验</h3></div><div class="benefit">聚焦封面、曲目信息与播放控制，减少装饰干扰，突出播放状态。</div></article>
-<article class="solution"><span class="solution-no">06 / SETTINGS</span><div><h3>梳理设置分类与层级</h3></div><div class="benefit">统一车辆、灯光、辅助驾驶与显示设置的导航结构及控件反馈。</div></article>
-</div></div></section>
+<article class="solution"><span class="solution-no">01</span><div><h3>信息层级</h3><p class="benefit">突出导航、媒体与车辆状态。</p></div></article>
+<article class="solution"><span class="solution-no">02</span><div><h3>快捷操作</h3><p class="benefit">整合空调、座椅等高频入口。</p></div></article>
+<article class="solution"><span class="solution-no">03</span><div><h3>功能结构</h3><p class="benefit">简化媒体与车辆设置路径。</p></div></article>
+</div></div></section></div></section>
 <section class="section" id="screens"><div class="wrap"><div class="section-head reveal"><div><div class="kicker">05 / 最终界面</div><h2>六个核心场景</h2></div><p class="section-intro">以首页为视觉基线，延展六个高频场景。黑夜与白天保持同一套组件规则。</p></div>
 <div class="screen-group reveal"><div class="screen-group-head"><div><div class="section-no">01 / HOME</div><h3>桌面首页</h3></div><p>首页以导航、媒体和车辆视觉建立主次关系。</p></div><div class="mode-grid"><article class="mode-card"><div class="mode-label"><span>DARK THEME</span><span>1920 × 1080</span></div><div class="screen-slot"><img src="/assets/335eu-v31-01.webp" alt="335EU 已确认优化后首页，黑夜主题" loading="lazy"></div><div class="screen-caption">桌面首页 / 黑夜</div></article><article class="mode-card"><div class="mode-label"><span>LIGHT THEME</span><span>1920 × 1080</span></div><div class="screen-slot"><div class="artwork-pending"><span class="pending-index">ARTWORK / 白天</span><strong>桌面首页 · 白天</strong><small>待补入最终高保真设计稿</small></div></div><div class="screen-caption">桌面首页 / 白天</div></article></div></div>
 <div class="screen-group reveal"><div class="screen-group-head"><div><div class="section-no">02 / QUICK ACCESS</div><h3>负一屏快捷控制</h3></div><p>高频车辆功能分组呈现，降低查找与操作成本。</p></div><div class="mode-grid"><article class="mode-card"><div class="mode-label"><span>DARK THEME</span><span>1920 × 1080</span></div><div class="screen-slot"><div class="artwork-pending"><span class="pending-index">ARTWORK / 黑夜</span><strong>负一屏快捷控制 · 黑夜</strong><small>待补入最终高保真设计稿</small></div></div><div class="screen-caption">负一屏快捷控制 / 黑夜</div></article><article class="mode-card"><div class="mode-label"><span>LIGHT THEME</span><span>1920 × 1080</span></div><div class="screen-slot"><div class="artwork-pending"><span class="pending-index">ARTWORK / 白天</span><strong>负一屏快捷控制 · 白天</strong><small>待补入最终高保真设计稿</small></div></div><div class="screen-caption">负一屏快捷控制 / 白天</div></article></div></div>
@@ -1051,5 +1048,12 @@ header.hero.hero-combined .hero-facts{grid-template-columns:minmax(0,1fr)!import
 .section-head h2,.outcome h2{font-size:clamp(28px,3.4vw,48px)!important;line-height:1.2!important;font-weight:450!important;letter-spacing:-.025em!important;margin-top:14px!important}
 @media(max-width:1023px){.section-head h2,.outcome h2{font-size:36px!important}}
 @media(max-width:767px){.section-head h2,.outcome h2{font-size:28px!important}}
+</style><style id="strategy-concise-v58">
+#strategy .solution-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,42px);border:0}
+#strategy .solution{display:block;padding:24px 0 20px;border-top:1px solid var(--line);border-bottom:0}
+#strategy .solution-no{display:block;font-size:10px;letter-spacing:.14em;margin-bottom:22px}
+#strategy .solution h3{font-size:clamp(18px,1.7vw,24px);margin:0 0 12px;font-weight:430}
+#strategy .solution .benefit{font-size:12px;line-height:1.7;color:#9c9690;max-width:none;margin:0;border:0;padding:0}
+@media(max-width:760px){#strategy .solution-list{grid-template-columns:1fr;gap:6px}#strategy .solution{padding:18px 0}#strategy .solution-no{margin-bottom:10px}}
 </style></body>
 </html>
