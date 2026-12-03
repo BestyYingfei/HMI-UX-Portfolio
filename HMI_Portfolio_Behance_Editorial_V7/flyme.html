@@ -480,6 +480,18 @@ footer{background:#090b0b;color:#a0a69f;border-top:1px solid var(--case-line)}
  .flow-track{grid-template-columns:1fr}.module-image{min-height:220px}
 }
 
+
+.delivery-line{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.delivery-line>div{background:#171c1a;border:1px solid #ffffff14;padding:24px 20px;min-height:190px}
+.delivery-line small{display:block;color:var(--case-accent);font-size:8px;letter-spacing:.14em;margin-bottom:26px}
+.delivery-line b{display:block;color:var(--case-ink);font-size:16px;font-weight:450;margin-bottom:12px}
+.delivery-line p{color:var(--case-muted);font-size:11px;line-height:1.9;margin:0}
+.delivery-statement{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:28px;padding:24px 0;border-top:1px solid var(--case-line);border-bottom:1px solid var(--case-line)}
+.delivery-statement span{font-size:9px;letter-spacing:.16em;color:var(--case-accent);white-space:nowrap}
+.delivery-statement strong{font-size:clamp(16px,2vw,23px);line-height:1.5;font-weight:450;letter-spacing:-.03em}
+@media(max-width:850px){.delivery-line{grid-template-columns:1fr 1fr}.delivery-statement{display:block}.delivery-statement strong{display:block;margin-top:12px}}
+@media(max-width:480px){.delivery-line{grid-template-columns:1fr}.delivery-line>div{min-height:unset}}
+
 </style>
 </head>
 <body>
@@ -531,6 +543,6 @@ footer{background:#090b0b;color:#a0a69f;border-top:1px solid var(--case-line)}
 </div></section>
 
 
-<section class="delivery case-section" id="delivery"><div class="wrap"><div class="section-head"><div><div class="num">09 / 交付验证</div><h2>从方案对齐，到质量闭环</h2></div><p class="section-note">以规范、页面与交付检查为主线，验证设计在不同模块与主题中的一致性。</p></div><div class="delivery-line"><div><b>设计对齐</b><p>统一页面结构、信息层级与交互规则，澄清关键设计细节。</p></div><div><b>质量检查</b><p>核对组件状态、图标样式、间距与日夜主题的一致性。</p></div><div><b>交付跟进</b><p>协同开发确认实现差异，跟进问题修改与验收闭环。</p></div></div></div></section>
+<section class="delivery case-section" id="delivery"><div class="wrap"><div class="section-head"><div><div class="num">09 / 项目交付</div><h2>从设计决策，到最终落地</h2></div><p class="section-note">不止完成界面设计，也参与需求沟通、方案汇报、协作排期与上线质量跟进，推动设计结果进入真实交付。</p></div><div class="delivery-line"><div><small>01 / ALIGNMENT</small><b>需求与方案对齐</b><p>直接对接项目方，澄清需求边界、设计目标与关键体验问题，组织方案沟通与汇报。</p></div><div><small>02 / COORDINATION</small><b>排期与协作统筹</b><p>协调设计资源与交付节奏，明确模块分工、关键节点及跨团队依赖。</p></div><div><small>03 / QUALITY</small><b>设计质量把控</b><p>检查页面结构、组件状态、图标细节、间距及日夜主题一致性，推动问题修正。</p></div><div><small>04 / DELIVERY</small><b>实车验证与闭环</b><p>上线后进行实车点检，记录问题、创建并跟进任务，协同开发完成优化与关单。</p></div></div><div class="delivery-statement"><span>MY RESPONSIBILITY</span><strong>让设计从方案共识开始，经过协同与验证，最终形成可交付的体验。</strong></div></div></section>
 </main><footer><div class="wrap"><a href="index.html">← 返回作品集</a><span style="float:right">作品集 / 项目二</span></div></footer>
 </body></html>
