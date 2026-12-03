@@ -101,6 +101,68 @@
  .device-phone-inner em{font-size:10px}
 }
 
+
+/* Hero composition: one confident product canvas, no device mockup pairing */
+.hero-art{height:450px;display:block;position:relative;padding-top:25px}
+.device-composition{width:100%;height:390px;display:block;position:relative}
+.device-desktop{position:relative;inset:auto;width:100%;height:370px;border:1px solid #d9d5de;border-radius:7px;box-shadow:0 24px 60px #25202f12,0 2px 8px #25202f06;background:#fff;overflow:hidden}
+.device-top{height:0;display:none}
+.device-body{height:100%;grid-template-columns:19% 1fr}
+.device-side{padding:26px 16px}
+.device-side b{font-size:13px;margin-bottom:32px}
+.device-side span{font-size:10px;padding:11px 9px;margin:5px 0}
+.device-side .side-foot{font-size:9px;margin-top:40px;padding-top:18px}
+.device-main{padding:27px 26px 20px}
+.device-heading{font-size:19px;letter-spacing:-.04em}
+.device-sub{font-size:11px;margin-top:7px}
+.device-avatar{width:29px;height:29px;font-size:11px}
+.device-stats{gap:10px;margin:22px 0 14px}
+.device-stats span{font-size:10px;padding:12px 13px;border-radius:5px}
+.device-stats b{font-size:21px;margin-top:6px}
+.device-project{grid-template-columns:1.2fr .8fr;gap:12px;min-height:195px}
+.device-feature{min-height:195px;padding:20px;border-radius:5px}
+.device-feature:before{width:210px;height:210px;right:-30px;top:-70px;border:1px solid #ffffff45;border-radius:50%;box-shadow:0 0 0 22px #ffffff0a,0 0 0 48px #ffffff08;background:none}
+.device-feature:after{width:132px;height:132px;right:25px;top:30px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#e8dfff,#a994d2 52%,#63517f);box-shadow:0 16px 35px #17132235;content:"";display:block}
+.feature-meta{font-size:8px}
+.feature-title{font-size:21px;max-width:220px;line-height:1.35}
+.feature-foot{font-size:9px}
+.device-activity{display:block;padding:17px 15px;border-radius:5px}
+.activity-title{font-size:11px;margin-bottom:12px}
+.activity-item{gap:8px;padding:12px 0}
+.activity-dot{width:6px;height:6px;margin-top:5px}
+.activity-item b{font-size:10px}
+.activity-item small{font-size:8px;margin-top:4px}
+.art-index{top:0;right:0}
+.art-label{bottom:0;left:0;font-size:9px}
+@media(max-width:850px){
+ .hero-art{height:auto;padding:20px 0 35px}
+ .device-composition{height:auto;padding-top:22px}
+ .device-desktop{height:340px}
+ .device-main{padding:20px 16px}
+ .device-side{padding:18px 10px}
+ .device-project{grid-template-columns:1fr .8fr;min-height:160px}
+ .device-feature{min-height:160px}
+ .feature-title{font-size:16px}
+ .device-activity{padding:12px 9px}
+}
+@media(max-width:520px){
+ .device-desktop{height:auto;min-height:360px}
+ .device-body{grid-template-columns:68px 1fr;min-height:360px}
+ .device-side{padding:14px 6px}
+ .device-side b{font-size:9px;margin-bottom:18px}
+ .device-side span{font-size:8px;padding:8px 4px}
+ .device-main{padding:15px 10px}
+ .device-heading{font-size:14px}
+ .device-stats{gap:5px;margin:14px 0 10px}
+ .device-stats span{font-size:8px;padding:8px 6px}
+ .device-stats b{font-size:16px}
+ .device-project{grid-template-columns:1fr;gap:8px}
+ .device-feature{min-height:130px;padding:13px}
+ .device-feature:after{width:84px;height:84px;right:12px;top:22px}
+ .feature-title{font-size:15px;max-width:150px}
+ .device-activity{display:none}
+}
+
 </style>
 </head>
 <body>
@@ -108,7 +170,7 @@
 <header class="topbar"><div class="topright"><span>智序 · AI 智能业务工作台</span><span>产品设计案例 / 03</span></div><a class="back" href="index.html">返回作品集首页 <span aria-hidden="true">↗</span></a></header>
 <section class="hero">
 <div class="hero-grid"><div><div class="eyebrow">智序 / AI 智能业务工作台 · 产品设计案例</div><h1>让业务与创作<br><em>自然协同。</em></h1><p class="hero-lead">智序是一套连接个人创作与企业协作的跨端智能业务工作台。以同一条业务流为核心，让灵感、需求、创作、审核与交付在手机和桌面之间持续流转。</p><div class="meta"><div><span>项目类型</span><b>AI 智能业务平台</b></div><div><span>设计范围</span><b>产品策略 / UX / UI</b></div><div><span>产品形态</span><b>桌面端 + 移动端</b></div><div><span>项目属性</span><b>概念产品设计</b></div></div></div>
-<div class="hero-art"><div class="art-index">CASE 03 / 2026</div><div class="device-composition"><div class="device-desktop"><div class="device-top"><i></i><i></i><i></i></div><div class="device-body"><div class="device-side"><b>ZHIXU</b><span>总览</span><span>我的项目</span><span>创作空间</span><span>品牌资产</span><span>团队审核</span><div class="side-foot">工作空间<br>个人与团队</div></div><div class="device-main"><div class="device-main-head"><div><div class="device-heading">早上好，今天继续向前。</div><div class="device-sub">项目动态与协作进度一览</div></div><div class="device-avatar">林</div></div><div class="device-stats"><span>进行中项目<b>08</b></span><span>待我审核<b>03</b></span><span>本月已交付<b>12</b></span></div><div class="device-project"><div class="device-feature"><div class="feature-meta">FEATURED PROJECT　/　2026</div><div class="feature-title">春季品牌企划<br>让灵感形成影响力</div><div class="feature-foot">品牌传播 · 视觉内容 · 多渠道发布</div></div><div class="device-activity"><div class="activity-title">最近协作动态</div><div class="activity-item"><i class="activity-dot"></i><div><b>视觉方案已更新</b><small>品牌春季企划 · 12 分钟前</small></div></div><div class="activity-item"><i class="activity-dot"></i><div><b>有一项内容待确认</b><small>新品发布 · 1 小时前</small></div></div><div class="activity-item"><i class="activity-dot"></i><div><b>新评论已加入</b><small>社交媒体模板 · 今天</small></div></div></div></div></div></div></div><div class="device-phone"><div class="device-phone-inner"><small>9:41　　•••</small><b>灵感随时记录，<br>协作持续发生。</b><span class="phone-hint">今天的工作动态</span><span>＋　记录灵感</span><span>↗　发起需求</span><span>✓　待我确认　03</span><em>进入工作台</em></div></div></div><div class="art-label">同一业务流　/　桌面深度创作　·　移动即时协作</div></div></div><div class="hero-foot"><span>ZHIXU / AI BUSINESS WORKSPACE</span><span>SCROLL TO EXPLORE ↓</span></div>
+<div class="hero-art"><div class="art-index">CASE 03 / 2026</div><div class="device-composition"><div class="device-desktop"><div class="device-top"><i></i><i></i><i></i></div><div class="device-body"><div class="device-side"><b>ZHIXU</b><span>总览</span><span>我的项目</span><span>创作空间</span><span>品牌资产</span><span>团队审核</span><div class="side-foot">工作空间<br>个人与团队</div></div><div class="device-main"><div class="device-main-head"><div><div class="device-heading">早上好，今天继续向前。</div><div class="device-sub">项目动态与协作进度一览</div></div><div class="device-avatar">林</div></div><div class="device-stats"><span>进行中项目<b>08</b></span><span>待我审核<b>03</b></span><span>本月已交付<b>12</b></span></div><div class="device-project"><div class="device-feature"><div class="feature-meta">FEATURED PROJECT　/　2026</div><div class="feature-title">春季品牌企划<br>让灵感形成影响力</div><div class="feature-foot">品牌传播 · 视觉内容 · 多渠道发布</div></div><div class="device-activity"><div class="activity-title">最近协作动态</div><div class="activity-item"><i class="activity-dot"></i><div><b>视觉方案已更新</b><small>品牌春季企划 · 12 分钟前</small></div></div><div class="activity-item"><i class="activity-dot"></i><div><b>有一项内容待确认</b><small>新品发布 · 1 小时前</small></div></div><div class="activity-item"><i class="activity-dot"></i><div><b>新评论已加入</b><small>社交媒体模板 · 今天</small></div></div></div></div></div></div></div></div><div class="art-label">一套业务体系　/　桌面端深度创作　·　移动端即时协作</div></div></div><div class="hero-foot"><span>ZHIXU / AI BUSINESS WORKSPACE</span><span>SCROLL TO EXPLORE ↓</span></div>
 </section>
 <section class="section" id="challenge"><div class="section-head"><div class="section-no">01 / 背景与机会</div><div><h2>工具越来越多，<br>业务却仍然断在工具之间。</h2><p class="section-intro">从需求提出到内容交付，团队需要在沟通、创作、资产管理和审批工具之间反复切换。信息散落在不同终端，任务上下文难以延续，创作与协作也因此被拆成彼此独立的环节。</p></div></div>
 <div class="insight-grid"><article class="insight"><div class="num">01</div><h3>上下文不断丢失</h3><p>需求在消息中提出，文件在桌面编辑，意见又回到聊天里。每次切换都需要重新解释背景。</p></article><article class="insight"><div class="num">02</div><h3>创作与协作脱节</h3><p>个人创作者关注效率与表达，团队关注规范、审核和交付，两类任务缺少连续的工作界面。</p></article><article class="insight"><div class="num">03</div><h3>资产与版本难追踪</h3><p>品牌素材、模板和内容版本分散管理，修改依据与审批状态难以形成可追溯链路。</p></article></div>
