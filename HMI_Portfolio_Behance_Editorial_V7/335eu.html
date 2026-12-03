@@ -658,7 +658,7 @@ header.hero.hero-combined .hero-bottom{z-index:3!important}
 
 </head>
 <body>
-<nav class="topbar"><a class="brand" href="#top">335EU / EXPERIENCE STUDY</a><div class="navlinks"><a href="#overview">项目</a><a href="#research">竞品</a><a href="#before">原始体验</a><a href="#strategy">设计策略</a><a href="#screens">最终界面</a><a href="#system">设计系统</a></div><span class="top-index">335EU / CASE STUDY</span></nav>
+<nav class="topbar"><a class="brand" href="https://hmi-ux-portfolio.vercel.app/" aria-label="返回作品集首页">335EU / EXPERIENCE STUDY</a><div class="navlinks"><a href="#overview">项目</a><a href="#research">竞品</a><a href="#before">原始体验</a><a href="#strategy">设计策略</a><a href="#screens">最终界面</a><a href="#system">设计系统</a></div><a class="top-index home-return" href="https://hmi-ux-portfolio.vercel.app/"><span aria-hidden="true">←</span> 返回作品集首页</a></nav>
 <header class="hero hero-combined" id="top">
 <div class="hero-media"><img alt="335EU 海外座舱体验优化后的首页主视觉" onerror="this.style.display='none'" src="/assets/335eu-v31-01.webp"/></div>
 <div class="hero-content">
@@ -841,6 +841,15 @@ header.hero.hero-combined .hero-bottom{z-index:3!important}
  header.hero.hero-combined,header.hero.hero-combined .hero-content{min-height:1000px!important}
  header.hero.hero-combined .hero-media img{min-height:1000px!important;object-position:62% center!important}
 }
+</style>
+
+
+<style id="335eu-home-return">
+.topbar .home-return{display:inline-flex;align-items:center;gap:9px;color:#c7b9ad;font-size:10px;letter-spacing:.08em;white-space:nowrap;transition:color .2s ease}
+.topbar .home-return:hover{color:#fff}
+.topbar .home-return span{font-size:15px;color:#b9825b}
+@media(max-width:900px){.topbar .home-return{font-size:9px}.topbar{gap:14px}}
+@media(max-width:600px){.topbar .home-return{font-size:0;gap:0}.topbar .home-return span{font-size:19px}.topbar .brand{font-size:9px}}
 </style>
 
 </body>
