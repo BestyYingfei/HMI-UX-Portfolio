@@ -223,6 +223,21 @@ footer{background:var(--bg)}
 #system .theme-night i{background:#60716b}
 @media(max-width:850px){.overview-visual{grid-template-columns:1fr;gap:28px}.overview-visual-side{gap:16px}#system .token-showcase-top{grid-template-columns:1fr}#system .token-showcase-bottom{grid-template-columns:1fr 1fr}#system .token-theme{grid-column:1/-1}}
 @media(max-width:480px){.overview-lead{gap:14px}.overview-orbit{width:100px;flex-basis:100px}.overview-visual-side{grid-template-columns:1fr}#system .token-showcase-bottom{grid-template-columns:1fr}#system .token-theme{grid-column:auto}}
+
+/* Subtle surface finish: restrained corner radius and soft elevation */
+.overview-icon{border-radius:8px;box-shadow:0 3px 12px rgba(32,37,35,.07)}
+#system .token-palette,#system .token-type,#system .token-metric,#system .token-theme{
+  border-radius:8px;
+  box-shadow:0 5px 18px rgba(0,0,0,.10);
+}
+.component{border-radius:8px;box-shadow:0 4px 14px rgba(32,37,35,.055);overflow:hidden}
+.delivery-line div{border-radius:8px;box-shadow:0 3px 12px rgba(32,37,35,.045)}
+.module-image{border-radius:4px;overflow:hidden}
+.hero-visual img{border-radius:4px}
+@media(max-width:850px){
+ #system .token-palette,#system .token-type,#system .token-metric,#system .token-theme{border-radius:7px}
+}
+
 </style>
 </head>
 <body>
