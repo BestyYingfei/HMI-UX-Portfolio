@@ -628,6 +628,34 @@ body{color:var(--type-primary);letter-spacing:.008em}
 
 </style>
 
+
+<style id="hero-final-visibility-fix">
+/* Final override: later legacy style blocks were re-darkening the hero overlay */
+header.hero.hero-combined{background:#0b0d14!important;min-height:780px!important}
+header.hero.hero-combined:before{
+  content:""!important;inset:0!important;z-index:1!important;
+  background:
+    linear-gradient(90deg,rgba(7,9,16,.48) 0%,rgba(7,9,16,.24) 42%,rgba(7,9,16,.06) 100%),
+    linear-gradient(0deg,rgba(7,9,16,.22) 0%,rgba(7,9,16,0) 52%)!important;
+}
+header.hero.hero-combined .hero-media{inset:0!important;z-index:0!important;opacity:1!important}
+header.hero.hero-combined .hero-media img{
+  display:block!important;width:100%!important;height:100%!important;min-height:780px!important;
+  object-fit:cover!important;object-position:center 52%!important;
+  opacity:1!important;filter:brightness(1.12) saturate(1.04) contrast(1.02)!important;
+}
+header.hero.hero-combined .hero-content{position:relative!important;z-index:2!important;min-height:780px!important}
+header.hero.hero-combined .hero-bottom{z-index:3!important}
+@media(max-width:900px){
+ header.hero.hero-combined,header.hero.hero-combined .hero-content{min-height:900px!important}
+ header.hero.hero-combined .hero-media img{min-height:900px!important;object-position:58% center!important}
+}
+@media(max-width:600px){
+ header.hero.hero-combined,header.hero.hero-combined .hero-content{min-height:980px!important}
+ header.hero.hero-combined .hero-media img{min-height:980px!important;object-position:60% center!important}
+}
+</style>
+
 </head>
 <body>
 <nav class="topbar"><a class="brand" href="#top">335EU / EXPERIENCE STUDY</a><div class="navlinks"><a href="#overview">项目</a><a href="#research">竞品</a><a href="#before">原始体验</a><a href="#strategy">设计策略</a><a href="#screens">最终界面</a><a href="#system">设计系统</a></div><span class="top-index">335EU / CASE STUDY</span></nav>
