@@ -1,2 +1,86 @@
-<!DOCTYPE html>
-<html lang="zh-CN"><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Flyme Auto · 多车型 HMI 设计体系</title><style>body{background:#0c0d10;color:#f4f3f1;font-family:-apple-system,"PingFang SC",sans-serif;margin:0;min-height:100vh;display:grid;place-items:center}main{padding:8vw;max-width:800px}a{color:#ff6424;text-decoration:none}h1{font-size:clamp(36px,6vw,72px)}p{color:#a4a5aa;line-height:2}</style><main><button aria-label="Switch to English" class="lang-switch" data-lang-switch="" type="button">EN</button><a data-i18n="t0" href="index.html">← 返回作品集首页</a><h1 data-i18n="t1">Flyme Auto · 多车型座舱设计体系</h1><p>设计体系与模块优化</p><p>该项目详情页正在整理中，后续将补充完整设计过程与作品展示。</p></main></html><style>.lang-switch{position:fixed;top:15px;right:22px;z-index:100;background:#171918e8;color:#f2f0ea;border:1px solid #77776b;border-radius:3px;padding:10px 15px;font:12px -apple-system,"PingFang SC",sans-serif;cursor:pointer;backdrop-filter:blur(12px)}.lang-switch:hover{background:#c6a76a;color:#101112}</style><script>(function(){const D={"t0": ["← 返回作品集首页", "← Back to Portfolio"], "t1": ["Flyme Auto · 多车型座舱设计体系", "Flyme Auto · Multi-Series HMI Design System"]};const key='feifei-portfolio-language';function setLang(lang){document.documentElement.lang=lang==='en'?'en':'zh-CN';document.querySelectorAll('[data-i18n]').forEach(el=>{const t=D[el.dataset.i18n];if(t){const nodes=Array.from(el.childNodes).filter(n=>n.nodeType===3&&n.textContent.trim());if(nodes.length===1)nodes[0].textContent=t[lang==='en'?1:0]}});document.querySelectorAll('[data-lang-switch]').forEach(b=>{b.textContent=lang==='en'?'中文':'EN';b.setAttribute('aria-label',lang==='en'?'切换到中文':'Switch to English')});}const lang=localStorage.getItem(key)==='en'?'en':'zh';setLang(lang);document.querySelectorAll('[data-lang-switch]').forEach(b=>b.addEventListener('click',()=>{const next=document.documentElement.lang==='en'?'zh':'en';localStorage.setItem(key,next);setLang(next)}));})();</script><style>:root{--bg:#090b14;--white:#f0e7df;--fg:#f0e7df;--gold:#c88753;--muted:#b8b5c0;--surface:#121520}body{background:#090b14;color:#f0e7df}.lang-switch{background:#121520;color:#f0e7df;border-color:#ffffff30}.lang-switch:hover{background:#c88753;color:#090b14}</style><style>body{background:radial-gradient(ellipse at 90% 10%,#68445455,transparent 45%),radial-gradient(ellipse at 90% 75%,#426aa733,transparent 50%),#090b14}main a{color:#dfb18f}h1{font-weight:400;color:#f0e7df}p{color:#b8b5c0}</style>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>红旗 E009｜智能座舱设计体系与界面应用</title>
+<style>
+:root{--bg:#f4f3ef;--paper:#fbfaf7;--ink:#202526;--muted:#777e7b;--line:#d8d8d1;--red:#9d2836;--cyan:#1dcad3;--dark:#202728}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Han Sans SC","思源黑体","Noto Sans CJK SC","PingFang SC",sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}
+.top{height:68px;position:sticky;top:0;z-index:20;background:#f4f3efeF;backdrop-filter:blur(16px);border-bottom:1px solid #20252618;display:flex;align-items:center}
+.nav{width:min(1440px,calc(100% - 96px));margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-size:13px;letter-spacing:.12em;font-weight:600}.brand i{display:inline-block;width:22px;height:2px;background:var(--red);margin:0 9px 4px}
+.navlinks{display:flex;gap:28px;font-size:11px;color:#666e6b;letter-spacing:.04em}.back{font-size:11px;color:var(--red)}
+.wrap{width:min(1440px,calc(100% - 96px));margin:auto}
+.hero{padding:84px 0 96px;position:relative}
+.kicker,.num{font-size:10px;letter-spacing:.2em;color:var(--red)}
+.hero-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:6%;align-items:end}
+h1{font-size:clamp(68px,9vw,132px);line-height:.88;letter-spacing:-.09em;font-weight:500;margin:36px 0 24px}
+h1 span{display:block;color:var(--cyan);font-weight:400;font-size:.55em;letter-spacing:-.055em;margin-top:18px}
+.hero h2{font-size:clamp(24px,3vw,40px);font-weight:450;letter-spacing:-.05em;margin:32px 0 16px}
+.lead{font-size:13px;line-height:1.9;color:var(--muted);max-width:34em}
+.hero-meta{display:flex;gap:26px;margin-top:38px;padding-top:18px;border-top:1px solid var(--line);font-size:10px;letter-spacing:.08em;color:#7b817d}
+.hero-visual{position:relative}.hero-visual img{width:100%;height:auto;display:block;object-fit:cover;border-radius:2px}
+.hero-visual:after{content:"HONGQI E009 / SMART COCKPIT";position:absolute;right:0;bottom:-25px;font-size:9px;letter-spacing:.16em;color:#8b908b}
+section{padding:118px 0}
+.section-head{display:grid;grid-template-columns:1fr .55fr;gap:8%;align-items:end;margin-bottom:62px}
+h2{font-size:clamp(38px,5vw,68px);line-height:1.12;letter-spacing:-.07em;font-weight:450;margin:22px 0 0}
+.section-note{font-size:12px;line-height:1.9;color:var(--muted);max-width:29em}
+.overview{background:var(--paper)}
+.overview-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.overview-item{padding:22px 24px 24px 0;min-height:120px;display:flex;flex-direction:column;justify-content:space-between}
+.overview-item+.overview-item{border-left:1px solid var(--line);padding-left:24px}
+.overview-item span{font-size:10px;letter-spacing:.16em;color:var(--red)}
+.overview-item strong{font-size:15px;font-weight:500}
+.dark{background:var(--dark);color:#f2f0ea}
+.dark .section-note{color:#aeb7b3}
+.token-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:8%;align-items:start}
+.token-intro{font-size:14px;line-height:2;color:#b9c1bd;max-width:34em}
+.token-color{height:170px;background:var(--cyan);margin:28px 0 18px}
+.token-caption{display:flex;justify-content:space-between;gap:20px;font-size:11px;color:#b8c0bc}
+.token-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:0 32px;border-top:1px solid #ffffff30}
+.token-row{padding:22px 0;border-bottom:1px solid #ffffff24;display:grid;grid-template-columns:34px 1fr;gap:14px}
+.token-row b{font-size:13px;font-weight:500}.token-row p{font-size:11px;line-height:1.7;color:#aeb7b3;margin:6px 0 0}
+.token-row i{width:24px;height:24px;border:1px solid #ffffff55;border-radius:50%;display:block}
+.component-intro{font-size:14px;line-height:1.9;color:#656d69;max-width:40em}
+.component-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:54px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.component{padding:26px 0 30px}.component+.component{border-left:1px solid var(--line);padding-left:22px}
+.component .sample{height:92px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line);margin-bottom:18px}
+.sample-button{background:var(--dark);color:#fff;padding:13px 24px;font-size:11px;letter-spacing:.04em}
+.sample-toggle{width:48px;height:26px;border-radius:20px;background:var(--cyan);position:relative}.sample-toggle:after{content:"";position:absolute;width:20px;height:20px;right:3px;top:3px;border-radius:50%;background:white}
+.sample-card{width:82%;height:54px;border:1px solid #c7cbc5;display:flex;align-items:center;padding:12px;gap:12px}
+.sample-card i{width:26px;height:26px;background:#d9e9e7;display:block}
+.sample-modal{width:82%;height:58px;border:1px solid #c7cbc5;padding:8px 12px;font-size:9px;display:flex;flex-direction:column;justify-content:space-between}
+.sample-modal b{font-size:10px}
+.component small{font-size:9px;letter-spacing:.14em;color:var(--red)}.component h3{font-size:17px;font-weight:500;margin:10px 0}.component p{font-size:11px;line-height:1.8;color:var(--muted);margin:0}
+.modules{background:var(--paper)}
+.module{padding:76px 0 92px;border-bottom:1px solid var(--line)}
+.module-head{display:grid;grid-template-columns:72px 1fr .7fr;gap:24px;align-items:end;margin-bottom:32px}
+.module-no{font-size:12px;letter-spacing:.18em;color:var(--red)}
+.module h3{font-size:clamp(30px,4vw,48px);font-weight:450;letter-spacing:-.06em;margin:0}
+.module-copy{font-size:12px;line-height:1.9;color:var(--muted);max-width:28em}
+.module-image{width:100%;min-height:300px;background:#e9e8e2;display:flex;align-items:center;justify-content:center;color:#989b94;font-size:11px;letter-spacing:.12em}
+.module-image img{width:100%;height:auto;display:block;object-fit:contain}
+.module-caption{display:flex;justify-content:space-between;margin-top:12px;color:#92958f;font-size:9px;letter-spacing:.14em}
+.delivery{background:#eae9e3}
+.delivery-line{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;border-top:1px solid #c9c9c1}
+.delivery-line div{padding-top:22px}.delivery-line b{font-size:14px;font-weight:500}.delivery-line p{font-size:11px;line-height:1.8;color:#737a76}
+footer{padding:34px 0 44px;background:var(--bg);font-size:10px;color:#888e89}
+@media(max-width:850px){.wrap,.nav{width:calc(100% - 40px)}.navlinks{display:none}.hero-grid,.token-layout,.section-head{grid-template-columns:1fr;gap:30px}.hero{padding:58px 0 78px}section{padding:78px 0}.overview-grid{grid-template-columns:1fr}.overview-item+.overview-item{border-left:0;border-top:1px solid var(--line);padding-left:0}.token-groups{grid-template-columns:1fr}.component-strip{grid-template-columns:repeat(2,1fr)}.component:nth-child(3){border-left:0;padding-left:0}.module-head{grid-template-columns:38px 1fr;gap:12px}.module-copy{grid-column:2}.module-image{min-height:180px}.delivery-line{grid-template-columns:1fr;gap:12px}}
+</style>
+</head>
+<body>
+<header class="top"><nav class="nav"><a class="brand" href="index.html">作品集 <i></i> 红旗 E009</a><div class="navlinks"><a href="#overview">项目概述</a><a href="#system">设计体系</a><a href="#components">组件应用</a><a href="#modules">核心界面</a><a href="#delivery">交付验证</a></div><a class="back" href="index.html">← 返回项目列表</a></nav></header>
+<main>
+<section class="hero"><div class="wrap hero-grid"><div><div class="kicker">项目二 / 智能座舱设计</div><h1>红旗<span>E009</span></h1><h2>设计体系与界面应用</h2><p class="lead">以统一的设计变量与组件规范，支撑核心座舱界面的一致性，并覆盖从设计对齐到交付跟进的完整过程。</p><div class="hero-meta"><span>设计规范</span><span>质量统筹</span><span>核心模块</span></div></div><figure class="hero-visual"><img src="%E7%BA%A2%E6%97%97%E5%A4%A9%E5%B7%A5E009%20HMI%E4%BD%9C%E5%93%81%E9%9B%86%E5%B0%81%E9%9D%A2%20(1).png" alt="红旗 E009 智能座舱界面封面"></figure></div></section>
+<section class="overview" id="overview"><div class="wrap"><div class="section-head"><div><div class="num">01 / 项目概述</div><h2>从规范建立，到界面落地</h2></div><p class="section-note">以设计规范统一界面表现，通过组件应用保持页面一致性，并在交付过程中持续跟进设计质量。</p></div><div class="overview-grid"><div class="overview-item"><span>负责</span><strong>设计规范与质量统筹</strong></div><div class="overview-item"><span>覆盖</span><strong>首页 / 车辆控制 / 空调 / 座椅</strong></div><div class="overview-item"><span>协作</span><strong>设计对齐与交付跟进</strong></div></div></div></section>
+<section class="dark" id="system"><div class="wrap"><div class="section-head"><div><div class="num">02 / 设计体系</div><h2>一套变量，建立统一秩序</h2></div><p class="section-note">将品牌色、语义色、字体、间距与交互状态纳入统一规则，作为组件与页面的共同基础。</p></div><div class="token-layout"><div><p class="token-intro">品牌色与功能语义色分层管理；日夜主题通过语义映射保持一致的识别逻辑。已整理的变量沿用原始规范，未确认项不自行补值。</p><div class="token-color"></div><div class="token-caption"><span>品牌色 / 主色变量</span><strong>#1DCAD3</strong></div></div><div class="token-groups"><div class="token-row"><i></i><div><b>色彩变量</b><p>品牌色、辅助色、语义色与日夜主题映射</p></div></div><div class="token-row"><i></i><div><b>字体规范</b><p>字体家族、字号层级、字重与行高</p></div></div><div class="token-row"><i></i><div><b>布局变量</b><p>间距梯度、内边距与栅格规则</p></div></div><div class="token-row"><i></i><div><b>形态变量</b><p>圆角、阴影、描边与图标粗细</p></div></div><div class="token-row"><i></i><div><b>交互状态</b><p>默认、选中、按压与禁用状态</p></div></div><div class="token-row"><i></i><div><b>主题适配</b><p>白天与黑夜模式下的语义一致性</p></div></div></div></div></div></section>
+<section id="components"><div class="wrap"><div class="section-head"><div><div class="num">03 / 组件应用</div><h2>规范进入真实组件</h2></div><p class="section-note">从组件状态、信息容器到操作反馈，保持视觉规则与交互反馈的一致。</p></div><p class="component-intro">组件展示用于说明设计规范如何被复用；下列为结构示意，最终以对应量产设计稿与组件库原稿为准。</p><div class="component-strip"><article class="component"><div class="sample"><span class="sample-button">确认</span></div><small>COMPONENT / 01</small><h3>按钮</h3><p>明确操作层级与主要行为。</p></article><article class="component"><div class="sample"><span class="sample-toggle"></span></div><small>COMPONENT / 02</small><h3>开关</h3><p>区分启用状态与当前反馈。</p></article><article class="component"><div class="sample"><span class="sample-card"><i></i>功能入口</span></div><small>COMPONENT / 03</small><h3>信息卡片</h3><p>组织状态信息与功能入口。</p></article><article class="component"><div class="sample"><span class="sample-modal"><b>模式选择</b><span>选项 · 状态 · 确认</span></span></div><small>COMPONENT / 04</small><h3>弹窗</h3><p>承载次级操作与即时反馈。</p></article></div></div></section>
+<section class="modules" id="modules"><div class="wrap"><div class="section-head"><div><div class="num">04 / 核心界面</div><h2>设计语言，进入真实场景</h2></div><p class="section-note">以实际页面验证信息层级、功能组织与日夜主题的一致性。界面原稿将作为本章节的主要视觉内容。</p></div>
+<article class="module"><div class="module-head"><span class="module-no">01</span><h3>首页</h3><p class="module-copy">以整车场景建立视觉焦点，梳理顶部状态、内容卡片与底部快捷操作的阅读顺序。</p></div><div class="module-image">首页白天 / 黑夜设计稿待接入</div><div class="module-caption"><span>HOME INTERFACE</span><span>白天主题 / 黑夜主题</span></div></article>
+<article class="module"><div class="module-head"><span class="module-no">02</span><h3>车辆控制</h3><p class="module-copy">围绕车辆功能与状态信息建立清晰分组，优先呈现高频控制与状态识别。</p></div><div class="module-image">车辆控制设计稿待接入</div><div class="module-caption"><span>VEHICLE CONTROL</span><span>功能分组 / 状态识别</span></div></article>
+<article class="module"><div class="module-head"><span class="module-no">03</span><h3>空调</h3><p class="module-copy">围绕温度、风量与风向建立明确的调节层级，让核心控制集中呈现。</p></div><div class="module-image">空调白天 / 黑夜设计稿待接入</div><div class="module-caption"><span>CLIMATE CONTROL</span><span>温度控制 / 风量风向</span></div></article>
+<article class="module"><div class="module-head"><span class="module-no">04</span><h3>座椅舒适</h3><p class="module-copy">主页面承载座椅状态与快捷调节，按摩模式通过弹窗展开，避免主界面过载。</p></div><div class="module-image">座椅主页面与按摩模式设计稿待接入</div><div class="module-caption"><span>SEAT COMFORT</span><span>座椅状态 / 模式选择</span></div></article>
+</div></section>
+<section class="delivery" id="delivery"><div class="wrap"><div class="section-head"><div><div class="num">05 / 交付验证</div><h2>从设计对齐，到质量闭环</h2></div><p class="section-note">围绕方案对齐、问题跟进与交付验证，推动设计规范在实际项目中保持一致。</p></div><div class="delivery-line"><div><b>设计对齐</b><p>统一规范理解，澄清界面与组件细节。</p></div><div><b>质量统筹</b><p>跟进模块一致性，记录并推动问题优化。</p></div><div><b>交付跟进</b><p>协同开发推进设计落地与问题闭环。</p></div></div></div></section>
+</main><footer><div class="wrap"><a href="index.html">← 返回作品集</a><span style="float:right">PORTFOLIO / PROJECT 02</span></div></footer>
+</body></html>
