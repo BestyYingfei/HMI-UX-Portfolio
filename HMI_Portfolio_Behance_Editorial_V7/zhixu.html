@@ -1151,6 +1151,53 @@ body{background:linear-gradient(180deg,#f1efff 0%,#faf9ff 22%,#f7f6fc 100%);colo
 @media(max-width:900px){.approval-layout,.knowledge-layout{grid-template-columns:1fr}.approval-aside,.knowledge-aside{display:grid;grid-template-columns:repeat(2,1fr)}.analytics-grid{grid-template-columns:1fr 1fr}.analytics-kpis{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.full-product-page{padding:12px}.zhixu-page-head{align-items:flex-start;gap:10px}.zhixu-page-head h3{font-size:18px}.zhixu-page-head button{white-space:nowrap;padding:8px}.task-summary{grid-template-columns:repeat(2,1fr)}.page-toolbar{align-items:flex-start;flex-direction:column}.page-tabs{gap:12px;flex-wrap:wrap}.filter-pills{flex-wrap:wrap}.task-table{overflow-x:auto}.task-row{min-width:680px}.page-foot{gap:8px}.approval-preview{grid-template-columns:1fr}.approval-meta{gap:12px;flex-wrap:wrap}.approval-aside,.knowledge-aside{grid-template-columns:1fr}.knowledge-feature{padding:16px}.knowledge-orbit{width:75px;height:75px}.knowledge-categories{grid-template-columns:repeat(2,1fr)}.analytics-filter{justify-content:flex-start;flex-wrap:wrap}.analytics-kpis{grid-template-columns:repeat(2,1fr)}.analytics-grid{grid-template-columns:1fr}.workload-row{grid-template-columns:90px 1fr 28px}}
 
+
+/* ZHIXU palette refinement — graphite navy, porcelain, muted lavender, champagne amber */
+:root{--zx-ink:#171b25;--zx-navy:#20283a;--zx-surface:#f4f5f7;--zx-paper:#ffffff;--zx-line:#e6e8ed;--zx-muted:#858b98;--zx-lilac:#a9a0c8;--zx-lilac-soft:#f0eef6;--zx-amber:#d6a47b;--zx-amber-soft:#f8efe7;--zx-peach:#e7b9a5}
+.zhixu-dashboard{background:#f3f4f6;color:var(--zx-ink)}
+.zhixu-dashboard-main{background:#f7f7f8}
+.zhixu-sidebar{background:#f0f1f3!important;border-color:#e3e5e9!important}
+.zhixu-brand i,.zhixu-team-avatar{background:var(--zx-navy)!important}
+.zhixu-nav.active,.zhixu-nav.project-space-active{background:var(--zx-navy)!important;box-shadow:0 3px 9px rgba(25,31,45,.13)!important}
+.zhixu-project-sub>span.sub-active{background:#e8e5ef!important;color:#625c79!important}
+.zhixu-page-head button,.primary-action{background:var(--zx-navy)!important;border-color:var(--zx-navy)!important}
+.zhixu-online{color:#72917f!important}
+.zhixu-progress i,.workload-row>div i{background:linear-gradient(90deg,#d7a77e,#e7c2a8)!important}
+.zhixu-project-info footer b,.status-purple,.page-tabs b.selected,.page-tabs i{color:#77718f!important}
+.zhixu-project-art.art-lav{background:linear-gradient(125deg,#252d40 0%,#41495a 58%,#b49b8b 100%)!important}
+.zhixu-project-art.art-pink{background:linear-gradient(125deg,#34394a 0%,#7c7485 58%,#d4aa96 100%)!important}
+.zhixu-tool.timer{background:linear-gradient(140deg,#eeedf4,#e8e6ee)!important}
+.zhixu-tool.notes{background:linear-gradient(140deg,#f5eee9,#f0e5df)!important}
+.zhixu-tool strong i{background:var(--zx-navy)!important}
+.zhixu-days i.event,.task-summary .tag-lilac{background:#eeedf3!important;color:#766f8c!important}
+.task-summary .tag-amber,.tag-amber{background:var(--zx-amber-soft)!important;color:#b27f59!important}
+.task-summary .tag-green{color:#668a76!important}
+.task-check.checked{background:#8c879d!important;border-color:#8c879d!important}
+.state-progress,.knowledge-list em,.knowledge-tip span,.knowledge-section-head span,.aside-card>span{color:#817a98!important}
+.person-chip i,.workload-row>span i{background:#eeedf3!important;color:#746e86!important}
+.person-chip .person-pink,.workload-row>span .person-pink{background:#f7ece8!important;color:#b98d7d!important}
+.person-chip .person-blue,.workload-row>span .person-blue{background:#edf0f4!important;color:#74869e!important}
+.person-chip .person-green,.workload-row>span .person-green{background:#edf2ee!important;color:#71917c!important}
+.approval-timeline>i{background:#a49bb9!important;box-shadow:0 0 0 4px #f0eef4!important}
+.approval-timeline>i.waiting{background:#d2a078!important;box-shadow:0 0 0 4px #f8efe7!important}
+.preview-art{background:linear-gradient(130deg,#e8eaf0,#f3e7df)!important;color:#424957!important}
+.knowledge-feature{background:linear-gradient(110deg,#e9ebf0,#f3e8e1)!important}
+.knowledge-feature h4{color:#303746!important}
+.knowledge-orbit{color:#77758c!important;border-color:rgba(115,117,140,.32)!important}
+.knowledge-orbit:before,.knowledge-orbit:after{border-color:rgba(115,117,140,.22)!important}
+.knowledge-orbit b{background:#f0edf2!important}
+.knowledge-tip{background:linear-gradient(145deg,#eeedf3,#f5ebe5)!important}
+.knowledge-tip i,.analytics-panel-head>i{color:#8d879f!important}
+.file-icon{background:#f7eee9!important;color:#b98b73!important}
+.file-icon.doc{background:#edf0f4!important;color:#78889e!important}
+.file-icon.slide{background:#eeedf3!important;color:#827b99!important}
+.sparkline{color:#b7a5a0!important}.pink-spark{color:#d7b5a6!important}
+.chart-bars i{background:#e5d7cd!important}.chart-bars b{background:#a39aae!important}
+.donut{background:conic-gradient(#a29aae 0 29%,#d9d5df 29% 72%,#e7c2a6 72% 93%,#e8d7cf 93% 100%)!important}
+.donut-legend i{background:#a29aae!important}.donut-legend p:nth-child(2) i{background:#d9d5df!important}.donut-legend p:nth-child(3) i{background:#e7c2a6!important}.donut-legend p:nth-child(4) i{background:#e8d7cf!important}
+.insight-panel p{background:#f5f3f5!important}
+@media(max-width:600px){.zhixu-dashboard-main{background:#f7f7f8}}
+
 </style>
 </head>
 <body>
