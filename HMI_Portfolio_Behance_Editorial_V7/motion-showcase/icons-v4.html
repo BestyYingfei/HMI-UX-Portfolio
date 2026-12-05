@@ -26,9 +26,9 @@ p{color:#a9adb4;line-height:1.8;margin:0}
 <main>
 <small>04 / 动态设计</small>
 <h1>六组图标微动效</h1>
-<p>统一纯白描边、相同尺寸与线宽，以慢速路径运动和柔和 Q 弹反馈呈现。</p>
+<p>统一纯白描边、相同尺寸与线宽，以自然起落、轻微回弹和连续循环呈现。</p>
 <div class="grid" id="grid"></div>
-<div class="bar"><span class="meta">自动循环 · 约 700 ms · 柔和弹性回弹</span></div>
+<div class="bar"><span class="meta">自动循环 · 自然缓动 · 轻柔回弹</span></div>
 </main>
 <script>
 const items=[
@@ -41,54 +41,57 @@ const items=[
 ];
 const grid=document.querySelector('#grid');
 grid.innerHTML=items.map(([name,svg],i)=>`<button class="tile" aria-label="播放${name}动效" data-i="${i}"><svg viewBox="0 0 64 64">${svg}</svg><span>${name}</span></button>`).join('');
-const tiles=[...grid.children], spring='cubic-bezier(.34,1.42,.64,1)', smooth='cubic-bezier(.48,.04,.52,.96)';
-function animate(el,keyframes,duration=850,delay=0,easing=spring){
- if(!el)return;
- el.getAnimations().forEach(a=>a.cancel());
+const tiles=[...grid.children],ease='cubic-bezier(.22,.61,.36,1)',spring='cubic-bezier(.25,.78,.35,1.12)';
+function animate(el,frames,duration=900,delay=0,easing=spring){
+ if(!el)return;el.getAnimations().forEach(a=>a.cancel());
  el.style.transformBox='fill-box';el.style.transformOrigin='center';
- el.animate(keyframes,{duration,delay,easing,fill:'both'});
+ el.animate(frames,{duration,delay,easing,fill:'both'});
 }
-function draw(el,duration=850,delay=0){
- if(!el)return;
- const length=el.getTotalLength();
- el.style.strokeDasharray=length;
- el.style.strokeDashoffset=length;
- el.animate([{strokeDashoffset:length},{strokeDashoffset:0}],{duration,delay,easing:smooth,fill:'forwards'});
+function draw(el,duration=900,delay=0){
+ if(!el)return;el.getAnimations().forEach(a=>a.cancel());
+ const length=el.getTotalLength();el.style.strokeDasharray=length;el.style.strokeDashoffset=length;
+ el.animate([{strokeDashoffset:length},{strokeDashoffset:0}],{duration,delay,easing:ease,fill:'forwards'});
 }
 function play(i){
- const tile=tiles[i];tile.querySelectorAll('svg *').forEach(el=>el.getAnimations().forEach(a=>a.cancel()));
- if(i===0){
-  animate(tile.querySelector('.heart'),[{transform:'scale(.88)'},{transform:'scale(1.12)',offset:.48},{transform:'scale(.96)',offset:.76},{transform:'scale(1)'}],700);
- }
+ const tile=tiles[i];
+ tile.querySelectorAll('svg *').forEach(el=>{
+  el.getAnimations().forEach(a=>a.cancel());el.style.transform='none';
+  el.style.strokeDasharray='';el.style.strokeDashoffset='';
+ });
+ if(i===0)animate(tile.querySelector('.heart'),[
+  {transform:'scale(.96)'},{transform:'scale(1.075)',offset:.42},
+  {transform:'scale(.985)',offset:.76},{transform:'scale(1)'}],880);
  if(i===1){
-  animate(tile.querySelector('.bookmark'),[{transform:'translateY(3px) scaleY(.94)'},{transform:'translateY(-2px) scaleY(1.04)',offset:.68},{transform:'none'}],700);
-  draw(tile.querySelector('.bookmark'),700);
+  const el=tile.querySelector('.bookmark');draw(el,850);
+  animate(el,[{transform:'translateY(2px)'},{transform:'translateY(-2px)',offset:.62},{transform:'translateY(0)'}],850);
  }
  if(i===2){
-  draw(tile.querySelector('.download'),650);
-  animate(tile.querySelector('.tray'),[{transform:'translateY(2px) scaleY(.92)'},{transform:'translateY(-2px) scaleY(1.04)',offset:.68},{transform:'none'}],700);
+  const arrow=tile.querySelector('.download'),tray=tile.querySelector('.tray');
+  draw(arrow,760,60);
+  animate(arrow,[{transform:'translateY(-2px)'},{transform:'translateY(2px)',offset:.62},{transform:'translateY(0)'}],760,60,ease);
+  animate(tray,[{transform:'scaleY(.97)'},{transform:'scaleY(1.035)',offset:.72},{transform:'scaleY(1)'}],820,180);
  }
  if(i===3){
-  draw(tile.querySelector('.mic'),700);
-  draw(tile.querySelector('.voice-path'),700,70);
-  animate(tile.querySelectorAll('.wave')[0],[{transform:'scaleY(.35)'},{transform:'scaleY(1.25)',offset:.55},{transform:'scaleY(.8)',offset:.82},{transform:'scaleY(1)'}],700);
-  animate(tile.querySelectorAll('.wave')[1],[{transform:'scaleY(.35)'},{transform:'scaleY(1.25)',offset:.55},{transform:'scaleY(.8)',offset:.82},{transform:'scaleY(1)'}],920);
+  draw(tile.querySelector('.mic'),760);draw(tile.querySelector('.voice-path'),800,90);
+  tile.querySelectorAll('.wave').forEach((el,n)=>animate(el,[
+   {transform:'scaleY(.72)'},{transform:'scaleY(1.12)',offset:.42},
+   {transform:'scaleY(.82)',offset:.72},{transform:'scaleY(1)'}],760,n*130,ease));
  }
  if(i===4){
-  animate(tile.querySelector('.bell'),[{transform:'rotate(0)'},{transform:'rotate(-9deg)',offset:.28},{transform:'rotate(7deg)',offset:.56},{transform:'rotate(-3deg)',offset:.8},{transform:'rotate(0)'}],780);
-  draw(tile.querySelector('.bell'),700);
-  draw(tile.querySelector('.bell-base'),550,180);
+  const bell=tile.querySelector('.bell');draw(bell,760);draw(tile.querySelector('.bell-base'),600,170);
+  animate(bell,[{transform:'rotate(0)'},{transform:'rotate(-5deg)',offset:.28},
+   {transform:'rotate(4deg)',offset:.52},{transform:'rotate(-2deg)',offset:.76},
+   {transform:'rotate(0)'}],900);
  }
  if(i===5){
-  draw(tile.querySelector('.check-circle'),700);
-  animate(tile.querySelector('.check'),[{transform:'scale(.86)'},{transform:'scale(1.1)',offset:.65},{transform:'scale(.97)',offset:.84},{transform:'scale(1)'}],700,160);
-  draw(tile.querySelector('.check'),550,190);
+  draw(tile.querySelector('.check-circle'),850);draw(tile.querySelector('.check'),570,230);
+  animate(tile.querySelector('.check'),[{transform:'scale(.94)'},{transform:'scale(1.045)',offset:.68},{transform:'scale(1)'}],700,210);
  }
 }
 tiles.forEach((tile,i)=>tile.addEventListener('click',()=>play(i)));
 let timer=null,index=0;
 function stop(){if(timer){clearInterval(timer);timer=null;}}
-function start(){stop();index=0;play(index++%6);timer=setInterval(()=>play(index++%6),2000);}
+function start(){stop();index=0;play(index++);timer=setInterval(()=>play(index++%tiles.length),2500);}
 window.addEventListener('message',event=>{
  if(event.data?.type==='motion-activate')start();
  if(event.data?.type==='motion-deactivate')stop();
