@@ -28,7 +28,7 @@ p{color:#a9adb4;line-height:1.8;margin:0}
 <h1>六组图标微动效</h1>
 <p>统一纯白描边、相同尺寸与线宽，以慢速路径运动和柔和 Q 弹反馈呈现。</p>
 <div class="grid" id="grid"></div>
-<div class="bar"><span class="meta">自动循环 · 约 850 ms · 慢速路径动画 · 柔和弹性回弹</span></div>
+<div class="bar"><span class="meta">自动循环 · 约 700 ms · 柔和弹性回弹</span></div>
 </main>
 <script>
 const items=[
@@ -58,10 +58,10 @@ function draw(el,duration=850,delay=0){
 function play(i){
  const tile=tiles[i];tile.querySelectorAll('svg *').forEach(el=>el.getAnimations().forEach(a=>a.cancel()));
  if(i===0){
-  animate(tile.querySelector('.heart'),[{transform:'scale(.88)'},{transform:'scale(1.12)',offset:.48},{transform:'scale(.96)',offset:.76},{transform:'scale(1)'}],980);
+  animate(tile.querySelector('.heart'),[{transform:'scale(.88)'},{transform:'scale(1.12)',offset:.48},{transform:'scale(.96)',offset:.76},{transform:'scale(1)'}],700);
  }
  if(i===1){
-  animate(tile.querySelector('.bookmark'),[{transform:'translateY(3px) scaleY(.94)'},{transform:'translateY(-2px) scaleY(1.04)',offset:.68},{transform:'none'}],920);
+  animate(tile.querySelector('.bookmark'),[{transform:'translateY(3px) scaleY(.94)'},{transform:'translateY(-2px) scaleY(1.04)',offset:.68},{transform:'none'}],700);
   draw(tile.querySelector('.bookmark'),900);
  }
  if(i===2){
@@ -75,20 +75,20 @@ function play(i){
   animate(tile.querySelectorAll('.wave')[1],[{transform:'scaleY(.35)'},{transform:'scaleY(1.25)',offset:.55},{transform:'scaleY(.8)',offset:.82},{transform:'scaleY(1)'}],920);
  }
  if(i===4){
-  animate(tile.querySelector('.bell'),[{transform:'rotate(0)'},{transform:'rotate(-9deg)',offset:.28},{transform:'rotate(7deg)',offset:.56},{transform:'rotate(-3deg)',offset:.8},{transform:'rotate(0)'}],1050);
+  animate(tile.querySelector('.bell'),[{transform:'rotate(0)'},{transform:'rotate(-9deg)',offset:.28},{transform:'rotate(7deg)',offset:.56},{transform:'rotate(-3deg)',offset:.8},{transform:'rotate(0)'}],780);
   draw(tile.querySelector('.bell'),900);
   draw(tile.querySelector('.bell-base'),650,280);
  }
  if(i===5){
   draw(tile.querySelector('.check-circle'),900);
-  animate(tile.querySelector('.check'),[{transform:'scale(.86)'},{transform:'scale(1.1)',offset:.65},{transform:'scale(.97)',offset:.84},{transform:'scale(1)'}],900,220);
+  animate(tile.querySelector('.check'),[{transform:'scale(.86)'},{transform:'scale(1.1)',offset:.65},{transform:'scale(.97)',offset:.84},{transform:'scale(1)'}],700,160);
   draw(tile.querySelector('.check'),680,260);
  }
 }
 tiles.forEach((tile,i)=>tile.addEventListener('click',()=>play(i)));
 let timer=null,index=0;
 function stop(){if(timer){clearInterval(timer);timer=null;}}
-function start(){stop();index=0;play(index++%6);timer=setInterval(()=>play(index++%6),2600);}
+function start(){stop();index=0;play(index++%6);timer=setInterval(()=>play(index++%6),2000);}
 window.addEventListener('message',event=>{
  if(event.data?.type==='motion-activate')start();
  if(event.data?.type==='motion-deactivate')stop();
