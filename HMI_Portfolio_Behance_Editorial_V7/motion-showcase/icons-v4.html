@@ -62,27 +62,27 @@ function play(i){
  }
  if(i===1){
   animate(tile.querySelector('.bookmark'),[{transform:'translateY(3px) scaleY(.94)'},{transform:'translateY(-2px) scaleY(1.04)',offset:.68},{transform:'none'}],700);
-  draw(tile.querySelector('.bookmark'),900);
+  draw(tile.querySelector('.bookmark'),700);
  }
  if(i===2){
   draw(tile.querySelector('.download'),650);
   animate(tile.querySelector('.tray'),[{transform:'translateY(2px) scaleY(.92)'},{transform:'translateY(-2px) scaleY(1.04)',offset:.68},{transform:'none'}],700);
  }
  if(i===3){
-  draw(tile.querySelector('.mic'),820);
-  draw(tile.querySelector('.voice-path'),900,100);
-  animate(tile.querySelectorAll('.wave')[0],[{transform:'scaleY(.35)'},{transform:'scaleY(1.25)',offset:.55},{transform:'scaleY(.8)',offset:.82},{transform:'scaleY(1)'}],920);
+  draw(tile.querySelector('.mic'),700);
+  draw(tile.querySelector('.voice-path'),700,70);
+  animate(tile.querySelectorAll('.wave')[0],[{transform:'scaleY(.35)'},{transform:'scaleY(1.25)',offset:.55},{transform:'scaleY(.8)',offset:.82},{transform:'scaleY(1)'}],700);
   animate(tile.querySelectorAll('.wave')[1],[{transform:'scaleY(.35)'},{transform:'scaleY(1.25)',offset:.55},{transform:'scaleY(.8)',offset:.82},{transform:'scaleY(1)'}],920);
  }
  if(i===4){
   animate(tile.querySelector('.bell'),[{transform:'rotate(0)'},{transform:'rotate(-9deg)',offset:.28},{transform:'rotate(7deg)',offset:.56},{transform:'rotate(-3deg)',offset:.8},{transform:'rotate(0)'}],780);
-  draw(tile.querySelector('.bell'),900);
-  draw(tile.querySelector('.bell-base'),650,280);
+  draw(tile.querySelector('.bell'),700);
+  draw(tile.querySelector('.bell-base'),550,180);
  }
  if(i===5){
-  draw(tile.querySelector('.check-circle'),900);
+  draw(tile.querySelector('.check-circle'),700);
   animate(tile.querySelector('.check'),[{transform:'scale(.86)'},{transform:'scale(1.1)',offset:.65},{transform:'scale(.97)',offset:.84},{transform:'scale(1)'}],700,160);
-  draw(tile.querySelector('.check'),680,260);
+  draw(tile.querySelector('.check'),550,190);
  }
 }
 tiles.forEach((tile,i)=>tile.addEventListener('click',()=>play(i)));
