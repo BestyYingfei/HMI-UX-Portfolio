@@ -298,12 +298,11 @@
 <h2>设计之外，更多可能。</h2>
 <p>从平面视觉到三维空间与动态表达，持续探索设计的边界。</p>
 <div class="creative-track" tabindex="0">
-<article class="creative-item"><button type="button" class="creative-image" data-work="0" aria-label="三维视觉"><span class="creative-placeholder">三维视觉探索</span></button><div class="creative-label">01 / 三维视觉</div></article>
 <article class="creative-item"><button type="button" class="creative-image" data-work="1" aria-label="角色与插画"><span class="creative-placeholder">角色与插画</span></button><div class="creative-label">02 / 角色与插画</div></article>
 <article class="creative-item"><button type="button" class="creative-image" data-work="2" aria-label="品牌视觉"><span class="creative-placeholder">品牌视觉</span></button><div class="creative-label">03 / 品牌视觉</div></article>
 <article class="creative-item"><button type="button" class="creative-image" data-work="3" aria-label="动态设计"><video class="creative-motion-cover" src="https://drive.google.com/uc?export=download&amp;id=1Kl19FWQdmVFK6zpZC2cxpPl6-k8pUPqx" aria-label="335EU 原始车辆充电动效封面" autoplay muted loop playsinline preload="auto"></video><span class="motion-entry-play">▶</span></button><div class="creative-label">04 / 动态设计</div></article>
 </div>
-<div class="creative-footer"><span>SELECTED CREATIVE WORKS</span><div class="creative-arrows"><button type="button" data-gallery="-1" aria-label="上一张">←</button><button type="button" data-gallery="1" aria-label="下一张">→</button></div></div>
+<div class="creative-footer"><span>SELECTED CREATIVE WORKS</span></div>
 </section>
 <dialog class="motion-dialog" id="motion-collection">
 <button type="button" class="collection-close" aria-label="关闭">×</button>
@@ -445,9 +444,8 @@
 .creative-gallery>.creative-kicker{font-size:13px;letter-spacing:.18em;color:#c69879}
 .creative-gallery>h2{font-size:clamp(30px,3.2vw,48px);font-weight:400;letter-spacing:-.035em;margin:16px 0 12px}
 .creative-gallery>p{font-size:17px;color:#b8b5c0;line-height:1.8;margin:0 0 32px}
-.creative-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;min-width:0;overscroll-behavior-x:contain}
-.creative-track::-webkit-scrollbar{display:none}
-.creative-item{flex:0 0 calc((100% - 40px)/3);min-width:0;scroll-snap-align:start}
+.creative-track{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;min-width:0}
+.creative-item{min-width:0}
 .creative-image{position:relative;display:grid;place-items:center;width:100%;aspect-ratio:4/3;border:1px solid #ffffff12;border-radius:12px;overflow:hidden;background:linear-gradient(145deg,#202635,#0e131e);color:#aaa5b2;font:inherit;cursor:default;padding:0}
 .creative-item:nth-child(2) .creative-image{background:radial-gradient(circle at 47% 44%,#424457,#16192b 62%,#0c101b)}
 .creative-item:nth-child(3) .creative-image{background:linear-gradient(160deg,#292f41,#111421 58%,#252131)}
@@ -456,9 +454,6 @@
 .creative-placeholder{font-size:13px;letter-spacing:.14em;opacity:.65}
 .creative-label{font-size:14px;color:#ddd7d2;margin-top:14px;letter-spacing:.06em}
 .creative-footer{display:flex;justify-content:space-between;align-items:center;margin-top:24px;color:#a6a3ae;font-size:11px;letter-spacing:.15em}
-.creative-arrows{display:flex;gap:10px}
-.creative-arrows button{width:38px;height:38px;border:1px solid #ffffff30;border-radius:50%;background:transparent;color:#f5f1ed;font-size:19px;cursor:pointer;transition:background .2s,border-color .2s}
-.creative-arrows button:hover{background:#ffffff1e;border-color:#ffffff80}
 #motion-collection{width:min(1280px,96vw);max-width:96vw;height:92vh;max-height:92vh;overflow:hidden;background:#0c1018;color:#f5f1ed;border:1px solid #ffffff23;border-radius:18px;padding:16px}
 #motion-collection::backdrop{background:#030610e0;backdrop-filter:blur(6px)}
 #motion-collection #other-work{margin:0;padding:0;border:0}
@@ -466,13 +461,11 @@
 #motion-collection[open]{display:flex;flex-direction:column}
 .motion-frame{display:block;flex:1;min-height:0;width:100%;height:calc(92vh - 34px);border:0;border-radius:12px;background:#0c1018}
 .motion-entry-play{position:absolute;right:16px;bottom:16px;display:grid;place-items:center;width:44px;height:44px;background:#090b14c9;color:white;border:1px solid #ffffff4d;border-radius:50%;font-size:15px}
-@media(max-width:760px){.creative-gallery{margin-top:38px;padding-top:24px}.creative-gallery>p{font-size:15px}.creative-item{flex-basis:75%}.creative-track{gap:12px}#motion-collection{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;padding:8px;border:0;border-radius:0}.motion-frame{height:calc(100dvh - 16px)}.collection-close{top:12px;right:12px}}
+@media(max-width:760px){.creative-gallery{margin-top:38px;padding-top:24px}.creative-gallery>p{font-size:15px}.creative-item{width:100%}.creative-track{grid-template-columns:1fr;gap:16px}#motion-collection{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;padding:8px;border:0;border-radius:0}.motion-frame{height:calc(100dvh - 16px)}.collection-close{top:12px;right:12px}}
 </style>
 <script id="creative-gallery-restore-script">
 (()=>{const gallery=document.querySelector('.creative-gallery');if(!gallery)return;
 const track=gallery.querySelector('.creative-track');const cards=[...gallery.querySelectorAll('.creative-item')];
-const step=direction=>track.scrollBy({left:direction*(cards[0]?.getBoundingClientRect().width+20||320),behavior:'smooth'});
-gallery.querySelectorAll('[data-gallery]').forEach(btn=>btn.addEventListener('click',()=>step(Number(btn.dataset.gallery))));
 const collection=document.getElementById('motion-collection');
 const openMotion=()=>{if(!collection)return;try{if(typeof collection.showModal==='function'&&!collection.open)collection.showModal();else collection.setAttribute('open','');}catch(error){collection.setAttribute('open','');}};
 gallery.addEventListener('click',event=>{const trigger=event.target.closest('[data-work="3"]');if(trigger){event.preventDefault();openMotion();}});
