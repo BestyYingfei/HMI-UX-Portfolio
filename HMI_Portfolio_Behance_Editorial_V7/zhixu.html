@@ -1596,4 +1596,114 @@ body{background:linear-gradient(180deg,#f1efff 0%,#faf9ff 22%,#f7f6fc 100%);colo
 <section class="closing"><div class="kicker">设计连续性</div><h2>好的工具不只是让事情更快，<br>也让每一步自然衔接。</h2><p>智序以一条完整业务流连接灵感、创作与协作，让不同角色在合适的终端完成自己的任务，并始终共享同一份进展。</p></section>
 <footer class="wrap footer"><span>ZHIXU · AI BUSINESS WORKSPACE</span><a href="index.html">返回作品集首页 ↑</a><span>产品设计案例</span></footer>
 
-<script>(()=>{const $=id=>document.getElementById('zd-'+id);let state='草稿',title='',desc='';const log=t=>{const li=document.createElement('li');li.textContent=t;$('log').append(li)};function render(note){const pending=state==='待审批'||state==='已转交';const editable=state==='草稿'||state==='退回修改';$('mobile-state').textContent=state;$('mobile-note').textContent=note;$('task').textContent=pending?title:state==='已通过'?'已办结':'暂无待办';$('task-desc').textContent=pending?desc:note;$('ai').textContent=pending?'申请摘要：'+title+'。'+desc+'。附件状态：'+($('file').value==='ok'?'已上传':'未添加')+'。请人工核对。':'等待申请或处理结果。';['return','transfer','pass'].forEach(k=>$(k).disabled=!pending);['title','desc','file','submit','draft'].forEach(k=>$(k).disabled=!editable);$('retry').hidden=!editable||$('file').value!=='fail'}$('file').onchange=()=>{$('retry').hidden=$('file').value!=='fail'};$('retry').onclick=()=>{$('file').value='ok';$('retry').hidden=true;$('error').textContent=''};$('draft').onclick=()=>{state='草稿';log('草稿已保存（本次演示）');render('草稿已保存，可继续编辑')};$('submit').onclick=()=>{title=$('title').value.trim();desc=$('desc').value.trim();if(!title||!desc||$('file').value==='fail'){$('error').textContent=!title||!desc?'请填写申请标题和说明':'附件上传失败，请重试或移除附件';return}$('error').textContent='';state='待审批';log('申请已提交，桌面端收到待办');render('等待审批人处理')};function decide(next){const comment=$('comment').value.trim();if(next!=='已通过'&&!comment){$('review-error').textContent='请填写处理理由';return}$('review-error').textContent='';state=next;log(next+(comment?'：'+comment:''));$('comment').value='';render(next==='退回修改'?'请修改申请后重新提交：'+comment:next==='已转交'?'已模拟转交给另一位审批人':'审批完成，结果已同步')}$('return').onclick=()=>decide('退回修改');$('transfer').onclick=()=>decide('已转交');$('pass').onclick=()=>decide('已通过');$('reset').onclick=()=>{state='草稿';$('title').value='春季品牌传播申请';$('desc').value='春季新品主视觉及渠道物料制作';$('file').value='ok';$('comment').value='';$('error').textContent='';$('review-error').textContent='';$('log').replaceChildren();log('草稿已建立');render('填写信息后提交')};render('填写信息后提交')})();</script></body></html>
+<script>(()=>{const $=id=>document.getElementById('zd-'+id);let state='草稿',title='',desc='';const log=t=>{const li=document.createElement('li');li.textContent=t;$('log').append(li)};function render(note){const pending=state==='待审批'||state==='已转交';const editable=state==='草稿'||state==='退回修改';$('mobile-state').textContent=state;$('mobile-note').textContent=note;$('task').textContent=pending?title:state==='已通过'?'已办结':'暂无待办';$('task-desc').textContent=pending?desc:note;$('ai').textContent=pending?'申请摘要：'+title+'。'+desc+'。附件状态：'+($('file').value==='ok'?'已上传':'未添加')+'。请人工核对。':'等待申请或处理结果。';['return','transfer','pass'].forEach(k=>$(k).disabled=!pending);['title','desc','file','submit','draft'].forEach(k=>$(k).disabled=!editable);$('retry').hidden=!editable||$('file').value!=='fail'}$('file').onchange=()=>{$('retry').hidden=$('file').value!=='fail'};$('retry').onclick=()=>{$('file').value='ok';$('retry').hidden=true;$('error').textContent=''};$('draft').onclick=()=>{state='草稿';log('草稿已保存（本次演示）');render('草稿已保存，可继续编辑')};$('submit').onclick=()=>{title=$('title').value.trim();desc=$('desc').value.trim();if(!title||!desc||$('file').value==='fail'){$('error').textContent=!title||!desc?'请填写申请标题和说明':'附件上传失败，请重试或移除附件';return}$('error').textContent='';state='待审批';log('申请已提交，桌面端收到待办');render('等待审批人处理')};function decide(next){const comment=$('comment').value.trim();if(next!=='已通过'&&!comment){$('review-error').textContent='请填写处理理由';return}$('review-error').textContent='';state=next;log(next+(comment?'：'+comment:''));$('comment').value='';render(next==='退回修改'?'请修改申请后重新提交：'+comment:next==='已转交'?'已模拟转交给另一位审批人':'审批完成，结果已同步')}$('return').onclick=()=>decide('退回修改');$('transfer').onclick=()=>decide('已转交');$('pass').onclick=()=>decide('已通过');$('reset').onclick=()=>{state='草稿';$('title').value='春季品牌传播申请';$('desc').value='春季新品主视觉及渠道物料制作';$('file').value='ok';$('comment').value='';$('error').textContent='';$('review-error').textContent='';$('log').replaceChildren();log('草稿已建立');render('填写信息后提交')};render('填写信息后提交')})();</script>
+<style id="zx-flow-v2-style">
+.zxf-panel{margin-top:14px;padding:14px;border:1px solid #e7eaf0;border-radius:14px;background:#fff}
+.zxf-panel h4{margin:0 0 10px;font-size:13px;color:#304057}
+.zxf-muted{font-size:10px;line-height:1.7;color:#8994a3}
+.zxf-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.zxf-btn{border:1px solid #e4e8ee;background:#fff;color:#526078;border-radius:9px;padding:8px 11px;font-size:10px;cursor:pointer}
+.zxf-btn.primary{background:#26364f;color:#fff;border-color:#26364f}
+.zxf-btn.warm{background:#fff7f1;color:#a56d49;border-color:#ead5c4}
+.zxf-btn:disabled{opacity:.45;cursor:not-allowed}
+.zxf-input,.zxf-textarea{width:100%;border:1px solid #e4e8ee;border-radius:9px;padding:10px;font:inherit;font-size:11px;color:#344057;background:#fff;box-sizing:border-box;margin:5px 0 9px}
+.zxf-textarea{min-height:64px;resize:vertical}
+.zxf-list{display:grid;gap:7px;margin-top:9px}
+.zxf-item{padding:9px 10px;border-radius:10px;background:#f7f8fa;font-size:10px;color:#56647a}
+.zxf-item b{color:#344057}
+.zxf-tag{display:inline-block;border-radius:20px;padding:3px 7px;background:#f5eee8;color:#9f6c4a;font-size:9px}
+.zxf-file{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 9px;border:1px solid #edf0f4;border-radius:9px;margin-top:6px;font-size:10px;color:#58667a}
+.zxf-timeline{border-left:1px solid #e5e9ef;margin:10px 0 0 5px;padding-left:14px;display:grid;gap:10px}
+.zxf-timeline div{position:relative;font-size:10px;color:#66748a;line-height:1.6}
+.zxf-timeline div:before{content:"";position:absolute;left:-18px;top:4px;width:7px;height:7px;border-radius:50%;background:#d4a27e}
+.zxf-version{display:grid;grid-template-columns:1fr auto;gap:8px;padding:9px 0;border-bottom:1px solid #edf0f4;font-size:10px}
+.zxtoc .zxf-panel{box-shadow:0 5px 18px #26364f08}
+</style>
+<script id="zx-flow-v2">
+(()=> {
+const KEY='zhixu-business-flow-v2';
+const read=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return {}}};
+let db=read(),activeId=db.activeId||null,selectedFileUrls=[];
+const save=()=>{db.activeId=activeId;try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){notify('本地存储空间不足，请减少附件大小')}};
+const now=()=>new Date().toLocaleString('zh-CN',{month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'});
+const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const notify=m=>{let t=document.getElementById('zxtoc-toast');if(t){t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2200)}else{let x=document.getElementById('zx8-toast');if(x){x.textContent=m;x.classList.add('show');setTimeout(()=>x.classList.remove('show'),2200)}}};
+const rec=()=>activeId&&db.requests&&db.requests[activeId];
+const statusTag=s=>'<span class="zxf-tag">'+esc(s)+'</span>';
+function ensure(){
+ const mobileCreate=document.querySelector('[data-page="create"] .zxtoc-result-copy');
+ if(mobileCreate&&!document.getElementById('zxf-mobile-edit')){
+  mobileCreate.insertAdjacentHTML('beforeend',`
+  <div class="zxf-panel" id="zxf-mobile-edit"><h4>项目版本与交付资料</h4><div class="zxf-muted">保存创作后可建立新版本、补充附件，并提交企业端审批。</div>
+  <label class="zxf-muted">本次修改说明</label><textarea class="zxf-textarea" id="zxf-change-note" placeholder="说明本次版本修改了什么"></textarea>
+  <div class="zxf-row"><button class="zxf-btn" id="zxf-new-version">保存为新版本</button><button class="zxf-btn warm" id="zxf-retry" disabled>重新提交审批</button></div>
+  <label class="zxf-muted" style="display:block;margin-top:10px">添加附件（图片、PDF、文档等）</label><input id="zxf-mobile-files" type="file" multiple style="font-size:10px;max-width:100%">
+  <div id="zxf-mobile-files-list" class="zxf-list"></div><div id="zxf-version-list" class="zxf-list"></div></div>`);
+ }
+ const projects=document.querySelector('[data-page="projects"]');
+ if(projects&&!document.getElementById('zxf-project-record')){
+  projects.insertAdjacentHTML('beforeend',`<div class="zxf-panel" id="zxf-project-record"><div class="zxf-row"><h4 style="margin:0">当前业务申请</h4><span id="zxf-mobile-status" class="zxf-tag">尚未提交</span></div><p class="zxf-muted" id="zxf-mobile-project-desc">提交创作方案后，这里会显示版本、审批和交付进度。</p><div id="zxf-mobile-history" class="zxf-timeline"></div><h4 style="margin-top:14px">协作评论</h4><div id="zxf-mobile-comments" class="zxf-list"></div><div class="zxf-row" style="margin-top:8px"><input id="zxf-mobile-comment-input" class="zxf-input" style="flex:1;margin:0" placeholder="写下评论或反馈"><button class="zxf-btn primary" id="zxf-mobile-comment">发送</button></div><div id="zxf-mobile-delivery" class="zxf-muted" style="margin-top:10px"></div></div>`);
+ }
+ const approval=document.getElementById('zx8-approval-detail');
+ if(approval&&!document.getElementById('zxf-desktop-panel')){
+  approval.insertAdjacentHTML('beforeend',`<div class="zxf-panel" id="zxf-desktop-panel"><div class="zxf-row"><h4 style="margin:0">版本与交付管理</h4><span id="zxf-desktop-status" class="zxf-tag">等待申请</span></div><p class="zxf-muted" id="zxf-desktop-desc">手机端提交的业务内容、版本与附件将在此汇总。</p><h4 style="margin-top:12px">版本记录</h4><div id="zxf-desktop-versions" class="zxf-list"></div><h4 style="margin-top:12px">申请附件</h4><div id="zxf-desktop-files" class="zxf-list"></div><h4 style="margin-top:12px">协作评论</h4><div id="zxf-desktop-comments" class="zxf-list"></div><div class="zxf-row" style="margin-top:8px"><input id="zxf-desktop-comment-input" class="zxf-input" style="flex:1;margin:0" placeholder="回复申请人或补充评审意见"><button class="zxf-btn primary" id="zxf-desktop-comment">发送</button></div><div class="zxf-row" style="margin-top:12px"><button class="zxf-btn warm" id="zxf-deliver" disabled>确认最终交付</button><span class="zxf-muted" id="zxf-delivery-state">审批通过后可完成交付</span></div></div>`);
+ }
+}
+function addHistory(r,msg){r.history=r.history||[];r.history.unshift({at:now(),msg});}
+function render(){
+ ensure();const r=rec();
+ const mstat=document.getElementById('zxf-mobile-status'),dstat=document.getElementById('zxf-desktop-status');
+ if(!r){if(mstat)mstat.textContent='尚未提交';if(dstat)dstat.textContent='等待申请';return}
+ if(mstat)mstat.textContent=r.status;if(dstat)dstat.textContent=r.status;
+ const md=document.getElementById('zxf-mobile-project-desc'),dd=document.getElementById('zxf-desktop-desc');
+ if(md)md.textContent=r.title+' · 当前版本 V'+r.version+' · '+r.status;
+ if(dd)dd.textContent=r.title+'｜版本 V'+r.version+'｜'+r.description;
+ const hist=r.history||[],vers=r.versions||[],files=r.attachments||[],comments=r.comments||[];
+ const mh=document.getElementById('zxf-mobile-history');if(mh)mh.innerHTML=hist.map(x=>'<div><b>'+esc(x.msg)+'</b><br><small>'+esc(x.at)+'</small></div>').join('')||'<div>暂无业务记录</div>';
+ const vh=document.getElementById('zxf-version-list');if(vh)vh.innerHTML=vers.map((v,i)=>'<div class="zxf-version"><span><b>V'+v.no+'</b> · '+esc(v.note||'初始版本')+'<br><small>'+esc(v.at)+'</small></span><span>'+ (i===0?'当前版本':'历史版本')+'</span></div>').join('');
+ const dv=document.getElementById('zxf-desktop-versions');if(dv)dv.innerHTML=vers.map(v=>'<div class="zxf-item"><b>V'+v.no+'</b> · '+esc(v.note||'初始版本')+'<br><small>'+esc(v.at)+'</small></div>').join('')||'<div class="zxf-muted">暂无版本</div>';
+ const fl=document.getElementById('zxf-mobile-files-list');if(fl)fl.innerHTML=files.map(x=>'<div class="zxf-file"><span>📎 '+esc(x.name)+' · '+esc(x.size)+'</span><span>'+esc(x.version)+'</span></div>').join('');
+ const dfl=document.getElementById('zxf-desktop-files');if(dfl)dfl.innerHTML=files.map(x=>'<div class="zxf-file"><span>📎 '+esc(x.name)+' · '+esc(x.size)+'</span><span>'+esc(x.version)+'</span></div>').join('')||'<div class="zxf-muted">未添加附件</div>';
+ const renderComments=id=>{const el=document.getElementById(id);if(el)el.innerHTML=comments.map(c=>'<div class="zxf-item"><b>'+esc(c.author)+'</b> · '+esc(c.text)+'<br><small>'+esc(c.at)+'</small></div>').join('')||'<div class="zxf-muted">暂无评论</div>'};
+ renderComments('zxf-mobile-comments');renderComments('zxf-desktop-comments');
+ const retry=document.getElementById('zxf-retry');if(retry)retry.disabled=!(r.status==='退回修改'||r.status==='待修改');
+ const deliver=document.getElementById('zxf-deliver');if(deliver)deliver.disabled=r.status!=='已通过'||r.delivered;
+ const ds=document.getElementById('zxf-delivery-state');if(ds)ds.textContent=r.delivered?'已交付 · '+(r.deliveredAt||''):'审批通过后可完成交付';
+ const dl=document.getElementById('zxf-mobile-delivery');if(dl)dl.textContent=r.delivered?'✓ 最终交付已完成：V'+r.version+' · '+r.title:'';
+}
+function makeRequest(){
+ const prompt=document.getElementById('zxtoc-prompt');const desc=(prompt&&prompt.value.trim())||'AI 辅助生成的创作方案，等待团队评审。';
+ const id='ZX-'+Date.now();const title='春季品牌传播创作方案';
+ const r={id,title,description:desc,status:'待审批',version:1,versions:[{no:1,note:'AI 初始创作版本',at:now()}],attachments:[],comments:[],history:[],delivered:false};
+ addHistory(r,'To C 已提交 V1.0，等待企业端审批');db.requests=db.requests||{};db.requests[id]=r;activeId=id;save();render();
+ const list=document.getElementById('zx8-approval-list');
+ if(list){const row=document.createElement('div');row.className='zx8-row';row.dataset.bridgeId=id;row.innerHTML='<span class="zx8-thumb orange">✦</span><div class="zx8-rowmain"><b></b><small>申请人：林设计师 · 刚刚 · To C 手机端</small></div><span class="zx8-pill warm">待审批</span><button class="zx8-btn" data-action="select-approval" data-title="">查看</button>';row.querySelector('b').textContent=title;row.querySelector('[data-action]').dataset.title=title;list.prepend(row)}
+ notify('申请已提交，企业端已收到');
+}
+function addComment(author,text){const r=rec();if(!r||!text.trim())return;r.comments=r.comments||[];r.comments.unshift({author,text:text.trim(),at:now()});addHistory(r,author+' 添加了评论');save();render();notify('评论已同步到两端')}
+function updateStatus(status,comment){const r=rec();if(!r)return;r.status=status;addHistory(r,status+(comment?'：'+comment:''));if(comment)addComment(status==='已通过'?'审批人':'审批人',comment);save();render();document.dispatchEvent(new CustomEvent('zhixu:request-reviewed',{detail:{requestId:r.id,status,comment}}));}
+function saveVersion(){const r=rec();if(!r){notify('请先保存并提交一份创作方案');return}const note=document.getElementById('zxf-change-note').value.trim();if(!note){notify('请填写本次版本修改说明');return}r.version++;r.versions.unshift({no:r.version,note,at:now()});r.status='待修改';r.delivered=false;addHistory(r,'发起人创建 V'+r.version+'：'+note);save();render();notify('已保存为 V'+r.version)}
+function upload(files){const r=rec();if(!r){notify('请先提交申请，再添加版本附件');return}Array.from(files||[]).forEach(f=>{if(f.size>10*1024*1024){notify(f.name+' 超过 10MB，未添加');return}r.attachments.unshift({name:f.name,size:(f.size/1024).toFixed(0)+' KB',type:f.type||'文件',version:'V'+r.version,at:now()})});addHistory(r,'发起人添加了 '+files.length+' 个附件');save();render();notify('附件已添加到当前版本')}
+function deliver(){const r=rec();if(!r||r.status!=='已通过')return;r.status='已交付';r.delivered=true;r.deliveredAt=now();addHistory(r,'企业端确认最终交付 V'+r.version);save();render();notify('最终交付已完成，手机端已同步')}
+document.addEventListener('click',e=>{
+ const t=e.target;
+ if(t.closest('#zxf-new-version')){saveVersion();return}
+ if(t.closest('#zxf-retry')){const r=rec();if(!r)return;r.status='待审批';addHistory(r,'发起人重新提交 V'+r.version+'，进入审批队列');save();render();const list=document.getElementById('zx8-approval-list');if(list){const row=document.createElement('div');row.className='zx8-row';row.dataset.bridgeId=r.id;row.innerHTML='<span class="zx8-thumb orange">↻</span><div class="zx8-rowmain"><b></b><small>重新提交 · 林设计师 · 刚刚</small></div><span class="zx8-pill warm">待审批</span><button class="zx8-btn" data-action="select-approval" data-title="">查看</button>';row.querySelector('b').textContent=r.title+' · V'+r.version;row.querySelector('[data-action]').dataset.title=r.title;list.prepend(row)}notify('已重新提交审批');return}
+ if(t.closest('#zxf-mobile-comment')){const x=document.getElementById('zxf-mobile-comment-input');addComment('林设计师',x.value);x.value='';return}
+ if(t.closest('#zxf-desktop-comment')){const x=document.getElementById('zxf-desktop-comment-input');addComment('审批人',x.value);x.value='';return}
+ if(t.closest('#zxf-deliver')){deliver();return}
+},true);
+document.addEventListener('change',e=>{if(e.target.id==='zxf-mobile-files')upload(e.target.files)},true);
+document.addEventListener('click',e=>{
+ const b=e.target.closest('#zxtoc-layout [data-action="submit-enterprise"]');if(b){e.preventDefault();e.stopImmediatePropagation();makeRequest()}
+},true);
+document.addEventListener('click',e=>{
+ const b=e.target.closest('#zx8-approval-detail [data-action="approval-pass"],#zx8-approval-detail [data-action="approval-reject"]');if(!b)return;
+ e.preventDefault();e.stopImmediatePropagation();const comment=document.getElementById('zx8-approval-comment')?.value.trim()||'';
+ if(b.dataset.action==='approval-reject'&&!comment){notify('退回前请填写审批意见');return}
+ updateStatus(b.dataset.action==='approval-pass'?'已通过':'退回修改',comment||'审批通过');
+},true);
+window.addEventListener('storage',e=>{if(e.key===KEY){db=read();activeId=db.activeId||activeId;render()}});
+ensure();render();
+})();
+</script></body></html>
