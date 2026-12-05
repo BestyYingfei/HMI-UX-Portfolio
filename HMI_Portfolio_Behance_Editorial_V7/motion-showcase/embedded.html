@@ -61,6 +61,7 @@ function startCharge(){
  if(!chargeVideo)return;
  chargeVideo.muted=true;chargeVideo.loop=true;chargeVideo.playsInline=true;
  const p=chargeVideo.play();if(p?.catch)p.catch(()=>{});
+ chargeVideo.onended=()=>{chargeVideo.currentTime=0;chargeVideo.play().catch(()=>{});};
 }
 function selectTab(name,resetCycle=true){
  activeName=name;cycleIndex=cycle.indexOf(name);
@@ -73,7 +74,7 @@ function selectTab(name,resetCycle=true){
 function autoNext(){const next=cycle[(cycle.indexOf(activeName)+1)%cycle.length];selectTab(next);}
 tabs.forEach(b=>b.addEventListener('click',()=>selectTab(b.dataset.tab)));
 chargeVideo?.addEventListener('error',()=>{
- chargePanel.innerHTML='<iframe src="https://drive.google.com/file/d/1Kl19FWQdmVFK6zpZC2cxpPl6-k8pUPqx/preview?autoplay=1" title="335EU 原始车辆充电动效" allow="autoplay; fullscreen" allowfullscreen></iframe>';
+ chargePanel.innerHTML='<iframe src="https://drive.google.com/file/d/1Kl19FWQdmVFK6zpZC2cxpPl6-k8pUPqx/preview?autoplay=1&amp;loop=1" title="335EU 原始车辆充电动效" allow="autoplay; fullscreen" allowfullscreen></iframe>';
 });
 document.addEventListener('visibilitychange',()=>{
  if(document.hidden){clearTimeout(advanceTimer);if(chargeVideo)chargeVideo.pause();['music','icons'].forEach(n=>childMessage(n,'deactivate'));}
