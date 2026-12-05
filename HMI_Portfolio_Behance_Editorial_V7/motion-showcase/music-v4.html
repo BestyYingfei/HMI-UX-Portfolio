@@ -234,7 +234,10 @@ function runDemo(){
  wait(27500,()=>{label.textContent='交互演示完成 · 自动循环';label.classList.add('show');cursor.classList.remove('visible');});
  wait(30000,()=>runDemo());
 }
-runDemo();
+window.addEventListener('message',event=>{
+ if(event.data?.type==='motion-activate')runDemo();
+ if(event.data?.type==='motion-deactivate'){clearDemo();clearInterval(lyricInterval);}
+});
 </script>
 <style>
 /* Full-screen lyric mode: stronger hierarchy, cleaner contrast, animated line progression */
