@@ -42,7 +42,7 @@ h1{font-size:17px}
     <button data-tab="icons">03 图标动效</button>
   </nav>
   <section class="stage">
-    <div class="panel active" id="charge"><iframe id="chargeFrame" src="https://drive.google.com/file/d/1Kl19FWQdmVFK6zpZC2cxpPl6-k8pUPqx/preview?autoplay=1&amp;loop=1" title="335EU 车辆充电动效" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
+    <div class="panel active" id="charge"><video id="chargeVideo" src="https://drive.google.com/uc?export=download&amp;id=1Kl19FWQdmVFK6zpZC2cxpPl6-k8pUPqx" autoplay muted loop playsinline preload="auto" disablepictureinpicture aria-label="335EU 车辆充电动效"></video></div>
     <div class="panel" id="music"><iframe src="music-v4.html" title="双屏音乐交互动效"></iframe></div>
     <div class="panel" id="icons"><iframe src="icons-v4.html" title="六组图标微动效"></iframe></div>
   </section>
@@ -50,34 +50,33 @@ h1{font-size:17px}
 <script>
 const tabs=[...document.querySelectorAll('[data-tab]')];
 const panels=[...document.querySelectorAll('.panel')];
-const chargePanel=document.querySelector('#charge');
-let activeName='charge',advanceTimer=null,cycle=['charge','music','icons'],cycleIndex=0;
-let chargeFrame=document.querySelector("#chargeFrame");
+const chargeVideo=document.querySelector('#chargeVideo');
+let activeName='charge';
 function childMessage(name,action){
  const frame=document.querySelector('#'+name+' iframe');
  if(frame?.contentWindow)frame.contentWindow.postMessage({type:'motion-'+action},'*');
 }
-function startCharge(){
- if(!chargeFrame)return;
- const base="https://drive.google.com/file/d/1Kl19FWQdmVFK6zpZC2cxpPl6-k8pUPqx/preview?autoplay=1&loop=1";
- if(!chargeFrame.src || chargeFrame.src==="about:blank") chargeFrame.src=base;
-}
-function selectTab(name,resetCycle=true){
- activeName=name;cycleIndex=cycle.indexOf(name);
+['music','icons'].forEach(name=>{
+ const frame=document.querySelector('#'+name+' iframe');
+ frame?.addEventListener('load',()=>{if(activeName===name)childMessage(name,'activate');});
+});
+function selectTab(name){
+ activeName=name;
  tabs.forEach(b=>b.classList.toggle('active',b.dataset.tab===name));
  panels.forEach(p=>p.classList.toggle('active',p.id===name));
+ if(name==='charge')chargeVideo?.play().catch(()=>{});
+ else chargeVideo?.pause();
  ['music','icons'].forEach(n=>childMessage(n,n===name?'activate':'deactivate'));
- if(name==='charge')startCharge();else if(chargeFrame)chargeFrame.src='about:blank';
- if(resetCycle){clearTimeout(advanceTimer);if(!document.hidden){const dwell={charge:24000,music:30000,icons:18000};advanceTimer=setTimeout(autoNext,dwell[name]||24000);}}
 }
-function autoNext(){const next=cycle[(cycle.indexOf(activeName)+1)%cycle.length];selectTab(next);}
 tabs.forEach(b=>b.addEventListener('click',()=>selectTab(b.dataset.tab)));
-
 document.addEventListener('visibilitychange',()=>{
- if(document.hidden){clearTimeout(advanceTimer);if(chargeFrame)chargeFrame.src='about:blank';['music','icons'].forEach(n=>childMessage(n,'deactivate'));}
- else{selectTab(activeName);}
+ if(document.hidden){
+   chargeVideo?.pause();
+   ['music','icons'].forEach(n=>childMessage(n,'deactivate'));
+ }else if(activeName==='charge')chargeVideo?.play().catch(()=>{});
+ else childMessage(activeName,'activate');
 });
-window.addEventListener('load',()=>{selectTab('charge');});
+window.addEventListener('load',()=>selectTab('charge'));
 </script>
 </body>
 </html>
