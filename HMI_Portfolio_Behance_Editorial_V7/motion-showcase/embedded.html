@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>动态设计｜交互动效</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#0c1018;color:#f4f2ef;font-family:Inter,-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif}
+.shell{height:100%;display:flex;flex-direction:column;min-height:0}
+.head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 26px 16px;border-bottom:1px solid #ffffff18}
+.kicker{font-size:10px;letter-spacing:.2em;color:#b9967d}
+h1{font-size:20px;font-weight:500;margin:7px 0 0}
+.close-note{font-size:11px;color:#9295a0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;padding:14px 24px;border-bottom:1px solid #ffffff18}
+.tabs button{border:1px solid #ffffff26;border-radius:30px;padding:10px 18px;background:transparent;color:#c5c5cc;font-size:13px;cursor:pointer;transition:.22s}
+.tabs button.active{background:#f2eee9;color:#11141b;border-color:#f2eee9}
+.stage{position:relative;flex:1;min-height:0;background:#10141c}
+.panel{display:none;position:absolute;inset:0}
+.panel.active{display:block}
+.panel video,.panel iframe{display:block;width:100%;height:100%;border:0}
+.panel video{object-fit:contain;background:#080a10}
+.panel iframe{background:#101216}
+@media(max-width:640px){
+.head{padding:15px 16px 12px}
+h1{font-size:17px}
+.tabs{padding:11px 12px;gap:6px}
+.tabs button{font-size:12px;padding:9px 12px}
+.close-note{display:none}
+}
+</style>
+</head>
+<body>
+<main class="shell">
+  <header class="head">
+    <div><div class="kicker">04 / MOTION DESIGN</div><h1>动态设计</h1></div>
+    <div class="close-note">车辆充电 · 音乐交互 · 六组图标反馈</div>
+  </header>
+  <nav class="tabs" aria-label="动效分类">
+    <button class="active" data-tab="charge">01 车辆充电</button>
+    <button data-tab="music">02 音乐交互</button>
+    <button data-tab="icons">03 图标动效</button>
+  </nav>
+  <section class="stage">
+    <div class="panel active" id="charge"><video src="assets/charging-335eu.mp4" autoplay muted loop playsinline controls preload="metadata"></video></div>
+    <div class="panel" id="music"><iframe src="music-v4.html" title="双屏音乐交互动效"></iframe></div>
+    <div class="panel" id="icons"><iframe src="icons-v4.html" title="六组图标微动效"></iframe></div>
+  </section>
+</main>
+<script>
+const tabs=[...document.querySelectorAll('[data-tab]')];
+const panels=[...document.querySelectorAll('.panel')];
+const chargeVideo=document.querySelector('#charge video');
+function selectTab(name){
+  tabs.forEach(b=>b.classList.toggle('active',b.dataset.tab===name));
+  panels.forEach(p=>p.classList.toggle('active',p.id===name));
+  if(name==='charge') chargeVideo.play().catch(()=>{});
+  else chargeVideo.pause();
+}
+tabs.forEach(b=>b.addEventListener('click',()=>selectTab(b.dataset.tab)));
+document.addEventListener('visibilitychange',()=>{if(document.hidden)chargeVideo.pause()});
+</script>
+</body>
+</html>
