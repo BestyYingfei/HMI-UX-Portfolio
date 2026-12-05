@@ -1621,7 +1621,7 @@ body{background:linear-gradient(180deg,#f1efff 0%,#faf9ff 22%,#f7f6fc 100%);colo
 </style>
 <script id="zx-flow-v2">
 (()=> {
-const KEY='zhixu-business-flow-v2';
+const KEY='zhixu-business-flow-v2';const fileLinks={};
 const read=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return {}}};
 let db=read(),activeId=db.activeId||null,selectedFileUrls=[];
 const save=()=>{db.activeId=activeId;try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){notify('本地存储空间不足，请减少附件大小')}};
@@ -1642,7 +1642,7 @@ function ensure(){
  }
  const projects=document.querySelector('[data-page="projects"]');
  if(projects&&!document.getElementById('zxf-project-record')){
-  projects.insertAdjacentHTML('beforeend',`<div class="zxf-panel" id="zxf-project-record"><div class="zxf-row"><h4 style="margin:0">当前业务申请</h4><span id="zxf-mobile-status" class="zxf-tag">尚未提交</span></div><p class="zxf-muted" id="zxf-mobile-project-desc">提交创作方案后，这里会显示版本、审批和交付进度。</p><div id="zxf-mobile-history" class="zxf-timeline"></div><h4 style="margin-top:14px">协作评论</h4><div id="zxf-mobile-comments" class="zxf-list"></div><div class="zxf-row" style="margin-top:8px"><input id="zxf-mobile-comment-input" class="zxf-input" style="flex:1;margin:0" placeholder="写下评论或反馈"><button class="zxf-btn primary" id="zxf-mobile-comment">发送</button></div><div id="zxf-mobile-delivery" class="zxf-muted" style="margin-top:10px"></div></div>`);
+  projects.insertAdjacentHTML('beforeend',`<div class="zxf-panel" id="zxf-project-record"><div class="zxf-row"><h4 style="margin:0">当前业务申请</h4><span id="zxf-mobile-status" class="zxf-tag">尚未提交</span></div><p class="zxf-muted" id="zxf-mobile-project-desc">提交创作方案后，这里会显示版本、审批和交付进度。</p><div id="zxf-mobile-history" class="zxf-timeline"></div><h4 style="margin-top:14px">协作评论</h4><div id="zxf-mobile-comments" class="zxf-list"></div><div class="zxf-row" style="margin-top:8px"><input id="zxf-mobile-comment-input" class="zxf-input" style="flex:1;margin:0" placeholder="写下评论或反馈"><button class="zxf-btn primary" id="zxf-mobile-comment">发送</button></div><div id="zxf-mobile-delivery" class="zxf-muted" style="margin-top:10px"></div><button class="zxf-btn" id="zxf-export-delivery" style="margin-top:8px">导出交付清单</button></div>`);
  }
  const approval=document.getElementById('zx8-approval-detail');
  if(approval&&!document.getElementById('zxf-desktop-panel')){
@@ -1662,8 +1662,8 @@ function render(){
  const mh=document.getElementById('zxf-mobile-history');if(mh)mh.innerHTML=hist.map(x=>'<div><b>'+esc(x.msg)+'</b><br><small>'+esc(x.at)+'</small></div>').join('')||'<div>暂无业务记录</div>';
  const vh=document.getElementById('zxf-version-list');if(vh)vh.innerHTML=vers.map((v,i)=>'<div class="zxf-version"><span><b>V'+v.no+'</b> · '+esc(v.note||'初始版本')+'<br><small>'+esc(v.at)+'</small></span><span>'+ (i===0?'当前版本':'历史版本')+'</span></div>').join('');
  const dv=document.getElementById('zxf-desktop-versions');if(dv)dv.innerHTML=vers.map(v=>'<div class="zxf-item"><b>V'+v.no+'</b> · '+esc(v.note||'初始版本')+'<br><small>'+esc(v.at)+'</small></div>').join('')||'<div class="zxf-muted">暂无版本</div>';
- const fl=document.getElementById('zxf-mobile-files-list');if(fl)fl.innerHTML=files.map(x=>'<div class="zxf-file"><span>📎 '+esc(x.name)+' · '+esc(x.size)+'</span><span>'+esc(x.version)+'</span></div>').join('');
- const dfl=document.getElementById('zxf-desktop-files');if(dfl)dfl.innerHTML=files.map(x=>'<div class="zxf-file"><span>📎 '+esc(x.name)+' · '+esc(x.size)+'</span><span>'+esc(x.version)+'</span></div>').join('')||'<div class="zxf-muted">未添加附件</div>';
+ const fileHtml=x=>'<div class="zxf-file"><span>📎 '+esc(x.name)+' · '+esc(x.size)+'</span><span>'+(fileLinks[x.id]?'<a href="'+fileLinks[x.id]+'" download="'+esc(x.name)+'">下载</a>':'需重新选择')+' · '+esc(x.version)+'</span></div>';const fl=document.getElementById('zxf-mobile-files-list');if(fl)fl.innerHTML=files.map(fileHtml).join('');
+ const dfl=document.getElementById('zxf-desktop-files');if(dfl)dfl.innerHTML=files.map(fileHtml).join('')||'<div class="zxf-muted">未添加附件</div>';
  const renderComments=id=>{const el=document.getElementById(id);if(el)el.innerHTML=comments.map(c=>'<div class="zxf-item"><b>'+esc(c.author)+'</b> · '+esc(c.text)+'<br><small>'+esc(c.at)+'</small></div>').join('')||'<div class="zxf-muted">暂无评论</div>'};
  renderComments('zxf-mobile-comments');renderComments('zxf-desktop-comments');
  const retry=document.getElementById('zxf-retry');if(retry)retry.disabled=!(r.status==='退回修改'||r.status==='待修改');
@@ -1683,7 +1683,7 @@ function makeRequest(){
 function addComment(author,text){const r=rec();if(!r||!text.trim())return;r.comments=r.comments||[];r.comments.unshift({author,text:text.trim(),at:now()});addHistory(r,author+' 添加了评论');save();render();notify('评论已同步到两端')}
 function updateStatus(status,comment){const r=rec();if(!r)return;r.status=status;addHistory(r,status+(comment?'：'+comment:''));if(comment)addComment(status==='已通过'?'审批人':'审批人',comment);save();render();document.dispatchEvent(new CustomEvent('zhixu:request-reviewed',{detail:{requestId:r.id,status,comment}}));}
 function saveVersion(){const r=rec();if(!r){notify('请先保存并提交一份创作方案');return}const note=document.getElementById('zxf-change-note').value.trim();if(!note){notify('请填写本次版本修改说明');return}r.version++;r.versions.unshift({no:r.version,note,at:now()});r.status='待修改';r.delivered=false;addHistory(r,'发起人创建 V'+r.version+'：'+note);save();render();notify('已保存为 V'+r.version)}
-function upload(files){const r=rec();if(!r){notify('请先提交申请，再添加版本附件');return}Array.from(files||[]).forEach(f=>{if(f.size>10*1024*1024){notify(f.name+' 超过 10MB，未添加');return}r.attachments.unshift({name:f.name,size:(f.size/1024).toFixed(0)+' KB',type:f.type||'文件',version:'V'+r.version,at:now()})});addHistory(r,'发起人添加了 '+files.length+' 个附件');save();render();notify('附件已添加到当前版本')}
+function upload(files){const r=rec();if(!r){notify('请先提交申请，再添加版本附件');return}Array.from(files||[]).forEach(f=>{if(f.size>10*1024*1024){notify(f.name+' 超过 10MB，未添加');return}const id='att-'+Date.now()+'-'+Math.random().toString(16).slice(2);fileLinks[id]=URL.createObjectURL(f);r.attachments.unshift({id,name:f.name,size:(f.size/1024).toFixed(0)+' KB',type:f.type||'文件',version:'V'+r.version,at:now()})});addHistory(r,'发起人添加了 '+files.length+' 个附件');save();render();notify('附件已添加到当前版本')}
 function deliver(){const r=rec();if(!r||r.status!=='已通过')return;r.status='已交付';r.delivered=true;r.deliveredAt=now();addHistory(r,'企业端确认最终交付 V'+r.version);save();render();notify('最终交付已完成，手机端已同步')}
 document.addEventListener('click',e=>{
  const t=e.target;
@@ -1691,11 +1691,11 @@ document.addEventListener('click',e=>{
  if(t.closest('#zxf-retry')){const r=rec();if(!r)return;r.status='待审批';addHistory(r,'发起人重新提交 V'+r.version+'，进入审批队列');save();render();const list=document.getElementById('zx8-approval-list');if(list){const row=document.createElement('div');row.className='zx8-row';row.dataset.bridgeId=r.id;row.innerHTML='<span class="zx8-thumb orange">↻</span><div class="zx8-rowmain"><b></b><small>重新提交 · 林设计师 · 刚刚</small></div><span class="zx8-pill warm">待审批</span><button class="zx8-btn" data-action="select-approval" data-title="">查看</button>';row.querySelector('b').textContent=r.title+' · V'+r.version;row.querySelector('[data-action]').dataset.title=r.title;list.prepend(row)}notify('已重新提交审批');return}
  if(t.closest('#zxf-mobile-comment')){const x=document.getElementById('zxf-mobile-comment-input');addComment('林设计师',x.value);x.value='';return}
  if(t.closest('#zxf-desktop-comment')){const x=document.getElementById('zxf-desktop-comment-input');addComment('审批人',x.value);x.value='';return}
- if(t.closest('#zxf-deliver')){deliver();return}
+ if(t.closest('#zxf-deliver')){deliver();return}if(t.closest('#zxf-export-delivery')){const r=rec();if(!r||!r.delivered){notify('完成最终交付后即可导出清单');return}const blob=new Blob([JSON.stringify({产品:'智序',交付项目:r.title,状态:r.status,交付版本:'V'+r.version,描述:r.description,版本记录:r.versions,附件:r.attachments.map(x=>({名称:x.name,大小:x.size,版本:x.version})),评论:r.comments,流程记录:r.history,交付时间:r.deliveredAt},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='智序-最终交付清单.json';a.click();URL.revokeObjectURL(a.href);notify('交付清单已导出');return}
 },true);
 document.addEventListener('change',e=>{if(e.target.id==='zxf-mobile-files')upload(e.target.files)},true);
 document.addEventListener('click',e=>{
- const b=e.target.closest('#zxtoc-layout [data-action="submit-enterprise"]');if(b){e.preventDefault();e.stopImmediatePropagation();makeRequest()}
+ const b=e.target.closest('.zxtoc-layout [data-action="submit-enterprise"]');if(b){e.preventDefault();e.stopImmediatePropagation();makeRequest()}
 },true);
 document.addEventListener('click',e=>{
  const b=e.target.closest('#zx8-approval-detail [data-action="approval-pass"],#zx8-approval-detail [data-action="approval-reject"]');if(!b)return;
