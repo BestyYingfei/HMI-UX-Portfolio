@@ -61,8 +61,8 @@ function play(i){
   animate(tile.querySelector('.heart'),[{transform:'scale(.88)'},{transform:'scale(1.12)',offset:.48},{transform:'scale(.96)',offset:.76},{transform:'scale(1)'}],980);
  }
  if(i===1){
-  draw(tile.querySelector('.bookmark'),900);
   animate(tile.querySelector('.bookmark'),[{transform:'translateY(3px) scaleY(.94)'},{transform:'translateY(-2px) scaleY(1.04)',offset:.68},{transform:'none'}],920);
+  draw(tile.querySelector('.bookmark'),900);
  }
  if(i===2){
   draw(tile.querySelector('.download'),850);
@@ -75,14 +75,14 @@ function play(i){
   animate(tile.querySelectorAll('.wave')[1],[{transform:'scaleY(.35)'},{transform:'scaleY(1.25)',offset:.55},{transform:'scaleY(.8)',offset:.82},{transform:'scaleY(1)'}],920);
  }
  if(i===4){
+  animate(tile.querySelector('.bell'),[{transform:'rotate(0)'},{transform:'rotate(-9deg)',offset:.28},{transform:'rotate(7deg)',offset:.56},{transform:'rotate(-3deg)',offset:.8},{transform:'rotate(0)'}],1050);
   draw(tile.querySelector('.bell'),900);
   draw(tile.querySelector('.bell-base'),650,280);
-  animate(tile.querySelector('.bell'),[{transform:'rotate(0)'},{transform:'rotate(-9deg)',offset:.28},{transform:'rotate(7deg)',offset:.56},{transform:'rotate(-3deg)',offset:.8},{transform:'rotate(0)'}],1050);
  }
  if(i===5){
   draw(tile.querySelector('.check-circle'),900);
-  draw(tile.querySelector('.check'),680,260);
   animate(tile.querySelector('.check'),[{transform:'scale(.86)'},{transform:'scale(1.1)',offset:.65},{transform:'scale(.97)',offset:.84},{transform:'scale(1)'}],900,220);
+  draw(tile.querySelector('.check'),680,260);
  }
 }
 tiles.forEach((tile,i)=>tile.addEventListener('click',()=>play(i)));
