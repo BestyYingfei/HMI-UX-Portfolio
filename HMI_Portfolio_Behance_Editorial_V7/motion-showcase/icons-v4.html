@@ -28,7 +28,7 @@ p{color:#a9adb4;line-height:1.8;margin:0}
 <h1>六组图标微动效</h1>
 <p>统一纯白描边、相同尺寸与线宽，以慢速路径运动和柔和 Q 弹反馈呈现。</p>
 <div class="grid" id="grid"></div>
-<div class="bar"><button class="control" id="auto">暂停自动演示</button><span class="meta">约 850 ms · 慢速路径动画 · 柔和弹性回弹</span></div>
+<div class="bar"><span class="meta">自动循环 · 约 850 ms · 慢速路径动画 · 柔和弹性回弹</span></div>
 </main>
 <script>
 const items=[
@@ -87,11 +87,11 @@ function play(i){
 }
 tiles.forEach((tile,i)=>tile.addEventListener('click',()=>play(i)));
 let timer=null,index=0;
-function start(){play(index++%6);timer=setInterval(()=>play(index++%6),2600)}
-start();
-document.querySelector('#auto').addEventListener('click',e=>{
- if(timer){clearInterval(timer);timer=null;e.currentTarget.textContent='开始自动演示'}
- else{start();e.currentTarget.textContent='暂停自动演示'}
+function stop(){if(timer){clearInterval(timer);timer=null;}}
+function start(){stop();index=0;play(index++%6);timer=setInterval(()=>play(index++%6),2600);}
+window.addEventListener('message',event=>{
+ if(event.data?.type==='motion-activate')start();
+ if(event.data?.type==='motion-deactivate')stop();
 });
 </script>
 </body>
