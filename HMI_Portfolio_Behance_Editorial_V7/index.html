@@ -296,14 +296,18 @@
 <section class="creative-gallery" aria-label="创意视觉探索">
 <div class="creative-kicker">04 — CREATIVE EXPLORATION</div>
 <h2>设计之外，更多可能。</h2>
-<p>从平面视觉到三维空间与动态表达，持续探索设计的边界。</p>
+<p>从角色设计到品牌视觉与动态表达，持续探索设计的边界。</p>
 <div class="creative-track" tabindex="0">
-<article class="creative-item"><button type="button" class="creative-image" data-work="1" aria-label="角色与插画"><span class="creative-placeholder">角色与插画</span></button><div class="creative-label">02 / 角色与插画</div></article>
-<article class="creative-item"><button type="button" class="creative-image" data-work="2" aria-label="品牌视觉"><span class="creative-placeholder">品牌视觉</span></button><div class="creative-label">03 / 品牌视觉</div></article>
+<article class="creative-item"><button type="button" class="creative-image" data-work="1" data-full="assets/creative/character-detail.webp" aria-label="查看小智角色与插画大图"><img src="assets/creative/character-cover.webp" alt="小智角色形象" loading="lazy"/></button><div class="creative-label">02 / 角色与插画</div></article>
+<article class="creative-item"><button type="button" class="creative-image" data-work="2" data-full="assets/creative/brand-detail.webp" aria-label="查看品牌视觉与插画大图"><img src="assets/creative/brand-cover.webp" alt="四季节气酒瓶品牌视觉" loading="lazy"/></button><div class="creative-label">03 / 品牌视觉</div></article>
 <article class="creative-item"><button type="button" class="creative-image" data-work="3" aria-label="动态设计"><img class="creative-motion-cover" src="https://drive.google.com/thumbnail?id=1Kl19FWQdmVFK6zpZC2cxpPl6-k8pUPqx&amp;sz=w1600" alt="335EU 原始车辆充电动效封面" loading="eager" decoding="async" /><span class="motion-entry-play">▶</span></button><div class="creative-label">04 / 动态设计</div></article>
 </div>
 <div class="creative-footer"><span>SELECTED CREATIVE WORKS</span></div>
 </section>
+<dialog class="creative-detail-dialog" id="creative-detail-dialog" aria-label="创意作品详情">
+<button type="button" class="creative-detail-close" aria-label="关闭">×</button>
+<img id="creative-detail-image" src="" alt="创意作品高清展示"/>
+</dialog>
 <dialog class="motion-dialog" id="motion-collection">
 <button type="button" class="collection-close" aria-label="关闭">×</button>
 <iframe class="motion-frame" src="motion-showcase/embedded.html" title="三组真实交互动效" loading="lazy"></iframe>
@@ -462,15 +466,33 @@
 .motion-frame{display:block;flex:1;min-height:0;width:100%;height:calc(92vh - 34px);border:0;border-radius:12px;background:#0c1018}
 .motion-entry-play{position:absolute;right:16px;bottom:16px;display:grid;place-items:center;width:44px;height:44px;background:#090b14c9;color:white;border:1px solid #ffffff4d;border-radius:50%;font-size:15px}
 @media(max-width:760px){.creative-gallery{margin-top:38px;padding-top:24px}.creative-gallery>p{font-size:15px}.creative-item{width:100%}.creative-track{grid-template-columns:1fr;gap:16px}#motion-collection{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;padding:8px;border:0;border-radius:0}.motion-frame{height:calc(100dvh - 16px)}.collection-close{top:12px;right:12px}}
+.creative-image{cursor:pointer}
+.creative-image>img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.creative-image:hover>img{transform:scale(1.025)}
+.creative-detail-dialog{width:min(1440px,94vw);max-width:94vw;max-height:90vh;padding:12px;background:#0b0e17;border:1px solid #ffffff28;border-radius:16px;overflow:visible}
+.creative-detail-dialog::backdrop{background:#030610e8;backdrop-filter:blur(8px)}
+.creative-detail-dialog[open]{display:grid;place-items:center}
+.creative-detail-dialog>img{display:block;width:100%;height:auto;max-height:calc(90vh - 24px);object-fit:contain;border-radius:9px}
+.creative-detail-close{position:absolute;z-index:3;top:20px;right:20px;width:38px;height:38px;border-radius:50%;border:1px solid #ffffff55;background:#10131dcc;color:#fff;font-size:25px;line-height:1;cursor:pointer}
+@media(max-width:760px){.creative-detail-dialog{width:100vw;max-width:100vw;max-height:100dvh;padding:8px;border:0;border-radius:0}.creative-detail-dialog>img{max-height:calc(100dvh - 16px)}.creative-detail-close{top:14px;right:14px}}
 </style>
 <script id="creative-gallery-restore-script">
 (()=>{const gallery=document.querySelector('.creative-gallery');if(!gallery)return;
 const track=gallery.querySelector('.creative-track');const cards=[...gallery.querySelectorAll('.creative-item')];
 const collection=document.getElementById('motion-collection');
-const openMotion=()=>{if(!collection)return;try{if(typeof collection.showModal==='function'&&!collection.open)collection.showModal();else collection.setAttribute('open','');}catch(error){collection.setAttribute('open','');}};
-gallery.addEventListener('click',event=>{const trigger=event.target.closest('[data-work="3"]');if(trigger){event.preventDefault();openMotion();}});
+const detail=document.getElementById('creative-detail-dialog');
+const detailImage=document.getElementById('creative-detail-image');
+const openDialog=dialog=>{if(!dialog)return;try{if(typeof dialog.showModal==='function'&&!dialog.open)dialog.showModal();else dialog.setAttribute('open','');}catch(error){dialog.setAttribute('open','');}};
+gallery.addEventListener('click',event=>{
+ const trigger=event.target.closest('[data-work]');
+ if(!trigger)return;
+ event.preventDefault();
+ if(trigger.dataset.work==='3'){openDialog(collection);return;}
+ if(trigger.dataset.full&&detailImage){detailImage.src=trigger.dataset.full;detailImage.alt=trigger.getAttribute('aria-label')||'创意作品高清展示';openDialog(detail);}
+});
 collection?.querySelector('.collection-close')?.addEventListener('click',()=>collection.close());
 collection?.addEventListener('click',event=>{if(event.target===collection)collection.close()});
-gallery.querySelectorAll('[data-work]:not([data-work="3"])').forEach(btn=>btn.addEventListener('click',()=>btn.blur()));
+detail?.querySelector('.creative-detail-close')?.addEventListener('click',()=>detail.close());
+detail?.addEventListener('click',event=>{if(event.target===detail)detail.close()});
 })();
 </script></body></html>
