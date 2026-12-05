@@ -284,6 +284,35 @@
 </style><style>
 /* Subtle editorial card edges; preserve sticky geometry */
 .project:not(.project-secondary){border-color:rgba(255,255,255,.045);border-top-color:rgba(255,255,255,.12);background:linear-gradient(155deg,#171a25 0%,#121520 45%,#121520 100%);box-shadow:0 -9px 32px rgba(0,0,0,.23),0 24px 64px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.025)}
+</style><style>
+/* Motion showcase modal: fix the nested iframe's intrinsic 300x150 sizing.
+   Keep the existing cover card and all other portfolio sections untouched. */
+dialog.motion-dialog#motion-collection{
+  position:fixed; inset:0; margin:auto;
+  width:min(1500px,96vw); height:min(940px,94vh);
+  max-width:96vw; max-height:94vh; padding:0; overflow:hidden;
+  border:1px solid rgba(255,255,255,.16); border-radius:18px;
+  background:#0c1018; box-sizing:border-box;
+}
+dialog.motion-dialog#motion-collection .motion-frame{
+  display:block; width:100%; height:100%; min-width:0; min-height:0;
+  border:0; margin:0; background:#0c1018;
+}
+dialog.motion-dialog#motion-collection .collection-close{
+  position:absolute; z-index:10; top:14px; right:16px;
+  width:34px; height:34px; border:1px solid rgba(255,255,255,.28);
+  border-radius:50%; background:rgba(15,18,24,.82); color:#fff;
+  font-size:22px; line-height:1; cursor:pointer;
+}
+dialog.motion-dialog#motion-collection::backdrop{
+  background:rgba(2,4,10,.86); backdrop-filter:blur(9px);
+}
+@media(max-width:640px){
+  dialog.motion-dialog#motion-collection{
+    width:100vw; height:100dvh; max-width:100vw; max-height:100dvh;
+    border:0; border-radius:0;
+  }
+}
 </style></head><body>
 <header class="top"><nav class="container nav"><a href="index.html" class="logo"><i></i>PORTFOLIO</a><div class="links"><a href="#about">关于</a><a href="#work">项目</a><a href="#contact">联系</a></div></nav></header>
 <section class="hero unified-hero" id="about"><div class="unified-light" aria-hidden="true"><i></i><b></b></div><div class="container unified-copy profile-copy"><div class="profile-main"><div class="profile-identity"><span class="profile-name">应霏飞</span><span class="identity-divider" aria-hidden="true"></span><span class="profile-role">资深 UI / HMI 设计师</span></div><h1 class="editorial-title"><span class="title-lead">深耕数字设计，</span><span class="title-main">探索<span class="title-light">理性</span>与<span class="title-warm">感性</span><span style="white-space:nowrap">的双重美学。</span></span></h1><p class="profile-sub">以系统思维构建设计，以专业管理推动品质落地。</p><p class="profile-desc">从数字产品到智能座舱，聚焦视觉创新、设计系统、组件库建设与动效设计，以项目统筹和设计质量管理推动全链路交付。</p><div class="profile-metrics"><div><strong>11+</strong><small>年设计经验</small></div><div><strong>6</strong><small>年 UI 设计</small></div><div><strong>5+</strong><small>年座舱设计</small></div></div><div class="profile-fields">DESIGN / SYSTEM / MOTION / MANAGEMENT</div></div><aside class="hero-practice" aria-label="设计专业领域"><div class="practice-top"><span>DESIGN PRACTICE</span><span>2026</span></div><div class="practice-index">04</div><div class="practice-caption">CORE DISCIPLINES</div><div class="practice-list"><div><i>01</i><span>视觉设计</span></div><div><i>02</i><span>设计系统</span></div><div><i>03</i><span>动效体验</span></div><div><i>04</i><span>项目交付</span></div></div><div class="practice-orbit" aria-hidden="true"><b></b><i></i></div></aside></div><div class="container hero-bottom"><span>个人作品集 / 2026</span><span>向下探索 ↓</span></div></section>
